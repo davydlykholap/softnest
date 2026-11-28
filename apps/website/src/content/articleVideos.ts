@@ -22,7 +22,8 @@ const articleProjects: Record<string, string> = {
   "happy-customer-videos-milton-toronto-carpets-stairs-sofa": "carpets-stairs-sofa-cleaning-milton-customer-video",
   "rainy-day-sofa-cleaning-free-drying-thick-fabric-hamilton": "grey-sofa-deep-cleaning-rainy-day-drying-hamilton",
   "why-softnest-brings-air-movers-dry-sofa-on-site": "sofa-cleaning-visit-what-to-expect-milton",
-  "white-sofa-dog-odour-pet-hair-cleaning-milton": "white-sofa-dog-odour-pet-hair-deep-cleaning-milton",
+  "choosing-right-pre-spray-upholstery-stains-enzymatic-acidic-milton": "outdoor-sofa-cushions-unknown-stains-cleaning-milton",
+  "white-sofa-dog-odour-pet-hair-cleaning-milton":"white-sofa-dog-odour-pet-hair-deep-cleaning-milton",
   "home-extractor-sofa-cleaning-pushes-dirt-deeper-mississauga":"grey-sectional-sofa-deep-cleaning-after-diy-extractor-port-credit-mississauga",
 };
 
