@@ -1424,7 +1424,7 @@
 
 .home-result-videos {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(20px, 3vw, 40px);
   width: min(100% - 40px, 1120px);
   margin: 44px auto 0;

@@ -98,13 +98,9 @@ export default function HomeSections() {
       </div>
     </div>
     <div className="home-result-videos">
-      {bramptonVideo?.type === "video" ? <article className="home-result-videos__main">
+      {bramptonVideo?.type === "video" ? <article>
         <h3>Cream Sofa Cleaning · Brampton</h3>
         <WorkVideo item={bramptonVideo} showTitle={false} />
-      </article> : null}
-      {oakvilleVideo?.type === "video" ? <article>
-        <h3>Cream Sofa &amp; Loveseat Cleaning · Oakville</h3>
-        <WorkVideo item={{ ...oakvilleVideo, poster: "/videos/oakville-sofa-cover.jpg" }} showTitle={false} />
       </article> : null}
       <article>
         <h3>Carpet Cleaning</h3>
@@ -117,6 +113,10 @@ export default function HomeSections() {
           transcript: "A technician passes a carpet extraction wand across the carpet, leaving a lighter strip alongside the area ahead of the wand.",
         }} showTitle={false} />
       </article>
+      {oakvilleVideo?.type === "video" ? <article>
+        <h3>Cream Sofa &amp; Loveseat Cleaning · Oakville</h3>
+        <WorkVideo item={{ ...oakvilleVideo, poster: "/videos/oakville-sofa-cover.jpg" }} showTitle={false} />
+      </article> : null}
     </div>
     <p className="home-result-videos-link"><Link href="/our-work/">View more results →</Link></p>
   </section>
