@@ -1481,3 +1481,38 @@
 .home-video-link { display: inline-flex; align-items: center; margin-top: 14px; min-height: 44px; padding: 0 22px; border: 2px solid #123c2f; border-radius: 999px; color: #123c2f; font-weight: 700; text-decoration: none; }
 .home-video-link:hover, .home-video-link:focus-visible { background: #eef5f1; }
 @media (max-width: 640px) { .home-video-fallback__badge { left: 12px; bottom: 12px; padding: 8px 12px; font-size: 13px; } .home-video-link { display: none; } }
+
+/* Gentle life on the home page: blocks fade in while scrolling, two buttons answer the pointer. */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+  transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
+}
+
+.home-services-grid .home-service-card.reveal:nth-child(2) { transition-delay: .08s; }
+.home-services-grid .home-service-card.reveal:nth-child(3) { transition-delay: .16s; }
+.home-services-grid .home-service-card.reveal:nth-child(4) { transition-delay: .24s; }
+.home-result-videos > .reveal:nth-child(2) { transition-delay: .1s; }
+.home-result-videos > .reveal:nth-child(3) { transition-delay: .2s; }
+
+@media (hover: hover) and (pointer: fine) {
+  .home-prices-cta a,
+  .site-final-cta a {
+    transition: transform .22s ease, box-shadow .22s ease;
+  }
+
+  .home-prices-cta a:hover,
+  .site-final-cta a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(16, 50, 37, .18);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .reveal.is-visible { opacity: 1; transform: none; transition: none; }
+}

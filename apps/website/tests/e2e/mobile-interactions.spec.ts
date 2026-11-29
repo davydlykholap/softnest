@@ -11,6 +11,8 @@ test("touch scrolling and tapping cards do not leave hover highlights behind", a
   await page.goto("http://127.0.0.1:4173/");
   const card = page.locator(".home-service-card").first();
   await card.scrollIntoViewIfNeeded();
+  // The card fades in as it scrolls into view; measure it only once that has finished.
+  await expect(card).not.toHaveClass(/reveal/);
   const arrow = card.locator(".locations-city-card__arrow");
   const appearance = () => card.evaluate((element) => {
     const style = getComputedStyle(element);

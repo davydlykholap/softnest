@@ -8,6 +8,7 @@ import { getService } from "@/content/services";
 import { DirectoryCard, DirectoryFinalCta } from "@/components/DirectoryHubSections";
 import WorkVideo from "@/components/WorkVideo";
 import HomeFaqExplorer from "@/components/HomeFaqExplorer";
+import ScrollReveal from "@/components/ScrollReveal";
 import SocialMediaLinks from "@/components/SocialMediaLinks";
 
 // The home page shows the four main directions; related services are linked as chips below the cards.
@@ -48,6 +49,7 @@ const oakvilleVideo = oakvilleProject?.media
 export default function HomeSections() {
   return (
 <div className="home-sections">
+  <ScrollReveal selector=".home-section-heading, .home-service-card, .home-related-services, .home-prices-cta, .gallery-intro, .home-result-videos > article, .home-result-videos-link, .home-faq, #faq, .site-final-cta" />
   {/* SECTION 2: SERVICES */}
   <section id="services" className="home-services-section">
     <div className="home-section-inner">
