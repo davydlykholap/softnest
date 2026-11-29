@@ -9,7 +9,6 @@ import { DirectoryCard, DirectoryFinalCta } from "@/components/DirectoryHubSecti
 import WorkVideo from "@/components/WorkVideo";
 import HomeFaqExplorer from "@/components/HomeFaqExplorer";
 import SocialMediaLinks from "@/components/SocialMediaLinks";
-import HomeVideoShowcase from "@/components/HomeVideoShowcase";
 
 // The home page shows the four main directions; related services are linked as chips below the cards.
 const homeDirections = [
@@ -36,6 +35,11 @@ const homeRelatedServices = [
   { href: "/services/pet-stain-odour-removal/", label: "Pet stains & odours" },
 ];
 
+const bramptonProject = getWorkProjects({ city: "brampton" })
+  .find((project) => project.slug === "cream-sofa-cleaning-brightening-treatment-brampton");
+const bramptonVideo = bramptonProject?.media
+  .find((item) => item.type === "video" && item.id === "669b7e0ba67c");
+
 const oakvilleProject = getWorkProjects({ city: "oakville" })
   .find((project) => project.slug === "cream-sofa-and-loveseat-cleaning-oakville");
 const oakvilleVideo = oakvilleProject?.media
@@ -44,38 +48,6 @@ const oakvilleVideo = oakvilleProject?.media
 export default function HomeSections() {
   return (
 <div className="home-sections">
-  <section id="results" className="gallery-section-v2" aria-labelledby="gallery-heading">
-    <div className="gallery-intro">
-      <div className="gallery-intro__copy">
-        <h2 id="gallery-heading"><span className="gallery-heading__line gallery-heading__line--primary">See The</span>{" "}<span className="gallery-heading__line">Difference.</span></h2>
-        <p className="gallery-description">Take a closer look at the difference a professional cleaning can make.</p>
-      </div>
-      <div className="gallery-intro__aside">
-        <div className="gallery-social" aria-label="SoftNest social media">
-          <p className="gallery-social__heading">{"" + pageText(homeContent.copy, "sections-28") + ""}</p>
-          <SocialMediaLinks variant="gallery" />
-        </div>
-      </div>
-    </div>
-    <div className="home-result-videos">
-      {oakvilleVideo?.type === "video" ? <article>
-        <h3>Cream Sofa &amp; Loveseat Cleaning · Oakville</h3>
-        <WorkVideo item={{ ...oakvilleVideo, poster: "/videos/oakville-sofa-cover.jpg" }} showTitle={false} />
-      </article> : null}
-      <article>
-        <h3>Carpet Cleaning</h3>
-        <WorkVideo item={{
-          id: "carpet-cleaning-demo",
-          type: "video",
-          title: "SoftNest carpet extraction demonstration",
-          video: "/videos/carpet-cleaning-demo.mp4",
-          poster: "/videos/carpet-cleaning-demo.jpg",
-          transcript: "A technician passes a carpet extraction wand across the carpet, leaving a lighter strip alongside the area ahead of the wand.",
-        }} showTitle={false} />
-      </article>
-    </div>
-    <p className="home-result-videos-link"><Link href="/our-work/">View more results →</Link></p>
-  </section>
   {/* SECTION 2: SERVICES */}
   <section id="services" className="home-services-section">
     <div className="home-section-inner">
@@ -112,7 +84,42 @@ export default function HomeSections() {
       </div>
     </div>
   </section>
-  <HomeVideoShowcase />
+  <section id="results" className="gallery-section-v2" aria-labelledby="gallery-heading">
+    <div className="gallery-intro">
+      <div className="gallery-intro__copy">
+        <h2 id="gallery-heading"><span className="gallery-heading__line gallery-heading__line--primary">See The</span>{" "}<span className="gallery-heading__line">Results.</span></h2>
+        <p className="gallery-description">Real cleanings from homes across the GTA. Watch the dirt come out.</p>
+      </div>
+      <div className="gallery-intro__aside">
+        <div className="gallery-social" aria-label="SoftNest social media">
+          <p className="gallery-social__heading">{"" + pageText(homeContent.copy, "sections-28") + ""}</p>
+          <SocialMediaLinks variant="gallery" />
+        </div>
+      </div>
+    </div>
+    <div className="home-result-videos">
+      {bramptonVideo?.type === "video" ? <article className="home-result-videos__main">
+        <h3>Cream Sofa Cleaning · Brampton</h3>
+        <WorkVideo item={bramptonVideo} showTitle={false} />
+      </article> : null}
+      {oakvilleVideo?.type === "video" ? <article>
+        <h3>Cream Sofa &amp; Loveseat Cleaning · Oakville</h3>
+        <WorkVideo item={{ ...oakvilleVideo, poster: "/videos/oakville-sofa-cover.jpg" }} showTitle={false} />
+      </article> : null}
+      <article>
+        <h3>Carpet Cleaning</h3>
+        <WorkVideo item={{
+          id: "carpet-cleaning-demo",
+          type: "video",
+          title: "SoftNest carpet extraction demonstration",
+          video: "/videos/carpet-cleaning-demo.mp4",
+          poster: "/videos/carpet-cleaning-demo.jpg",
+          transcript: "A technician passes a carpet extraction wand across the carpet, leaving a lighter strip alongside the area ahead of the wand.",
+        }} showTitle={false} />
+      </article>
+    </div>
+    <p className="home-result-videos-link"><Link href="/our-work/">View more results →</Link></p>
+  </section>
   <HomeFaqExplorer items={homeFaqs} />
   <DirectoryFinalCta
     id="quote-cta"
