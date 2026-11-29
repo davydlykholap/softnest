@@ -5,14 +5,15 @@ test.beforeEach(async ({ page }) => {
 });
 
 for (const width of [402, 1440]) {
-  test(`home shows the Oakville extraction clip before the carpet demo at ${width}px`, async ({ page }) => {
+  test(`home shows the Brampton sofa clip, then Oakville, then the carpet demo at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 827 });
     await page.goto("/");
     const results = page.locator("#results");
     const videos = results.locator("video");
-    await expect(videos).toHaveCount(2);
-    await expect(videos.nth(0).locator("source")).toHaveAttribute("src", /softnest-clip-2\.mp4$/);
-    await expect(videos.nth(1).locator("source")).toHaveAttribute("src", "/videos/carpet-cleaning-demo.mp4");
+    await expect(videos).toHaveCount(3);
+    await expect(videos.nth(0).locator("source")).toHaveAttribute("src", /brampton-cream-sofa-everyone-thought-white\.mp4$/);
+    await expect(videos.nth(1).locator("source")).toHaveAttribute("src", /softnest-clip-2\.mp4$/);
+    await expect(videos.nth(2).locator("source")).toHaveAttribute("src", "/videos/carpet-cleaning-demo.mp4");
     for (const video of await videos.all()) {
       await expect(video).toHaveAttribute("preload", "none");
       await expect(video).toHaveAttribute("controls", "");
