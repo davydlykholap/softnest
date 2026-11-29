@@ -25,6 +25,7 @@ const articleProjects: Record<string, string> = {
   "choosing-right-pre-spray-upholstery-stains-enzymatic-acidic-milton": "outdoor-sofa-cushions-unknown-stains-cleaning-milton",
   "white-sofa-dog-odour-pet-hair-cleaning-milton":"white-sofa-dog-odour-pet-hair-deep-cleaning-milton",
   "home-extractor-sofa-cleaning-pushes-dirt-deeper-mississauga":"grey-sectional-sofa-deep-cleaning-after-diy-extractor-port-credit-mississauga",
+  "how-sofa-whitening-works-three-treatments-light-fabric":"light-sofa-whitening-cleaning-mississauga",
 };
 
 // Articles that also show the project's other videos, one after the other, under the lead video.
