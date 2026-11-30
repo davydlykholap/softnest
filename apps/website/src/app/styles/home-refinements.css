@@ -5,6 +5,12 @@
   display: none;
 }
 
+.customer-reviews__rating-note {
+  font-size: 15px;
+  font-weight: 700;
+  color: #07543b;
+}
+
 @media (min-width: 1024px) {
   /* Let the reviews overlap the image while the fixed header stays above both. */
   .home-hero-root {
@@ -46,7 +52,8 @@
   }
 
   .customer-reviews--compact-desktop .customer-reviews__full-title,
-  .customer-reviews--compact-desktop .customer-reviews__heading > p {
+  .customer-reviews--compact-desktop .customer-reviews__heading > p,
+  .customer-reviews--compact-desktop .customer-reviews__heading > .customer-reviews__five-star {
     display: none;
   }
 

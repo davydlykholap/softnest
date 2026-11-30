@@ -47,10 +47,12 @@ export default function CustomerReviewsSection({
           </h2>
         </div>
         <p>{description}</p>
+        <div className="customer-reviews__five-star"><span aria-hidden="true">★★★★★</span> 100% five-star Google reviews</div>
         {compactDesktop && (
           <div className="customer-reviews__rating" role="img" aria-label="5 out of 5 stars">
             <span aria-hidden="true">5</span>
             <span className="customer-reviews__rating-stars" aria-hidden="true">★★★★★</span>
+            <span className="customer-reviews__rating-note" aria-hidden="true">100% five-star Google reviews</span>
           </div>
         )}
       </div>

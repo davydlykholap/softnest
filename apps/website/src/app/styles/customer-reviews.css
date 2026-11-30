@@ -40,6 +40,18 @@
   line-height: 1.55;
 }
 
+.customer-reviews__heading > .customer-reviews__five-star {
+  color: #07543b;
+  font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.customer-reviews__five-star span {
+  color: #f5a000;
+  letter-spacing: .08em;
+}
+
 .customer-reviews__rule {
   width: 38px;
   height: 2px;
