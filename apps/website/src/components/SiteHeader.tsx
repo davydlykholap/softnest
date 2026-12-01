@@ -1,7 +1,6 @@
 import { siteConfig } from "@/lib/site";
 import Image from "next/image";
 import Link from "next/link";
-import BrandLink from "@/components/BrandLink";
 import HeaderNavigation from "@/components/HeaderNavigation";
 import { navigationServices } from "@/content/services";
 
@@ -37,7 +36,7 @@ function HeaderActions({ quoteHref }: { quoteHref: string }) {
 export default function SiteHeader({ current, quoteHref = "/quote/" }: SiteHeaderProps) {
   return (
     <header className="site-header">
-      <BrandLink prefetch={false} href="/" className="brand" aria-label="SoftNest Fabric Care home">
+      <Link prefetch={false} href="/" className="brand" aria-label="SoftNest Fabric Care home">
         <span className="brand__mark">
           <Image
             src="/images/brand/softnest-icon-small.webp"
@@ -51,7 +50,7 @@ export default function SiteHeader({ current, quoteHref = "/quote/" }: SiteHeade
           <strong>SoftNest</strong>{" "}
           <small>Fabric Care</small>
         </span>
-      </BrandLink>
+      </Link>
 
       <HeaderNavigation
         current={current}
