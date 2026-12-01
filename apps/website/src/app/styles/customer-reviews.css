@@ -41,15 +41,55 @@
 }
 
 .customer-reviews__heading > .customer-reviews__five-star {
-  color: #07543b;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  justify-self: start;
+  padding: 7px 18px 7px 7px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f3d66b 0%, #efca58 52%, #eac14e 100%);
+  box-shadow: 0 6px 18px rgba(200, 150, 20, .35);
+  color: #111713;
   font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 700;
+  line-height: 1.2;
 }
 
-.customer-reviews__five-star span {
-  color: #f5a000;
-  letter-spacing: .08em;
+@media (max-width: 480px) {
+  .customer-reviews__heading > .customer-reviews__five-star {
+    gap: 8px;
+    padding-right: 14px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .customer-reviews__five-star-stars { width: 78px; height: 15px; }
+}
+
+@media (max-width: 380px) {
+  .customer-reviews__heading > .customer-reviews__five-star { gap: 6px; padding-right: 10px; font-size: 13px; }
+  .customer-reviews__five-star-stars { width: 62px; height: 12px; }
+}
+
+@media (max-width: 340px) {
+  .customer-reviews__five-star-stars { display: none; }
+}
+
+.customer-reviews__five-star-g {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.customer-reviews__five-star-stars {
+  flex: none;
+  fill: #111713;
 }
 
 .customer-reviews__rule {
