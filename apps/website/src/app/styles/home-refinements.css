@@ -5,12 +5,6 @@
   display: none;
 }
 
-.customer-reviews__rating-note {
-  font-size: 15px;
-  font-weight: 700;
-  color: #111713;
-}
-
 @media (min-width: 1024px) {
   /* Let the reviews overlap the image while the fixed header stays above both. */
   .home-hero-root {
@@ -68,21 +62,7 @@
   }
 
   .customer-reviews--compact-desktop .customer-reviews__rating {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 18px;
-    border-radius: 999px;
-    background: linear-gradient(135deg, #f3d66b 0%, #efca58 52%, #eac14e 100%);
-    box-shadow: 0 6px 18px rgba(200, 150, 20, .35);
-    color: #111713;
-    font-size: 20px;
-    font-weight: 600;
-  }
-
-  .customer-reviews__rating-stars {
-    color: #111713;
-    letter-spacing: .08em;
+    display: inline-flex;
   }
 }
 

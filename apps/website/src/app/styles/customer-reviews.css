@@ -40,57 +40,72 @@
   line-height: 1.55;
 }
 
-.customer-reviews__heading > .customer-reviews__five-star {
+.rating-card {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  justify-self: start;
-  max-width: 100%;
+  gap: 12px;
   box-sizing: border-box;
-  padding: 7px 18px 7px 7px;
-  border-radius: 999px;
-  background: linear-gradient(135deg, #f3d66b 0%, #efca58 52%, #eac14e 100%);
-  box-shadow: 0 6px 18px rgba(200, 150, 20, .35);
+  max-width: 100%;
+  padding: 10px 18px 10px 12px;
+  border: 1px solid #dde5e0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(17, 23, 19, .09), 0 1px 3px rgba(17, 23, 19, .06);
   color: #111713;
   font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
-  font-size: 15px;
-  font-weight: 700;
   line-height: 1.2;
 }
 
-@media (max-width: 480px) {
-  .customer-reviews__heading > .customer-reviews__five-star {
-    gap: 8px;
-    padding-right: 14px;
-    font-size: 14px;
-  }
-
-  .customer-reviews__five-star-stars { width: 78px; height: 15px; }
+.customer-reviews__heading > .customer-reviews__five-star {
+  justify-self: start;
 }
 
-@media (max-width: 380px) {
-  .customer-reviews__heading > .customer-reviews__five-star { gap: 6px; padding-right: 10px; font-size: 13px; }
-  .customer-reviews__five-star-stars { width: 62px; height: 12px; }
+.rating-card__g {
+  display: inline-flex;
+  flex: none;
+}
+
+.rating-card__score {
+  flex: none;
+  padding: 0 14px 0 12px;
+  border-inline: 1px solid #e3e9e5;
+  font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  font-size: 38px;
+  font-weight: 400;
+  letter-spacing: -.03em;
+  line-height: 1;
+}
+
+.rating-card__body {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.rating-card__stars {
+  display: block;
+  fill: #f6b400;
+}
+
+.rating-card__text {
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.rating-card__text strong {
+  color: #07543b;
+  font-weight: 800;
+}
+
+@media (max-width: 400px) {
+  .rating-card { gap: 8px; padding-right: 12px; }
+  .rating-card__score { padding: 0 10px 0 8px; font-size: 32px; }
+  .rating-card__text { font-size: 13px; }
 }
 
 @media (max-width: 340px) {
-  .customer-reviews__five-star-stars { display: none; }
-}
-
-.customer-reviews__five-star-g {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 30px;
-  height: 30px;
-  flex: none;
-  border-radius: 50%;
-  background: #fff;
-}
-
-.customer-reviews__five-star-stars {
-  flex: none;
-  fill: #111713;
+  .rating-card__text { white-space: normal; }
 }
 
 .customer-reviews__rule {
