@@ -29,6 +29,7 @@ const articleProjects: Record<string, string> = {
   "why-regular-rug-cleaning-matters-even-when-you-cannot-see-it-mississauga":"blue-rug-regular-cleaning-mississauga",
   "how-to-check-a-cleaning-company-is-honest-before-they-come-brantford":"sofa-recleaning-colour-restoration-brantford",
   "why-dining-chairs-feel-sticky-cleaning-product-residue-brantford":"dining-chairs-cleaning-brantford",
+  "fresh-clean-rug-barefoot-family-comfort-brantford":"patterned-rug-cleaning-brantford",
   // Photo-only project: no video above the article, but the project page lists this guide first.
   "blood-stain-on-sofa-what-to-do-first-why-soap-and-water-is-not-enough-oakville":"blood-stain-removal-cream-sofa-oakville",
 };
