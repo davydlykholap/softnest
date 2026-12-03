@@ -27,6 +27,7 @@ const articleProjects: Record<string, string> = {
   "home-extractor-sofa-cleaning-pushes-dirt-deeper-mississauga":"grey-sectional-sofa-deep-cleaning-after-diy-extractor-port-credit-mississauga",
   "how-sofa-whitening-works-three-treatments-light-fabric":"light-sofa-whitening-cleaning-mississauga",
   "why-regular-rug-cleaning-matters-even-when-you-cannot-see-it-mississauga":"blue-rug-regular-cleaning-mississauga",
+  "how-to-check-a-cleaning-company-is-honest-before-they-come-brantford":"sofa-recleaning-colour-restoration-brantford",
   // Photo-only project: no video above the article, but the project page lists this guide first.
   "blood-stain-on-sofa-what-to-do-first-why-soap-and-water-is-not-enough-oakville":"blood-stain-removal-cream-sofa-oakville",
 };
