@@ -32,6 +32,7 @@ const articleProjects: Record<string, string> = {
   "fresh-clean-rug-barefoot-family-comfort-brantford":"patterned-rug-cleaning-brantford",
   "dirty-sofa-that-looks-clean-dark-fabric-hides-dirt-barrie":"dark-sofas-cleaning-barrie",
   "do-eco-friendly-products-clean-a-rug-grey-synthetic-rug-mississauga":"grey-synthetic-rug-cleaning-mississauga",
+  "how-long-does-it-take-to-clean-a-large-sectional-sofa-cheap-quote-caledon":"large-cream-sectional-deep-cleaning-caledon",
   // Photo-only project: no video above the article, but the project page lists this guide first.
   "blood-stain-on-sofa-what-to-do-first-why-soap-and-water-is-not-enough-oakville":"blood-stain-removal-cream-sofa-oakville",
 };
