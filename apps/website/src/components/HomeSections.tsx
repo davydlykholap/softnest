@@ -110,7 +110,7 @@ export default function HomeSections() {
           id: "carpet-cleaning-demo",
           type: "video",
           title: "SoftNest carpet extraction demonstration",
-          video: "/videos/carpet-cleaning-demo.mp4",
+          video: "https://cdn.sanity.io/files/u0x0al83/prod/cf58fee29bb26110c67a4b1b2e1082c9ea86a41f.mp4",
           poster: "/videos/carpet-cleaning-demo.jpg",
           transcript: "A technician passes a carpet extraction wand across the carpet, leaving a lighter strip alongside the area ahead of the wand.",
         }} showTitle={false} />

@@ -12,7 +12,7 @@ for (const width of [402, 1440]) {
     const videos = results.locator("video");
     await expect(videos).toHaveCount(3);
     await expect(videos.nth(0).locator("source")).toHaveAttribute("src", /brampton-cream-sofa-everyone-thought-white\.mp4$/);
-    await expect(videos.nth(1).locator("source")).toHaveAttribute("src", "/videos/carpet-cleaning-demo.mp4");
+    await expect(videos.nth(1).locator("source")).toHaveAttribute("src", /cf58fee29bb26110c67a4b1b2e1082c9ea86a41f.mp4$/);
     await expect(videos.nth(2).locator("source")).toHaveAttribute("src", /softnest-clip-2\.mp4$/);
     for (const video of await videos.all()) {
       await expect(video).toHaveAttribute("preload", "none");

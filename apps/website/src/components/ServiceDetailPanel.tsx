@@ -165,8 +165,8 @@ export default function ServiceDetailPanel({
               playsInline
               preload="none"
             >
-              <source src="/videos/carpet-cleaning-demo.mp4" type="video/mp4" />
-              <a href="/videos/carpet-cleaning-demo.mp4">Open the carpet cleaning video</a>
+              <source src="https://cdn.sanity.io/files/u0x0al83/prod/cf58fee29bb26110c67a4b1b2e1082c9ea86a41f.mp4" type="video/mp4" />
+              <a href="https://cdn.sanity.io/files/u0x0al83/prod/cf58fee29bb26110c67a4b1b2e1082c9ea86a41f.mp4">Open the carpet cleaning video</a>
             </video>
           </div>
         </section>
@@ -195,8 +195,8 @@ export default function ServiceDetailPanel({
               playsInline
               preload="none"
             >
-              <source src="/videos/sofa-cleaning-what-to-expect.mp4" type="video/mp4" />
-              <a href="/videos/sofa-cleaning-what-to-expect.mp4">Open the sofa cleaning video</a>
+              <source src="https://cdn.sanity.io/files/u0x0al83/prod/2a0b85876c7b963bf29928d35e0868ddb087da8c.mp4" type="video/mp4" />
+              <a href="https://cdn.sanity.io/files/u0x0al83/prod/2a0b85876c7b963bf29928d35e0868ddb087da8c.mp4">Open the sofa cleaning video</a>
             </video>
           </div>
         </section>
@@ -295,8 +295,8 @@ export default function ServiceDetailPanel({
               playsInline
               preload="none"
             >
-              <source src="/videos/sofa-looked-white.mp4" type="video/mp4" />
-              <a href="/videos/sofa-looked-white.mp4">Open the sofa cleaning video</a>
+              <source src="https://cdn.sanity.io/files/u0x0al83/prod/859792deb3031e2d2d8ccba11d92543e61309844.mp4" type="video/mp4" />
+              <a href="https://cdn.sanity.io/files/u0x0al83/prod/859792deb3031e2d2d8ccba11d92543e61309844.mp4">Open the sofa cleaning video</a>
             </video>
           </div>
         </section>
