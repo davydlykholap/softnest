@@ -2,7 +2,7 @@
   --journal-green: #07543b;
   --locations-green: #07543b;
   --journal-ink: #17231e;
-  --journal-muted: #56645d;
+  --journal-muted: #3f4a44;
   min-height: 100vh;
   color: var(--journal-ink);
   background: var(--surface-page);
@@ -188,7 +188,7 @@
 .cardCopy time {
   display: block;
   margin-bottom: 10px;
-  color: #68786f;
+  color: #404a45;
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 0.11em;

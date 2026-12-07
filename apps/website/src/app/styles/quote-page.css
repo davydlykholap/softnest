@@ -64,7 +64,7 @@
   min-height: 42px;
   place-items: center;
   border-radius: 999px;
-  color: #52635b;
+  color: #3e4b45;
   font-size: 13px;
   font-weight: 800;
   letter-spacing: .01em;
@@ -117,7 +117,7 @@
 .quote-page-success > p {
   max-width: 620px;
   margin: 19px auto 0;
-  color: #65716b;
+  color: #434b47;
   font-size: var(--text-body-size);
   line-height: var(--text-body-leading);
 }
@@ -125,7 +125,7 @@
 .quote-page-form__heading > p.quote-page-photo-channels,
 .quote-page-success > p.quote-page-photo-channels {
   margin-top: 7px;
-  color: #52635b;
+  color: #3e4b45;
 }
 
 .quote-page-photo-channels a {
@@ -265,7 +265,7 @@
 }
 
 .quote-select__value.is-placeholder {
-  color: #52635b;
+  color: #3e4b45;
 }
 
 .quote-select__chevron {
@@ -391,7 +391,7 @@
 
 .quote-page-options__hint {
   margin: 0 0 15px;
-  color: #65716b;
+  color: #434b47;
   font-size: 12px;
 }
 
@@ -589,7 +589,7 @@
 .quote-page-option__remove {
   padding: 3px 0;
   border: 0;
-  color: #737f79;
+  color: #434a46;
   background: transparent;
   cursor: pointer;
   font: inherit;
@@ -630,7 +630,7 @@
 .quote-page-option__amount > span {
   display: block;
   margin-bottom: 5px;
-  color: #4a5d54;
+  color: #3d4c45;
   font-size: 10px;
   font-weight: 800;
   line-height: 1.25;
@@ -761,7 +761,7 @@
 .quote-page-form__footer p {
   max-width: 330px;
   margin: 0;
-  color: #65716b;
+  color: #434b47;
   font-size: 11px;
   line-height: 1.55;
 }

@@ -10,9 +10,9 @@
 .image { position: relative; aspect-ratio: 1.8; overflow: hidden; border-radius: 26px; background: var(--surface-soft); }
 .image img { object-fit: cover; }
 .project h3 { margin: 16px 0 5px; font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-size: 26px; font-weight: 400; }
-.project p { color: #5d6a63; margin: 4px 0; font-size: var(--text-body-size); }
+.project p { color: #414a45; margin: 4px 0; font-size: var(--text-body-size); }
 .empty { padding: 28px 0; }
 .empty .heading { margin-bottom: 12px; }
 .empty .heading h2 { font-size: clamp(28px, 2.5vw, 36px); }
-.empty > p { max-width: 740px; margin: 0; color: #5d6a63; line-height: 1.6; }
+.empty > p { max-width: 740px; margin: 0; color: #414a45; line-height: 1.6; }
 @media (max-width: 760px) { .section { padding: 36px 0 48px; } .featured .project { grid-template-columns: 1fr; gap: 8px; } }

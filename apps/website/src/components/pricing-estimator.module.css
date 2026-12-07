@@ -62,7 +62,7 @@
 }
 
 .itemPrice {
-  color: #55675e;
+  color: #3d4a44;
   font-size: 14px;
 }
 
@@ -73,13 +73,13 @@
 .itemPrice .cushionNote {
   display: block;
   margin-top: 1px;
-  color: #6c7b73;
+  color: #414a45;
 }
 
 .groupLead,
 .groupNote {
   margin: 0 0 8px;
-  color: #55675e;
+  color: #3d4a44;
   font-size: 14px;
   line-height: 1.55;
 }
@@ -271,7 +271,7 @@
 .hint,
 .fine {
   margin: 0 0 14px;
-  color: #55675e;
+  color: #3d4a44;
   font-size: 14px;
   line-height: 1.55;
 }
@@ -308,7 +308,7 @@
 
 .downtown small {
   display: block;
-  color: #55675e;
+  color: #3d4a44;
   font-size: 13px;
   font-weight: 400;
 }
@@ -342,7 +342,7 @@
 
 .confirmNote {
   margin: -6px 0 14px;
-  color: #55675e;
+  color: #3d4a44;
   font-size: 12.5px;
   line-height: 1.5;
 }
@@ -357,7 +357,7 @@
 }
 
 .total span {
-  color: #55675e;
+  color: #3d4a44;
   font-size: 13px;
 }
 
@@ -411,7 +411,7 @@
 }
 
 .bar p span {
-  color: #55675e;
+  color: #3d4a44;
   font-size: 12.5px;
 }
 
@@ -464,7 +464,7 @@
 .timeSection p {
   max-width: 680px;
   margin: 0 0 16px;
-  color: #55675e;
+  color: #3d4a44;
   font-size: 15px;
   line-height: 1.6;
 }

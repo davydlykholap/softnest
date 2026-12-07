@@ -220,13 +220,13 @@
     width: fit-content;
     max-width: 100%;
     margin: 18px 0 0 auto;
-    color: #718078;
+    color: #424a46;
     font-size: 10px;
     text-align: right;
 }
 
 .locations-photo-credits summary {
-    color: #66746d;
+    color: #414a46;
     cursor: pointer;
 }
 
@@ -272,7 +272,7 @@
 .locations-missing__copy > p:not(.locations-kicker) {
     max-width: 450px;
     margin: 0;
-    color: #526159;
+    color: #404c45;
     font-size: 14px;
     line-height: 1.7;
 }
@@ -290,7 +290,7 @@
 
 .locations-estimate-card p {
     margin: 12px 0;
-    color: #526159;
+    color: #404c45;
     font-size: 12px;
     line-height: 1.6;
 }
@@ -1518,7 +1518,7 @@
 }
 
 .locations-search__option small {
-    color: #75837c;
+    color: #424945;
     font-size: 10px;
     white-space: nowrap;
 }
@@ -1552,7 +1552,7 @@
 .locations-search__empty {
     margin: 0;
     padding: 15px 13px;
-    color: #5c6a63;
+    color: #404a45;
     font-size: 12px;
     line-height: 1.5;
 }
@@ -1614,7 +1614,7 @@
 
 .locations-hero__description {
     font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
-    color: #56645d;
+    color: #404a45;
     font-size: var(--text-hero-size);
     line-height: var(--text-hero-leading);
 }
@@ -1727,7 +1727,7 @@
 .locations-simple-support__copy > p:not(.locations-kicker) {
     max-width: 500px;
     margin: 20px auto 0;
-    color: #526159;
+    color: #404c45;
     font-size: var(--text-body-size);
     line-height: var(--text-body-leading);
 }

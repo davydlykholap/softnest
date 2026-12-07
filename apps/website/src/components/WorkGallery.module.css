@@ -20,7 +20,7 @@
 .filters button, .empty button { min-height:44px; background:transparent; border:0; color:var(--brand-green); text-decoration:underline; cursor:pointer; }
 .empty { padding:24px 0; }
 .empty h2 { font-family:var(--location-page-serif); font-size:32px; font-weight:400; }
-.empty p { color:#5d6a63; }
+.empty p { color:#414a45; }
 .empty a { display:inline-block; color:var(--brand-green); margin:12px 24px 0 0; }
 @media(max-width:1000px) { .grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .track { grid-auto-columns:calc((100% - 24px)/2); } }
 @media(max-width:600px) { .grid { grid-template-columns:1fr; gap:20px; } .track { grid-auto-columns:88%; gap:16px; } }
