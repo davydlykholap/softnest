@@ -21,6 +21,7 @@ const articleProjects: Record<string, string> = {
   "paint-stain-on-a-sofa-why-it-spreads-and-how-extraction-lifts-it": "paint-stain-removal-dark-grey-sofa-brampton",
   "happy-customer-videos-milton-toronto-carpets-stairs-sofa": "carpets-stairs-sofa-cleaning-milton-customer-video",
   "rainy-day-sofa-cleaning-free-drying-thick-fabric-hamilton": "grey-sofa-deep-cleaning-rainy-day-drying-hamilton",
+  "what-to-expect-when-softnest-cleans-your-sofa": "sofa-cleaning-visit-what-to-expect-milton",
   "why-softnest-brings-air-movers-dry-sofa-on-site": "sofa-cleaning-visit-what-to-expect-milton",
   "choosing-right-pre-spray-upholstery-stains-enzymatic-acidic-milton": "outdoor-sofa-cushions-unknown-stains-cleaning-milton",
   "white-sofa-dog-odour-pet-hair-cleaning-milton":"white-sofa-dog-odour-pet-hair-deep-cleaning-milton",
