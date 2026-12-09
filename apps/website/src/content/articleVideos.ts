@@ -34,6 +34,8 @@ const articleProjects: Record<string, string> = {
   "dirty-sofa-that-looks-clean-dark-fabric-hides-dirt-barrie":"dark-sofas-cleaning-barrie",
   "do-eco-friendly-products-clean-a-rug-grey-synthetic-rug-mississauga":"grey-synthetic-rug-cleaning-mississauga",
   "how-long-does-it-take-to-clean-a-large-sectional-sofa-cheap-quote-caledon":"large-cream-sectional-deep-cleaning-caledon",
+  "most-common-mistakes-removing-sofa-stains-at-home-mississauga":"grey-sofa-two-year-old-pet-family-cleaning-mississauga",
+  "sofa-looks-clean-but-dog-and-kids-hidden-dirt-mississauga":"grey-sofa-two-year-old-pet-family-cleaning-mississauga",
   // Photo-only project: no video above the article, but the project page lists this guide first.
   "blood-stain-on-sofa-what-to-do-first-why-soap-and-water-is-not-enough-oakville":"blood-stain-removal-cream-sofa-oakville",
 };
