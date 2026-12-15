@@ -36,6 +36,7 @@ const articleProjects: Record<string, string> = {
   "how-long-does-it-take-to-clean-a-large-sectional-sofa-cheap-quote-caledon":"large-cream-sectional-deep-cleaning-caledon",
   "most-common-mistakes-removing-sofa-stains-at-home-mississauga":"grey-sofa-two-year-old-pet-family-cleaning-mississauga",
   "sofa-looks-clean-but-dog-and-kids-hidden-dirt-mississauga":"grey-sofa-two-year-old-pet-family-cleaning-mississauga",
+  "sofa-turned-yellow-after-storage-or-strong-cleaner-milton":"yellowed-sofa-after-storage-and-diy-cleaner-colour-restoration-milton",
   // Photo-only project: no video above the article, but the project page lists this guide first.
   "blood-stain-on-sofa-what-to-do-first-why-soap-and-water-is-not-enough-oakville":"blood-stain-removal-cream-sofa-oakville",
 };
