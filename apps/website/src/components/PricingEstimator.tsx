@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { bookingGroups, downtownExtra, minimumVisit, multiItemDiscount, type BookingItem } from "@/content/bookingPrices";
+import { bookingGroups, downtownExtra, minimumVisit, multiItemDiscount, roomDiscount, roomItemId, type BookingItem } from "@/content/bookingPrices";
 import { siteConfig } from "@/lib/site";
 import styles from "./pricing-estimator.module.css";
 
@@ -61,8 +61,18 @@ export default function PricingEstimator() {
   };
 
   // Every piece counts as an item; a staircase or an area rug counts as one. The priciest piece is full price.
+  // Carpet rooms are left out and get their own discount: 4th room 20% off, 5th and any after 30% off.
+  const rooms = quantities[roomItemId] ?? 0;
   const withDiscount = (price: (item: BookingItem) => number) => {
+    const room = allItems.find((item) => item.id === roomItemId);
+    const roomPieces = room ? Array<number>(rooms).fill(price(room)) : [];
+    const roomFull = roomPieces.reduce((sum, value) => sum + value, 0);
+    const roomDiscounted = roomPieces.reduce((sum, value, index) => {
+      const rate = index < 3 ? 0 : index === 3 ? roomDiscount.fourth : roomDiscount.fifthAndMore;
+      return sum + Math.round(value * (1 - rate));
+    }, 0);
     const pieces = selected
+      .filter((item) => item.id !== roomItemId)
       .flatMap((item) => {
         const qty = quantities[item.id] ?? 0;
         return item.unit ? [price(item) * qty] : Array<number>(qty).fill(price(item));
@@ -73,7 +83,7 @@ export default function PricingEstimator() {
       const rate = index === 0 ? 0 : index === 1 ? multiItemDiscount.second : multiItemDiscount.thirdAndMore;
       return sum + Math.round(value * (1 - rate));
     }, 0);
-    return { full, discounted };
+    return { full: full + roomFull, discounted: discounted + roomDiscounted };
   };
   const low = withDiscount(lowPrice);
   const high = withDiscount(highPrice);
@@ -98,7 +108,7 @@ export default function PricingEstimator() {
         "Items:",
         ...selected.map((item) => `- ${lineText(item)}`),
         downtown ? "Downtown Toronto: yes" : "",
-        hasDiscount ? "Multi-item discount (20% second item, 25% third and more) is included in the estimate" : "",
+        hasDiscount ? "Multi-item discount (20% second item, 25% third and more; carpet rooms: 20% 4th room, 30% 5th and more) is included in the estimate" : "",
         `Estimate from the website, tax included: ${range(totalMin, totalMax)}`,
       ]
         .filter(Boolean)
@@ -214,7 +224,7 @@ export default function PricingEstimator() {
               <p className={styles.saving}>
                 <span>Multi-item discount included</span>
                 <strong>−{range(Math.min(savedMin, savedMax), Math.max(savedMin, savedMax))}</strong>
-                <small>20% off the second item, 25% off the third and any after.</small>
+                <small>20% off the second item, 25% off the third and any after. Carpet rooms: 20% off the 4th room, 30% off the 5th and any after.</small>
               </p>
             ) : null}
             <p className={styles.total}>
@@ -229,7 +239,7 @@ export default function PricingEstimator() {
           Next: pick a time
         </a>
         <p className={styles.fine}>
-          This is an estimate. The second item is 20% off and the third 25% off, and it is already included. We confirm the work and the final price in writing before we start, and you pay only after the service.
+          This is an estimate. The second item is 20% off and the third 25% off; for carpet rooms, the 4th room is 20% off and the 5th and any after 30% off. It is already included. We confirm the work and the final price in writing before we start, and you pay only after the service.
         </p>
       </aside>
     </div>

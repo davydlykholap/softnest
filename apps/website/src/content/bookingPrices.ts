@@ -27,6 +27,10 @@ export const downtownExtra = 30;
 // Multi-item discount: the most expensive piece is full price, the second is 20% off,
 // the third and every further piece is 25% off. The final price is always confirmed by SoftNest.
 export const multiItemDiscount = { second: 0.2, thirdAndMore: 0.25 };
+// Carpet rooms are left out of the multi-item discount and have their own: rooms 1–3 are full price,
+// the 4th room is 20% off, the 5th and every further room 30% off.
+export const roomItemId = "room";
+export const roomDiscount = { fourth: 0.2, fifthAndMore: 0.3 };
 
 export const bookingGroups: BookingGroup[] = [
   {
@@ -53,6 +57,7 @@ export const bookingGroups: BookingGroup[] = [
   {
     id: "carpet",
     title: "Carpet",
+    note: "Carpet rooms have their own discount: the 4th room is 20% off, the 5th and any after 30% off. The multi-item discount does not apply to rooms.",
     items: [
       { id: "room", label: "Room (standard size)", min: 50, max: 50 },
       { id: "hallway", label: "Hallway", min: 25, max: 30 },

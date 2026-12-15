@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "Do you give a discount for several items?",
-    a: "Yes. We take 20% off the second item and 25% off the third and any further items, and the estimate on this page already includes it. We always confirm the exact price with you in writing before we start, so a small difference is possible. Message us with everything you have, and we will gladly work it out together.",
+    a: "Yes. We take 20% off the second item and 25% off the third and any further items. Carpet rooms have their own discount: the 4th room is 20% off and the 5th and any further rooms 30% off. The estimate on this page already includes it. We always confirm the exact price with you in writing before we start, so a small difference is possible. Message us with everything you have, and we will gladly work it out together.",
   },
   {
     q: "Is stain removal included?",
@@ -115,6 +115,7 @@ export default function PricingPage() {
               <li>Tax included</li>
               <li>Minimum visit $139</li>
               <li>2nd item 20% off, 3rd 25% off</li>
+              <li>Carpet: 4th room 20% off, 5th 30% off</li>
               <li>You pay after the service</li>
             </ul>
           </section>
@@ -148,8 +149,9 @@ export default function PricingPage() {
             <p className={`${styles.notice} ${styles.noticeSecondary}`}>
               <strong>The more you clean, the more you save</strong>
               <span>
-                We take 20% off the second item and 25% off the third and any further items. The
-                estimate above already includes it. We always confirm the exact price with you
+                We take 20% off the second item and 25% off the third and any further items. Carpet
+                rooms have their own discount: the 4th room is 20% off, the 5th and any further
+                rooms 30% off. The estimate above already includes it. We always confirm the exact price with you
                 before we start, so a small difference is possible, and we will gladly work it
                 out together.
               </span>
