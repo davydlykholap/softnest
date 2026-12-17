@@ -333,12 +333,14 @@ html:has(.gallery-section-v2:target) {
 
 @media (min-width: 1261px) and (max-width: 1480px) {
     .desktop-nav { gap: 15px; }
+    .header-quote { min-width: 0; padding: 0 26px; }
     .desktop-nav a { font-size: 12px; letter-spacing: 0; }
     .header-phone span { display: none; }
 }
 
 @media (max-width: 1260px) {
     .desktop-nav { gap: 14px; }
+    .header-quote { min-width: 0; padding: 0 20px; }
     .desktop-nav a { font-size: 11px; }
     .site-header__actions { gap: 14px; }
     .header-phone span { display: none; }
@@ -352,6 +354,8 @@ html:has(.gallery-section-v2:target) {
     .desktop-nav a.desktop-nav__eco { padding: 5px 9px; }
     .desktop-nav a.desktop-nav__eco svg { display: none; }
     .site-header__actions { gap: 10px; }
+    .header-quote { min-width: 0; padding: 0 16px; }
+    .site-header { padding-left: 24px; padding-right: 24px; }
 }
 
 @media (max-width: 980px) {
