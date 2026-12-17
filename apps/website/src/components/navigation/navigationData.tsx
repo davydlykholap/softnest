@@ -26,6 +26,7 @@ export const iconBySlug: Record<string, ServiceIconName> = {
 export const navigation = [
   { label: "Prices & booking", href: "/pricing/" },
   { label: "Our Work", href: "/our-work/" },
+  { label: "Eco Cleaning", href: "/eco-cleaning/" },
   { label: "Blog", href: "/blog/" },
   { label: "About Us", href: "/about/" },
 ] as const;

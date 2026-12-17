@@ -263,14 +263,20 @@ export default function HeaderNavigation({
           <Link prefetch={false}
             href={item.href}
             key={item.label}
-            className={
+            className={[
+              item.href === "/eco-cleaning/" ? "desktop-nav__eco" : "",
               (current === "blog" && item.href === "/blog/") ||
               (current === "work" && item.href === "/our-work/")
                 ? "is-active"
-                : undefined
-            }
+                : "",
+            ].filter(Boolean).join(" ") || undefined}
             aria-current={current === "work" && item.href === "/our-work/" ? "page" : undefined}
           >
+            {item.href === "/eco-cleaning/" ? (
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 18 2 18 2c1 5-1 11-7 12m-1 6c0-3 1-7 5-10" />
+              </svg>
+            ) : null}
             {item.label}
           </Link>
         ))}

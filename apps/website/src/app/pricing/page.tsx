@@ -53,6 +53,10 @@ const faqs = [
     a: "Yes. We take 20% off the second item and 25% off the third and any further items. Carpet rooms have their own discount: the 4th room is 20% off and the 5th and any further rooms 30% off. The estimate on this page already includes it. We always confirm the exact price with you in writing before we start, so a small difference is possible. Message us with everything you have, and we will gladly work it out together.",
   },
   {
+    q: "Is eco-friendly cleaning more expensive?",
+    a: "Practically never. A regular carpet or a synthetic sofa costs the same whether we clean it with our eco-friendly products or our regular ones. Only some delicate fabrics can occasionally cost a little more, and we always tell you the price before we start. See the certified and eco-friendly products we use on our Eco Cleaning page.",
+  },
+  {
     q: "Is stain removal included?",
     a: "Yes. In a standard cleaning we remove the vast majority of stains, and it is included in the price. Only rare, stubborn stains that need a lot of extra work go beyond the first extra hour, which is on us. After that it is about $55 per hour, and we always agree it with you first.",
   },
@@ -154,6 +158,14 @@ export default function PricingPage() {
                 rooms 30% off. The estimate above already includes it. We always confirm the exact price with you
                 before we start, so a small difference is possible, and we will gladly work it
                 out together.
+              </span>
+            </p>
+            <p className={`${styles.notice} ${styles.noticeSecondary}`}>
+              <strong>Eco-friendly at the same price</strong>
+              <span>
+                A regular carpet or a synthetic sofa costs the same with our eco-friendly products as with our
+                regular ones. Only some delicate fabrics can occasionally cost a little more. See the{" "}
+                <Link href="/eco-cleaning/">certified and eco-friendly products we use</Link>.
               </span>
             </p>
             <p className={`${styles.notice} ${styles.noticeSecondary}`}>

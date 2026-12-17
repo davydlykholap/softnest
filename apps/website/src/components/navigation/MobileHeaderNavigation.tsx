@@ -128,6 +128,12 @@ export function MobileHeaderNavigation({ open, mobileServicesOpen, setOpen, setM
           <Link prefetch={false} href="/our-work/" onClick={() => setOpen(false)}>
             Our Work
           </Link>
+          <Link prefetch={false} href="/eco-cleaning/" className="mobile-nav__eco" onClick={() => setOpen(false)}>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 18 2 18 2c1 5-1 11-7 12m-1 6c0-3 1-7 5-10" />
+            </svg>
+            Eco Cleaning &amp; Our Products
+          </Link>
           <Link prefetch={false} href="/about/" onClick={() => setOpen(false)}>
             About SoftNest
           </Link>

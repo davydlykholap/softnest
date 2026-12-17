@@ -20,6 +20,7 @@ const representativeRoutes = [
   ["blog", "/blog/"],
   ["about", "/about/"],
   ["Our Work", "/our-work/"],
+  ["Eco Cleaning", "/eco-cleaning/"],
   ["Oakville work gallery", "/our-work/oakville/"],
   ["Milton work gallery", "/our-work/milton/"],
   ...projects.slice(0,1).map(project => ["Work project",`/our-work/projects/${project.slug}/`] as const),

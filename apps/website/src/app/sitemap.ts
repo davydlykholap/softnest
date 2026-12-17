@@ -20,6 +20,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${siteUrl}/` },
     { url: `${siteUrl}/about/` },
     { url: `${siteUrl}/pricing/` },
+    { url: `${siteUrl}/eco-cleaning/` },
     { url: `${siteUrl}/our-work/`, images: getWorkProjects().map(project => absoluteUrl(project.image)) },
     ...getWorkProjects().flatMap(project => {
       const watchVideo = portCreditWatchVideo(project);

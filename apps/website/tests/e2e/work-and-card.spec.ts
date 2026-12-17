@@ -149,6 +149,27 @@ test("Our Work is reachable from desktop and mobile navigation without overflow"
   }
 });
 
+test("Eco Cleaning is reachable from desktop and mobile navigation and the quote button stays on screen", async ({ page }) => {
+  for (const width of [390, 1024, 1280, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/services/");
+    if (width < 980) {
+      await page.getByRole("button", { name: "Open menu" }).click();
+      await page.getByRole("navigation", { name: "Mobile navigation" }).getByRole("link", { name: "Eco Cleaning & Our Products", exact: true }).click();
+    } else await page.locator(".desktop-nav").getByRole("link", { name: "Eco Cleaning", exact: true }).click();
+    await expect(page).toHaveURL(/\/eco-cleaning\/$/);
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(/eco-friendly/i);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    if (width >= 980) {
+      const quoteFits = await page.locator(".site-header").evaluate((header) => {
+        const quote = [...header.querySelectorAll("a")].find((link) => /quote/i.test(link.textContent || "") && (link as HTMLElement).offsetParent);
+        return !!quote && quote.getBoundingClientRect().right <= innerWidth;
+      });
+      expect(quoteFits).toBe(true);
+    }
+  }
+});
+
 for (const location of locations.filter(location => location.pageEnabled && location.status !== "not-served")) {
   test(`${location.name} gallery matches published work, indexing and city quote context`, async ({ page }) => {
     const matching = projects.filter(project => project.locations.includes(location.slug));

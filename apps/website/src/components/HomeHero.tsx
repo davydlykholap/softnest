@@ -2,6 +2,7 @@ import { homeContent, pageText } from "@/content/pages";
 import Image from "@/components/ResponsiveImage";
 import { responsiveImageSet } from "@/lib/responsiveImages";
 import HeroActionButtons from "@/components/HeroActionButtons";
+import Link from "next/link";
 
 export default function HomeHero() {
   return (
@@ -38,21 +39,29 @@ export default function HomeHero() {
           <HeroActionButtons primaryTone="gold" />
           <ul className="hero__benefits" aria-label="Service benefits">
             <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 18 2 18 2c1 5-1 11-7 12m-1 6c0-3 1-7 5-10" />
-              </svg>
-              <span>
-                {" " + pageText(homeContent.copy, "hero-7") + " "}<br />
-                {" " + pageText(homeContent.copy, "hero-8") + " "}</span>
+              <Link prefetch={false} href="/eco-cleaning/" className="hero__benefit-link">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 18 2 18 2c1 5-1 11-7 12m-1 6c0-3 1-7 5-10" />
+                </svg>
+                <span>
+                  {" " + pageText(homeContent.copy, "hero-7") + " "}<br />
+                  {" " + pageText(homeContent.copy, "hero-8") + " "}
+                  <small className="hero__benefit-more">See what we use&nbsp;→</small>
+                </span>
+              </Link>
             </li>
             <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M20 13c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V5l8-3 8 3v8Z" />
-                <path d="m9 12 2 2 4-4" />
-              </svg>
-              <span>
-                {" " + pageText(homeContent.copy, "hero-9") + " "}<br />
-                {" " + pageText(homeContent.copy, "hero-10") + " "}</span>
+              <Link prefetch={false} href="/eco-cleaning/" className="hero__benefit-link">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 13c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V5l8-3 8 3v8Z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+                <span>
+                  {" " + pageText(homeContent.copy, "hero-9") + " "}<br />
+                  {" " + pageText(homeContent.copy, "hero-10") + " "}
+                  <small className="hero__benefit-more">Certified products&nbsp;→</small>
+                </span>
+              </Link>
             </li>
             <li>
               <svg viewBox="0 0 24 24" aria-hidden="true">
