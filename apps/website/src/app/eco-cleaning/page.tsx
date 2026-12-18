@@ -16,6 +16,9 @@ import styles from "./products-page.module.css";
 const heroSlug = "sofa-yellow-stains-from-strong-chemicals-eco-and-oxygen-cleaning-stoney-creek";
 const heroProject = getWorkProjects().find((project) => project.slug === heroSlug);
 const heroVideo = heroProject?.media.find((item) => item.type === "video" && item.video);
+const oxygenSlug = "yellowed-sofa-after-storage-and-diy-cleaner-colour-restoration-milton";
+const oxygenProject = getWorkProjects().find((project) => project.slug === oxygenSlug);
+const oxygenVideo = oxygenProject?.media.find((item) => item.type === "video" && item.video);
 const heroImageAlt = "Light grey sofa cushion in Stoney Creek, Hamilton, clean and even after our eco-friendly and oxygen cleaning";
 // Social previews want a wide image, so the Sanity CDN crops the portrait photo to 1200 x 630.
 const socialImage = heroProject?.image.startsWith("https://cdn.sanity.io/")
@@ -233,6 +236,22 @@ export default function EcoCleaningPage() {
                 <small>Checked December 2026.</small>
               </figcaption>
             </figure>
+            {oxygenProject && oxygenVideo?.type === "video" ? (
+              <div className={styles.story}>
+                <WorkVideo item={oxygenVideo} showTitle={false} />
+                <div>
+                  <h3>Yellowing gone, on video</h3>
+                  <p>
+                    This light sofa in Milton turned yellow in storage, and a strong DIY cleaner made it worse. A mild
+                    acidic corrector and our oxygen booster lifted the yellowing and brought the colour back.
+                  </p>
+                  <p>
+                    <Link href={`/our-work/projects/${oxygenProject.slug}/`}>See the project →</Link>{" "}
+                    <Link href="/blog/sofa-turned-yellow-after-storage-or-strong-cleaner-milton/">Read the story →</Link>
+                  </p>
+                </div>
+              </div>
+            ) : null}
             <h3 className={styles.subhead}>How oxygen cleaning works</h3>
             <ol className={styles.howSteps}>
               <li>
