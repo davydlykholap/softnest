@@ -4,7 +4,7 @@ import SiteHeader from "@/components/SiteHeader";
 import { locations } from "@/content/locations";
 import { getWorkProjects } from "@/content/work";
 import Image from "next/image";
-import { organizationId, organizationProvider, siteConfig } from "@/lib/site";
+import { absoluteUrl, organizationId, organizationProvider, siteConfig } from "@/lib/site";
 import { jsonLd } from "@/seo/structuredData";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -50,7 +50,7 @@ const cityNames = locations.map((location) => location.name);
 const cityList = cityNames.length > 1 ? `${cityNames.slice(0, -1).join(", ")} and ${cityNames.at(-1)}` : cityNames.join("");
 const title = "Eco-Friendly Carpet & Upholstery Cleaning, GTA | SoftNest";
 const description =
-  "Eco-friendly carpet, sofa and upholstery cleaning across the GTA at the same price as regular cleaning. See the plant-based, oxygen and certified products we use.";
+  "Eco-friendly carpet, sofa and upholstery cleaning in the GTA at the same price as regular cleaning. See the certified, plant-based and oxygen products we use.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -71,7 +71,7 @@ type Group = { title: string; lead: string; items: string[] };
 const certifications = [
   {
     title: "Every product",
-    text: "Professional products from established North American manufacturers, bought only from professional cleaning suppliers, never from a store shelf. Each one meets Canada's WHMIS standard for professional products and comes with an official Safety Data Sheet, with exact dilution, pH and safe-use instructions that we follow.",
+    text: "Professional products from established professional manufacturers, bought only from professional cleaning suppliers, never from a store shelf. Each one meets Canada's WHMIS standard for professional products and comes with an official Safety Data Sheet, with exact dilution, pH and safe-use instructions that we follow.",
   },
   {
     title: "CRI Seal of Approval",
@@ -90,7 +90,7 @@ const certifications = [
 const ecoProducts: Product[] = [
   {
     name: "Plant-based carpet and fabric cleaner",
-    tag: "Eco · carpets and rugs",
+    tag: "Eco · carpets, rugs and fabric",
     points: [
       "Made only from botanically based ingredients and readily biodegradable, according to its maker, a Canadian company in Ontario.",
       "Holds the CRI Seal of Approval. The CRI tested it on mustard, ketchup, hot coffee, grape juice, permanent marker, chocolate syrup and dirty motor oil.",
@@ -125,7 +125,7 @@ const ecoProducts: Product[] = [
 const fabricGroups: Group[] = [
   {
     title: "Synthetic carpets and rugs",
-    lead: "Nylon, polyester and olefin can take a stronger clean, so here we choose for power and a clean rinse.",
+    lead: "Nylon, polyester and olefin can take a stronger clean, so here we choose power and a clean rinse.",
     items: [
       "Our main powdered prespray, with an encapsulated enzyme that digests protein soil, a natural citrus solvent (d-limonene) that cuts grease, and a gentle non-ionic surfactant. It is biodegradable and septic-safe.",
       "A traffic-lane cleaner for the busiest, greyest paths in hallways and family rooms.",
@@ -187,7 +187,7 @@ const odourPoints = [
 const faqs: { q: string; a: string }[] = [
   {
     q: "Are your cleaning products certified?",
-    a: "Yes. Every product we use is a professional product from an established North American manufacturer, bought from professional suppliers, never from a store shelf. Each one meets Canada's WHMIS standard for professional products and comes with an official Safety Data Sheet. On top of that, many hold independent certifications for their purpose: the Carpet and Rug Institute Seal of Approval, ECOLOGO (UL 2759) and WoolSafe approval.",
+    a: "Yes. Every product we use is a professional product from an established professional manufacturer, bought from professional suppliers, never from a store shelf. Each one meets Canada's WHMIS standard for professional products and comes with an official Safety Data Sheet. On top of that, many hold independent certifications for their purpose: the Carpet and Rug Institute Seal of Approval, ECOLOGO (UL 2759) and WoolSafe approval.",
   },
   {
     q: "Is eco-friendly cleaning more expensive?",
@@ -249,6 +249,7 @@ export default function EcoCleaningPage() {
     serviceType: "Eco-friendly carpet and upholstery cleaning",
     url: pageUrl,
     description,
+    image: absoluteUrl(siteConfig.heroImage),
     provider: organizationProvider(),
     areaServed: locations.map((location) => ({ "@type": "City", name: location.name, containedInPlace: { "@type": "AdministrativeArea", name: "Ontario" } })),
   };
@@ -412,7 +413,7 @@ export default function EcoCleaningPage() {
             <h2 id="stains">Stain removal, whitening and colour correction</h2>
             <p className={styles.lead}>
               Because the right product is already in our van, most problems are solved on the first visit, including
-              yellowing, natural fibres and damage left by the wrong cleaner.
+              yellowing, delicate natural fibres and damage left by the wrong cleaner.
             </p>
             <div className={styles.solverGrid}>
               {stainGroups.map((item) => (
