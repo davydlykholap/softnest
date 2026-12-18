@@ -21,9 +21,9 @@ const heroImageAlt = "Light grey sofa cushion in Stoney Creek, Hamilton, clean a
 const socialImage = heroProject?.image.startsWith("https://cdn.sanity.io/")
   ? `${heroProject.image.split("?")[0]}?w=1200&h=630&fit=crop&auto=format`
   : siteConfig.heroImage;
-const title = "Eco-Friendly, Non-Toxic Carpet & Sofa Cleaning | SoftNest";
+const title = "Eco-Friendly Carpet & Sofa Cleaning Toronto & GTA | SoftNest";
 const description =
-  "Kid- and pet-friendly carpet, sofa and upholstery cleaning across the GTA. Plant-based, certified products at the same price as regular cleaning.";
+  "Non-toxic, kid- and pet-friendly carpet, sofa and upholstery cleaning in Toronto and across the GTA. Plant-based, certified products, same price.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -105,7 +105,7 @@ export default function EcoCleaningPage() {
         <article className={styles.shell}>
           <header className={styles.hero}>
             <div className={styles.introduction}>
-              <p className={styles.eyebrow}>Eco cleaning · GTA</p>
+              <p className={styles.eyebrow}>Eco cleaning · Toronto &amp; GTA</p>
               <h1>
                 <span>Eco-friendly</span> carpet and sofa cleaning for homes with kids and pets
               </h1>
