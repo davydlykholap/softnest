@@ -6,12 +6,12 @@ import { jsonLd } from "@/seo/structuredData";
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  bioEnzymePoints, certifications, ecoPageUrl, ecoProducts, ecoUrl, fabricGroups, odourPoints, odourTech, productFaqs,
-  productsPageUrl, productsUrl, stainGroups, urineFacts, urineSteps,
+  certifications, ecoPageUrl, ecoProducts, ecoUrl, fabricGroups, productFaqs,
+  productsPageUrl, productsUrl, stainGroups,
 } from "../content";
 import styles from "../products-page.module.css";
 
-const title = "Eco-Friendly & Certified Cleaning Products We Use | SoftNest";
+const title = "Cleaning Products & Certifications We Use | SoftNest";
 const description =
   "The plant-based, oxygen and certified professional products we clean carpets, sofas and upholstery with, how each one works, and how we remove pet urine.";
 
@@ -193,56 +193,17 @@ export default function OurProductsPage() {
           </section>
 
           <section className={styles.section} aria-labelledby="odour">
-            <h2 id="odour">Pet urine and odour removal</h2>
+            <h2 id="odour">Pet urine and odour: what we use</h2>
             <p className={styles.lead}>
-              Pet urine is one of the most common reasons people reach out to us, and one of the hardest jobs to do
-              properly. Fragrance only hides the smell for a few days. To get rid of it for good, the urine itself has
-              to be found, broken down and removed. Here is why it is so stubborn:
+              Urine treatment is not part of our eco line. We find every spot with a UV light, then use a professional
+              biological treatment: live bacteria and enzymes that break the urine down at the source. We flush it
+              out, and a gently acidic rinse and an odour neutralizer finish the job, instead of covering the smell
+              with fragrance.
             </p>
-            <ul className={styles.checkList}>
-              {urineFacts.map((fact) => (
-                <li key={fact}>{fact}</li>
-              ))}
-            </ul>
-            <h3 className={styles.subhead}>Our biological urine treatment</h3>
-            <p className={styles.lead}>
-              Urine treatment is not part of our eco line. It is a professional product chosen for results, and it
-              works biologically: it breaks urine down the same way nature breaks down any organic matter, with
-              bacteria and enzymes.
-            </p>
-            <ul className={styles.checkList}>
-              {bioEnzymePoints.map((point) => (
-                <li key={point}>{point}</li>
-              ))}
-            </ul>
-            <h3 className={styles.subhead}>How we remove pet urine, step by step</h3>
-            <ol className={styles.steps}>
-              {urineSteps.map((step) => (
-                <li key={step.title}><strong>{step.title}.</strong> {step.text}</li>
-              ))}
-            </ol>
-            <p className={styles.lead}>
-              We will also be honest with you: one visit usually removes the smell, but urine that has soaked deep into
-              foam or padding for months can need a second treatment. We look first and tell you what to expect before
-              we start. Watch us <Link href="/our-work/projects/urine-odour-treatment-sofa-milton/">find urine with a UV light and treat a sofa in Milton</Link>.
-            </p>
-            <h3 className={styles.subhead}>How our odour neutralizer works</h3>
-            <ul className={styles.checkList}>
-              {odourPoints.map((point) => (
-                <li key={point}>{point}</li>
-              ))}
-            </ul>
-            <details className={styles.details}>
-              <summary>Technical details</summary>
-              <ul className={styles.checkList}>
-                {odourTech.map((point) => (
-                  <li key={point}>{point}</li>
-                ))}
-              </ul>
-            </details>
             <p className={styles.note}>
-              More on <Link href="/services/pet-stain-odour-removal/">pet stain and odour removal</Link> and{" "}
-              <Link href="/blog/how-urine-odour-treatment-works-on-a-sofa-milton/">how urine odour treatment works on a sofa</Link>.
+              The full step-by-step process is on our <Link href="/services/pet-stain-odour-removal/">pet stain and odour removal</Link> page.
+              See also <Link href="/blog/how-urine-odour-treatment-works-on-a-sofa-milton/">how urine odour treatment works on a sofa</Link> and
+              watch us <Link href="/our-work/projects/urine-odour-treatment-sofa-milton/">find urine with a UV light in Milton</Link>.
             </p>
             <div className={styles.ctaBand}>
               <p>Pet accident? Text us a photo, and we will tell you honestly what one visit can do.</p>

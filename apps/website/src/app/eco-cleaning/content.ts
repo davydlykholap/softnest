@@ -60,7 +60,7 @@ export const ecoProducts: Product[] = [
     name: "Plant-based carpet and fabric cleaner",
     tag: "Eco · carpets, rugs and fabric",
     points: [
-      "Made from plant-based ingredients and readily biodegradable, by a Canadian company in Ontario.",
+      "Made from plant-based ingredients and readily biodegradable, according to its maker.",
       "It holds the Seal of Approval of the Carpet and Rug Institute (CRI), which tested it on mustard, ketchup, hot coffee, grape juice, permanent marker, chocolate syrup and dirty motor oil.",
       "No added fragrance, dyes or optical brighteners, and none of the harsh additives that eco labels warn about. It does not burn and has almost no smell.",
       "Its maker describes it as safe around children, pets and people sensitive to chemicals.",
@@ -82,7 +82,7 @@ export const ecoProducts: Product[] = [
       "Removing stains the eco-friendly way is the hardest part of green cleaning. This is how we do it, and it brightens and freshens the carpet at the same time.",
     ],
     tech: [
-      "Certified under UL 2759, the ECOLOGO standard for cleaning products run by UL.",
+      "Certified under UL 2700, the ECOLOGO standard for cleaning products run by UL.",
       "Its maker states it is accepted for use in Canadian food processing plants.",
     ],
   },
@@ -112,7 +112,7 @@ export const certifications = [
     text: "Our plant-based carpet and fabric cleaner carries the Seal of Approval of the Carpet and Rug Institute. To earn it, an independent lab checked how well it cleans, that it does not make carpet get dirty faster, its pH, that it has no optical brighteners and that it keeps the carpet's colour.",
   },
   {
-    title: "ECOLOGO (UL 2759)",
+    title: "ECOLOGO (UL 2700)",
     text: "Our oxygen stain remover is ECOLOGO certified. ECOLOGO is an independent environmental standard for cleaning products run by UL, and this Canadian maker certifies its entire range.",
   },
   {
@@ -230,19 +230,27 @@ export const salesFaqs: Faq[] = [
   },
   {
     q: "Is it safe for my kids and pets?",
-    a: "Our eco line was chosen with kids and pets in mind. The maker of our plant-based cleaner describes it as safe around children, pets and people sensitive to chemicals, and our oxygen products break down into water and oxygen. Just as important, we rinse the fabric and extract the water, so no cleaning product is left behind. Please keep kids and pets off the sofa or carpet until it is completely dry.",
+    a: "Our eco line was chosen with kids and pets in mind. The maker of our plant-based cleaner describes it as safe around children, pets and people sensitive to chemicals, and our peroxide stain remover breaks down into water and oxygen. Just as important, we rinse the fabric and extract the water, so very little is left in it. Please keep kids and pets off the sofa or carpet until it is completely dry.",
   },
   {
     q: "How long does it take to dry?",
     a: dryingAnswer,
   },
   {
-    q: "Do eco-friendly products really clean well?",
-    a: "Yes. On everyday dirt, our plant-based, CRI-approved cleaner does an excellent job on its own. On a sofa in Stoney Creek that had been damaged by strong chemicals, it cleaned most of the fabric, and oxygen finished the yellow stains. You can watch it in the video on this page.",
+    q: "Does plant-based mean it cleans less?",
+    a: "No. Our plant-based cleaner passed the CRI Seal of Approval tests for cleaning power, and it removes odours too. On a sofa in Stoney Creek damaged by strong chemicals, it cleaned most of the fabric, and oxygen finished the yellow stains. Very tough stains may need an extra spot treatment, and we tell you first if a stain might not come out.",
+  },
+  {
+    q: "Can oxygen lighten my fabric?",
+    a: "On most fabrics oxygen is colour-safe. A few delicate fibres, such as some wool, silk and natural dyes, can react, so we always check the fibre and test a hidden spot before we treat the whole piece.",
+  },
+  {
+    q: "Are all your products certified?",
+    a: "Not all of them, and we will not pretend they are. Our plant-based cleaner holds the CRI Seal of Approval, our oxygen stain remover is ECOLOGO certified and our fine-fabric pre-treatment is WoolSafe approved. Every product we use is professional grade, meets Canada's WHMIS rules and has a Safety Data Sheet we can send you.",
   },
   {
     q: "What if eco-friendly products are not enough?",
-    a: "Then we tell you honestly before we use anything stronger. Old pet urine, heavy stains and yellowing sometimes need professional products. They are still certified for their job, come with an official Safety Data Sheet, and we rinse them out so nothing stays in the fabric.",
+    a: "Then we tell you honestly before we use anything stronger. Old pet urine, heavy stains and yellowing sometimes need professional products. They are professional products with an official Safety Data Sheet, and we rinse them out thoroughly.",
   },
   {
     q: "Do you offer eco-friendly carpet and upholstery cleaning near me?",
@@ -256,20 +264,12 @@ export const productFaqs: Faq[] = [
     a: "Our eco line is a plant-based, CRI-approved carpet and fabric cleaner, an ECOLOGO-certified oxygen stain remover and an oxygen booster that brightens without chlorine. We are happy to use them whenever they suit the job; just ask for the eco option when you book.",
   },
   {
-    q: "Are your cleaning products certified?",
-    a: "Every product we use is a professional product from an established manufacturer, bought from professional suppliers and never from a store shelf. Each one meets Canada's WHMIS standard and comes with an official Safety Data Sheet. On top of that, many hold independent certifications for their purpose: the Carpet and Rug Institute Seal of Approval, ECOLOGO (UL 2759) and WoolSafe approval.",
+    q: "What standards do your cleaning products meet?",
+    a: "Every product we use is a professional product from an established manufacturer, bought from professional suppliers and never from a store shelf. Each one meets Canada's WHMIS standard and comes with an official Safety Data Sheet. On top of that, our key products hold independent certifications for their purpose: the Carpet and Rug Institute Seal of Approval, ECOLOGO (UL 2700) and WoolSafe approval.",
   },
   {
     q: "Are your products safe for children and pets?",
-    a: "We choose our products with children and pets in mind. Our plant-based cleaner is described by its maker as safe around children, pets and chemically sensitive people, our odour neutralizer as non-toxic and non-irritating, and our oxygen products break down into water and oxygen. Just as important, we rinse the fabric and extract the water, so no cleaning product is left behind. Please keep children and pets off the item until it is completely dry.",
-  },
-  {
-    q: "How do you remove dog or cat urine from a sofa or carpet?",
-    a: "First we find every spot with a UV light. Then we apply our bio-enzyme treatment, injecting it deep where the urine has soaked in, so its beneficial bacteria and enzymes can break the urine down. After that we flush and extract the area, neutralize the urine salts with an acidic rinse and finish any remaining smell with an odour neutralizer. We never just cover the smell with fragrance.",
-  },
-  {
-    q: "Will the urine smell come back after cleaning?",
-    a: "Not when the urine itself is broken down and removed, which is exactly what our treatment does. Smell returns when urine stays in the foam or padding, or when a spot is missed, which is why we check with a UV light. A very old, heavy case that has soaked in for months can need a second treatment, and we tell you that before we start.",
+    a: "We choose our products with children and pets in mind. Our plant-based cleaner is described by its maker as safe around children, pets and chemically sensitive people, our odour neutralizer as non-toxic and non-irritating, and our peroxide stain remover breaks down into water and oxygen. Just as important, we rinse the fabric and extract the water, so very little is left in it. Please keep children and pets off the item until it is completely dry.",
   },
   {
     q: "Can you whiten a white sofa or a mattress?",

@@ -23,7 +23,11 @@ const socialImage = heroProject?.image.startsWith("https://cdn.sanity.io/")
   : siteConfig.heroImage;
 const title = "Eco-Friendly Carpet & Sofa Cleaning Toronto & GTA | SoftNest";
 const description =
-  "Non-toxic, kid- and pet-friendly carpet, sofa and upholstery cleaning in Toronto and across the GTA. Plant-based, certified products, same price.";
+  "Plant-based, fragrance-free carpet, sofa and upholstery cleaning in Toronto and the GTA. Oxygen instead of chlorine. Same price for carpets and synthetics.";
+const certificateImage = "/images/eco/cri-seal-certificate-benefect-impact.jpg";
+const ecologoImage = "/images/eco/ecologo-certificate-safeblend-oxy-blend-spray-away.jpg";
+const ecologoMakerUrl = "https://www.safeblend.com/en/products/safeblend-oxy-blend-spray-away/";
+const criRegistryUrl = "https://carpet-rug.org/soa-solutions/e9c50298-506f-ed11-9562-0022482a49ac/";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -38,11 +42,6 @@ export const metadata: Metadata = {
   },
 };
 
-const ecoLine = [
-  { name: "Plant-based cleaner", tag: "Carpets, rugs and sofas", text: "Made from plant-based ingredients, biodegradable, and holds the CRI Seal of Approval. Its maker describes it as safe around children and pets." },
-  { name: "Oxygen stain remover", tag: "Stains", text: "ECOLOGO certified and made in Canada. It cleans with oxygen instead of chlorine and breaks down into water and oxygen." },
-  { name: "Oxygen booster", tag: "Brightening", text: "Brings colour back to dull fabric and lifts yellowing with active oxygen. No chlorine, and only a little is needed." },
-];
 
 export default function EcoCleaningPage() {
   const workProjects = getWorkProjects();
@@ -77,7 +76,7 @@ export default function EcoCleaningPage() {
     url: ecoPageUrl,
     description,
     image: socialImage.startsWith("http") ? socialImage : absoluteUrl(socialImage),
-    audience: { "@type": "Audience", audienceType: "Households with children, pets or allergies" },
+    audience: { "@type": "Audience", audienceType: "Households with children or pets" },
     provider: organizationProvider(),
     areaServed: locations.map((location) => ({ "@type": "City", name: location.name, containedInPlace: { "@type": "AdministrativeArea", name: "Ontario" } })),
   };
@@ -109,17 +108,21 @@ export default function EcoCleaningPage() {
               <h1>
                 <span>Eco-friendly</span> carpet and sofa cleaning for homes with kids and pets
               </h1>
-              <p>Gentle plant-based and oxygen products, at the same price as our regular cleaning.</p>
+              <p>
+                We clean with plant-based and oxygen products, so you get a deep clean with almost no smell left
+                behind. Carpets and synthetic sofas cost the same as regular cleaning.
+              </p>
               <ul className={styles.ticks}>
-                <li>We rinse everything out, so no cleaning product is left in the fabric.</li>
-                <li>Same price as regular cleaning for carpets and synthetic sofas.</li>
-                <li>No chlorine bleach. Oxygen does the brightening.</li>
+                <li>Plant-based cleaner, free of added fragrance and dyes.</li>
+                <li>Oxygen instead of chlorine bleach and harsh chemicals.</li>
+                <li>Professional products, the key ones independently certified (CRI, ECOLOGO, WoolSafe).</li>
               </ul>
               <div className={styles.heroActions}>
                 <a className={styles.primary} href={siteConfig.smsHref}>Text us a photo</a>
                 <Link className={styles.outline} href="/quote/">Get a free quote</Link>
-                <Link className={styles.productsButton} href={productsUrl}>See the products we use →</Link>
-                <small>We tell you honestly what to expect before we start. No pressure, ever.</small>
+                <small>
+                  We tell you honestly what to expect before we start. <Link href={productsUrl}>See the products we use →</Link>
+                </small>
               </div>
             </div>
             {heroProject ? (
@@ -127,25 +130,65 @@ export default function EcoCleaningPage() {
                 <Link href={`/our-work/projects/${heroProject.slug}/`}>
                   <Image src={heroProject.image} alt={heroImageAlt} width={1080} height={1440} priority sizes="(max-width: 860px) 90vw, 360px" />
                 </Link>
-                <figcaption>A sofa in Stoney Creek, cleaned with our eco-friendly products and oxygen.</figcaption>
+                <figcaption>A sofa in Stoney Creek, cleaned with our plant-based cleaner and oxygen.</figcaption>
               </figure>
             ) : null}
           </header>
 
+          <nav className={styles.themeNav} aria-label="Why our cleaning is gentler">
+            <a href="#plant-based"><span>1</span>Plant-based cleaners</a>
+            <a href="#oxygen"><span>2</span>Oxygen, not harsh chemicals</a>
+            <a href="#certified"><span>3</span>Certified where it counts</a>
+          </nav>
+
+          <section className={styles.section} aria-labelledby="plant-based">
+            <p className={styles.themeNumber}>1 · Eco-friendly</p>
+            <h2 id="plant-based">Plant-based, fragrance-free, and it really cleans</h2>
+            <p className={styles.lead}>
+              Our main cleaner for carpets, rugs and sofas is plant-based. It lifts the dirt with almost no smell,
+              and it costs the same as regular cleaning.
+            </p>
+            <ul className={styles.benefits}>
+              <li><strong>It really cleans.</strong> It holds the Carpet and Rug Institute Seal of Approval, an independent lab test of cleaning power that also checks for sticky residue that pulls dirt back in.</li>
+              <li><strong>No added fragrance or dye.</strong> Fragrance-free products are often advised for people with asthma or sensitive noses.</li>
+              <li><strong>No VOCs in the formula,</strong> according to its maker, so there is no strong &ldquo;chemical smell&rdquo; after we leave.</li>
+              <li><strong>Chosen for homes with kids and pets.</strong> Its maker describes it as safe around children, pets and people sensitive to chemicals, and as readily biodegradable with no phosphates.</li>
+            </ul>
+            <figure className={styles.certificate}>
+              <a href={certificateImage} target="_blank" rel="noopener">
+                <Image
+                  src={certificateImage}
+                  alt="Carpet and Rug Institute Seal of Approval certificate SOA100788 for Benefect Botanical Impact Cleaner, valid from June 24, 2026 to June 30, 2027"
+                  width={1200}
+                  height={927}
+                  sizes="(max-width: 860px) 90vw, 460px"
+                />
+              </a>
+              <figcaption>
+                <strong>See it for yourself</strong>
+                <span>
+                  One of the cleaners we use, Benefect Botanical Impact Cleaner, carries the Carpet and Rug Institute
+                  Seal of Approval (certificate SOA100788, valid to June 30, 2027). The seal tests cleaning performance.
+                  The certificate belongs to the product, not to SoftNest.
+                </span>
+                <a href={criRegistryUrl} target="_blank" rel="noopener">Check it on the CRI&rsquo;s official registry →</a>
+                <small>Checked December 2026.</small>
+              </figcaption>
+            </figure>
+            <p className={styles.note}>
+              See it on a <Link href="/blog/do-eco-friendly-products-clean-a-rug-grey-synthetic-rug-mississauga/">grey rug in Mississauga</Link>, cleaned with our eco-friendly products only.
+            </p>
+          </section>
+
           {heroProject && heroVideo?.type === "video" ? (
             <section className={styles.section} aria-labelledby="result">
-              <h2 id="result">A real sofa, a real result</h2>
               <div className={styles.story}>
                 <WorkVideo item={heroVideo} showTitle={false} />
                 <div>
+                  <h2 id="result">A real sofa, a real result</h2>
                   <p>
-                    The owners of this sofa in Stoney Creek had cleaned it with very strong chemicals, and it was left
-                    with yellow stains that looked permanent.
-                  </p>
-                  <p>
-                    We started with our eco-friendly products, and they cleaned most of the sofa beautifully. Then
-                    oxygen broke down the yellow stains. After three cleans the sofa was even and light again, and the
-                    family was very happy.
+                    This sofa in Stoney Creek had yellow stains from strong DIY chemicals that looked permanent. Our
+                    plant-based cleaner cleaned most of it, and oxygen finished the yellowing.
                   </p>
                   <p>
                     <Link href="/blog/eco-friendly-sofa-cleaning-yellow-stains-strong-chemicals-stoney-creek/">Read the whole story →</Link>
@@ -155,12 +198,94 @@ export default function EcoCleaningPage() {
             </section>
           ) : null}
 
+          <section className={styles.section} aria-labelledby="oxygen">
+            <p className={styles.themeNumber}>2 · Oxygen</p>
+            <h2 id="oxygen">Oxygen cleaning instead of harsh chemicals</h2>
+            <p className={styles.lead}>
+              For stains, dull fabric and yellowing, we use oxygen, the same idea as the hydrogen peroxide in your
+              first-aid kit. It does the hard work, and then it breaks down.
+            </p>
+            <ul className={styles.benefits}>
+              <li><strong>No chlorine bleach, ever.</strong> No bleach fumes on your furniture, and we always test a hidden spot first.</li>
+              <li><strong>Breaks down after cleaning.</strong> Our peroxide stain remover turns into water and oxygen. The booster leaves only a mild mineral (soda ash), which we rinse out.</li>
+              <li><strong>A certified stain remover.</strong> Our oxygen stain remover is ECOLOGO certified and made in Canada.</li>
+              <li><strong>Brings tired fabric back.</strong> Our oxygen booster brightens grey traffic lanes and lifts yellowing and browning.</li>
+              <li><strong>Treats smells at the source.</strong> Oxygen breaks down many odour sources instead of masking them with perfume.</li>
+            </ul>
+            <figure className={styles.certificate}>
+              <a href={ecologoImage} target="_blank" rel="noopener">
+                <Image
+                  src={ecologoImage}
+                  alt="UL ECOLOGO certificate of compliance 417341-4270 for Safeblend Oxy Blend Spray Away, UL 2700, valid to July 2, 2027"
+                  width={900}
+                  height={1165}
+                  sizes="(max-width: 860px) 90vw, 300px"
+                />
+              </a>
+              <figcaption>
+                <strong>See it for yourself</strong>
+                <span>
+                  Our oxygen stain remover, Safeblend Oxy-Blend Spray Away, is ECOLOGO certified by UL to the UL 2700
+                  sustainability standard for cleaning products (certificate 417341-4270, valid to July 2, 2027). The
+                  certificate belongs to the product, not to SoftNest.
+                </span>
+                <a href={ecologoMakerUrl} target="_blank" rel="noopener">See the product and its certificate on the maker&rsquo;s site →</a>
+                <small>Checked December 2026.</small>
+              </figcaption>
+            </figure>
+            <h3 className={styles.subhead}>How oxygen cleaning works</h3>
+            <ol className={styles.howSteps}>
+              <li>
+                <strong>Mixed fresh</strong>
+                <span>We mix the oxygen booster at your home, because it is strongest right after mixing.</span>
+              </li>
+              <li>
+                <strong>Oxygen lifts the stain</strong>
+                <span>Tiny oxygen bubbles loosen stains and the yellow tint from the fibres.</span>
+              </li>
+              <li>
+                <strong>Rinsed and extracted</strong>
+                <span>We rinse and extract, so very little is left in the fabric.</span>
+              </li>
+            </ol>
+            <p className={styles.note}>
+              Oxygen is colour-safe on most fabrics, but a few delicate fibres such as some wool, silk and natural dyes
+              can react, so we always check the fibre and test a hidden spot first.
+            </p>
+          </section>
+
+          <section className={styles.section} aria-labelledby="certified">
+            <p className={styles.themeNumber}>3 · Certified</p>
+            <h2 id="certified">Professional products, certified where it counts</h2>
+            <p className={styles.lead}>
+              We never use store-shelf cleaners. Every product we bring comes from a trusted professional maker, and
+              our key products carry independent certifications you can check yourself.
+            </p>
+            <div className={styles.certMeaning}>
+              <div><strong>CRI Seal of Approval</strong><span>Our plant-based cleaner is lab-tested for cleaning power and low re-soiling, with no sticky residue.</span></div>
+              <div><strong>ECOLOGO certified</strong><span>Our oxygen stain remover meets an independent environmental standard that restricts ingredients linked to cancer and other serious health effects.</span></div>
+              <div><strong>WoolSafe approved</strong><span>Our fine-fabric pre-treatment is tested and approved to WoolSafe&rsquo;s standard for wool.</span></div>
+              <div><strong>Safety Data Sheet for every product</strong><span>Every product meets Canada&rsquo;s WHMIS rules and has an official safety sheet. Ask, and we will send it to you.</span></div>
+            </div>
+            <p className={styles.note}>These certifications belong to the products we use, not to SoftNest as a company.</p>
+            <ul className={styles.benefits}>
+              <li><strong>The right product for each job.</strong> We carry about 30 products, so we match the cleaner to your fabric and your stain instead of using one strong formula for everything.</li>
+              <li><strong>Rinsed and extracted.</strong> We rinse and extract, and a gentle acidic rinse leaves fibres soft, so very little is left for little hands or paws.</li>
+              <li><strong>No guesswork mixing.</strong> We use measured amounts of products made to work together. Health Canada warns that mixing household cleaners can release harmful gases.</li>
+            </ul>
+            <Link className={styles.productsCard} href={productsUrl}>
+              <strong>Want to know exactly what we clean with?</strong>
+              <span>Every product, its certifications and safety data, which fabric gets which product, and how we remove pet urine.</span>
+              <em>See the products we use →</em>
+            </Link>
+          </section>
+
           <section className={styles.section} aria-labelledby="how-it-works">
-            <h2 id="how-it-works">How it works</h2>
+            <h2 id="how-it-works">How to book</h2>
             <ol className={styles.howSteps}>
               <li>
                 <strong>Text us a photo</strong>
-                <span>Send a photo of your sofa, carpet or rug, and tell us if you want the eco option.</span>
+                <span>Send a photo of your sofa, carpet or rug, and tell us you want the eco option.</span>
               </li>
               <li>
                 <strong>Get your price</strong>
@@ -175,37 +300,13 @@ export default function EcoCleaningPage() {
               </li>
             </ol>
             <div className={styles.ctaBand}>
-              <p>Kids or pets at home? Keep them off until it is dry, and we will tell you when.</p>
+              <p>Same price, gentler products. Text us a photo and get your price today.</p>
               <div>
                 <a className={styles.primary} href={siteConfig.smsHref}>Text us a photo</a>
                 <Link className={styles.outline} href="/quote/">Get a free quote</Link>
               </div>
             </div>
-          </section>
-
-          <section className={styles.section} aria-labelledby="eco">
-            <h2 id="eco">Our eco-friendly line</h2>
-            <p className={styles.lead}>Three products we are proud of: gentle, chlorine-free, and they really clean.</p>
-            <div className={styles.lineGrid}>
-              {ecoLine.map((item) => (
-                <div key={item.name} className={styles.lineCard}>
-                  <span className={styles.tag}>{item.tag}</span>
-                  <h3>{item.name}</h3>
-                  <p>{item.text}</p>
-                </div>
-              ))}
-            </div>
-            <ul className={styles.badges} aria-label="Certifications">
-              <li>CRI Seal of Approval</li>
-              <li>ECOLOGO certified</li>
-              <li>WoolSafe approved</li>
-              <li>Safety Data Sheet for every product</li>
-            </ul>
-            <Link className={styles.productsCard} href={productsUrl}>
-              <strong>Want to know exactly what we clean with?</strong>
-              <span>Every product, its certifications and safety data, which fabric gets which product, and how we remove pet urine.</span>
-              <em>See the products we use →</em>
-            </Link>
+            <p className={styles.note}>Kids or pets at home? Keep them off until it is dry, and we will tell you when.</p>
           </section>
 
           {projectGroups.length > 0 ? (
@@ -243,7 +344,7 @@ export default function EcoCleaningPage() {
           </div>
 
           <section className={styles.section} aria-labelledby="pets">
-            <h2 id="pets">Pets at home?</h2>
+            <h2 id="pets">Homes with pets: urine and odour removal</h2>
             <p className={styles.lead}>
               Pet urine is one of the most common reasons people reach out to us. We find every spot with a UV light,
               break the urine down with a biological treatment, flush it out and finish the smell, instead of covering
@@ -265,7 +366,7 @@ export default function EcoCleaningPage() {
           </section>
 
           <section className={styles.section} aria-labelledby="faq">
-            <h2 id="faq">Questions</h2>
+            <h2 id="faq">Eco-friendly cleaning questions</h2>
             <FaqAccordion items={salesFaqs.map((item) => ({ question: item.q, answer: item.a }))} groupName="eco-faq" />
             <p className={styles.note}>
               More questions about the products themselves? See <Link href={`${productsUrl}#faq`}>the products we use</Link>.
@@ -273,7 +374,7 @@ export default function EcoCleaningPage() {
           </section>
 
           <section className={styles.cta} aria-labelledby="cta">
-            <h2 id="cta">Ready for a safer clean?</h2>
+            <h2 id="cta">Ready to book your eco clean?</h2>
             <p>Send us a photo and we will tell you honestly what we can do and what it will cost. No pressure, ever.</p>
             <div className={styles.ctaLinks}>
               <a className={styles.primary} href={siteConfig.smsHref}>Text us a photo</a>

@@ -1421,6 +1421,12 @@
 .home-result-videos h3 {
   margin: 0 0 12px;
   color: var(--brand-green);
+  font-weight: 700;
+}
+
+.home-result-videos summary {
+  color: var(--brand-green);
+  font-weight: 650;
 }
 
 .home-result-videos video {
@@ -1470,16 +1476,15 @@
 .home-video-link:hover, .home-video-link:focus-visible { background: #eef5f1; }
 @media (max-width: 640px) { .home-video-fallback__badge { left: 12px; bottom: 12px; padding: 8px 12px; font-size: 13px; } .home-video-link { display: none; } }
 
-/* Gentle life on the home page: blocks fade in while scrolling, two buttons answer the pointer. */
+/* Gentle life on the home page: blocks slide up a little while scrolling, two buttons answer the pointer.
+   Text stays fully opaque the whole time, so it is never pale or hard to read during the motion. */
 .reveal {
-  opacity: 0;
-  transform: translateY(26px);
+  transform: translateY(18px);
 }
 
 .reveal.is-visible {
-  opacity: 1;
   transform: none;
-  transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
+  transition: transform .5s cubic-bezier(.2, .7, .2, 1);
 }
 
 .home-services-grid .home-service-card.reveal:nth-child(2) { transition-delay: .08s; }
