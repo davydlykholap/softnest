@@ -462,3 +462,13 @@
   margin: 6px 0 0;
   max-width: 760px;
 }
+
+.section .subhead {
+  margin: 34px 0 12px;
+  color: #07543b;
+  font-size: 20px;
+}
+
+.section .steps + .lead {
+  margin-top: 22px;
+}
