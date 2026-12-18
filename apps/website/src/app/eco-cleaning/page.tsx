@@ -23,7 +23,7 @@ const socialImage = heroProject?.image.startsWith("https://cdn.sanity.io/")
   : siteConfig.heroImage;
 const title = "Eco-Friendly, Non-Toxic Carpet & Sofa Cleaning | SoftNest";
 const description =
-  "Kid- and pet-friendly carpet, sofa and upholstery cleaning in Mississauga, Hamilton, Milton and the GTA. Plant-based, certified products, same price.";
+  "Kid- and pet-friendly carpet, sofa and upholstery cleaning across the GTA. Plant-based, certified products at the same price as regular cleaning.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
