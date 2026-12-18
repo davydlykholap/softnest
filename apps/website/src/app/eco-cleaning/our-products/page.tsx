@@ -126,11 +126,11 @@ export default function OurProductsPage() {
           </section>
 
           <section className={styles.section} aria-labelledby="certified">
-            <h2 id="certified">When a job needs stronger products, they are safe and certified too</h2>
+            <h2 id="certified">When a job needs stronger products, we still choose them carefully</h2>
             <p className={styles.lead}>
               Not every problem has an eco-friendly answer. Old pet urine, heavy stains and yellowing sometimes need
               stronger chemistry. Even then, we use only professional products, never household chemistry from a
-              store shelf. Many of them hold independent certifications for their job, and every one comes with an
+              store shelf. Our key products hold independent certifications, and every one comes with an
               official Safety Data Sheet.
             </p>
             <div className={styles.certGrid}>
