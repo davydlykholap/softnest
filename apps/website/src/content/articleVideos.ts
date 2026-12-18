@@ -37,6 +37,7 @@ const articleProjects: Record<string, string> = {
   "most-common-mistakes-removing-sofa-stains-at-home-mississauga":"grey-sofa-two-year-old-pet-family-cleaning-mississauga",
   "sofa-looks-clean-but-dog-and-kids-hidden-dirt-mississauga":"grey-sofa-two-year-old-pet-family-cleaning-mississauga",
   "sofa-turned-yellow-after-storage-or-strong-cleaner-milton":"yellowed-sofa-after-storage-and-diy-cleaner-colour-restoration-milton",
+  "eco-friendly-sofa-cleaning-yellow-stains-strong-chemicals-stoney-creek":"sofa-yellow-stains-from-strong-chemicals-eco-and-oxygen-cleaning-stoney-creek",
   // Photo-only project: no video above the article, but the project page lists this guide first.
   "blood-stain-on-sofa-what-to-do-first-why-soap-and-water-is-not-enough-oakville":"blood-stain-removal-cream-sofa-oakville",
 };
