@@ -155,7 +155,7 @@ test("Eco Cleaning is reachable from desktop and mobile navigation and the quote
     await page.goto("/services/");
     if (width < 980) {
       await page.getByRole("button", { name: "Open menu" }).click();
-      await page.getByRole("navigation", { name: "Mobile navigation" }).getByRole("link", { name: "Eco Cleaning & Our Products", exact: true }).click();
+      await page.getByRole("navigation", { name: "Mobile navigation" }).getByRole("link", { name: "Eco Cleaning", exact: true }).click();
     } else await page.locator(".desktop-nav").getByRole("link", { name: "Eco Cleaning", exact: true }).click();
     await expect(page).toHaveURL(/\/eco-cleaning\/$/);
     await expect(page.getByRole("heading", { level: 1 })).toContainText(/eco-friendly/i);

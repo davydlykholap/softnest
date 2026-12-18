@@ -39,7 +39,7 @@ export default function HomeHero() {
           <HeroActionButtons primaryTone="gold" />
           <ul className="hero__benefits" aria-label="Service benefits">
             <li>
-              <Link prefetch={false} href="/eco-cleaning/" className="hero__benefit-link">
+              <Link prefetch={false} href="/eco-cleaning/our-products/" className="hero__benefit-link">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 18 2 18 2c1 5-1 11-7 12m-1 6c0-3 1-7 5-10" />
                 </svg>
@@ -59,7 +59,7 @@ export default function HomeHero() {
                 <span>
                   {" " + pageText(homeContent.copy, "hero-9") + " "}<br />
                   {" " + pageText(homeContent.copy, "hero-10") + " "}
-                  <small className="hero__benefit-more">Certified products&nbsp;→</small>
+                  <small className="hero__benefit-more">How we keep it safe&nbsp;→</small>
                 </span>
               </Link>
             </li>

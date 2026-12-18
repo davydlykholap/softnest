@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { jsonLd } from "@/seo/structuredData";
 import type { Metadata } from "next";
 import HomeHero from "@/components/HomeHero";
@@ -83,6 +84,21 @@ export default function HomePage() {
         description="Feedback from SoftNest customers after professional upholstery and carpet cleaning appointments."
         reviews={getGoogleReviews()}
       />
+      <section className="eco-strip" aria-labelledby="eco-strip-heading">
+        <div className="eco-strip__inner">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 18 2 18 2c1 5-1 11-7 12m-1 6c0-3 1-7 5-10" />
+          </svg>
+          <div className="eco-strip__text">
+            <h2 id="eco-strip-heading">Kids and pets at home?</h2>
+            <p>Eco-friendly cleaning with plant-based and oxygen products, at the same price as regular cleaning.</p>
+          </div>
+          <div className="eco-strip__actions">
+            <Link prefetch={false} href="/eco-cleaning/" className="eco-strip__primary">Eco Cleaning</Link>
+            <Link prefetch={false} href="/eco-cleaning/our-products/" className="eco-strip__secondary">Our products</Link>
+          </div>
+        </div>
+      </section>
       <HomeSections />
       <SiteFooter />
       {[organizationSchema, websiteSchema, faqSchema].map((schema, index) => (
