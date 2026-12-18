@@ -18,6 +18,7 @@ const workGroups: { title: string; lead?: string; items: { slug: string; note: s
     title: "Eco-friendly cleaning",
     items: [
       { slug: "grey-synthetic-rug-cleaning-mississauga", note: "Cleaned with our eco-friendly products only." },
+      { slug: "sofa-yellow-stains-from-strong-chemicals-eco-and-oxygen-cleaning-stoney-creek", note: "Eco-friendly products cleaned most of the sofa, and oxygen removed yellow stains left by strong chemicals." },
     ],
   },
   {
@@ -362,7 +363,9 @@ export default function EcoCleaningPage() {
             </div>
             <p className={styles.note}>
               Curious how well eco-friendly products really clean? See the result on a{" "}
-              <Link href="/blog/do-eco-friendly-products-clean-a-rug-grey-synthetic-rug-mississauga/">grey rug in Mississauga</Link>.
+              <Link href="/blog/do-eco-friendly-products-clean-a-rug-grey-synthetic-rug-mississauga/">grey rug in Mississauga</Link>, and on a{" "}
+              <Link href="/blog/eco-friendly-sofa-cleaning-yellow-stains-strong-chemicals-stoney-creek/">sofa in Stoney Creek damaged by strong chemicals</Link>,
+              where our eco-friendly products cleaned most of the fabric and oxygen finished the yellow stains.
             </p>
           </section>
 
@@ -526,6 +529,7 @@ export default function EcoCleaningPage() {
               ))}
               <p className={styles.note}>
                 Read more: <Link href="/blog/do-eco-friendly-products-clean-a-rug-grey-synthetic-rug-mississauga/">do eco-friendly products really clean a rug?</Link>,{" "}
+                <Link href="/blog/eco-friendly-sofa-cleaning-yellow-stains-strong-chemicals-stoney-creek/">can eco-friendly products fix a sofa ruined by strong chemicals?</Link>,{" "}
                 <Link href="/blog/how-to-remove-pet-urine-smell-from-couch/">how to remove pet urine smell from a couch</Link>,{" "}
                 <Link href="/blog/uv-light-hidden-stains-linen-sofa-etobicoke/">what a UV light shows on a sofa</Link>{" "}
                 and <Link href="/blog/milky-foam-from-sofa-diy-cleaning-residue-hamilton/">milky foam from a sofa after DIY cleaning</Link>. Or browse <Link href="/our-work/">all our work</Link>.
