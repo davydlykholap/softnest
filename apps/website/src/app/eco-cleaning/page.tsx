@@ -1,4 +1,5 @@
 import FaqAccordion from "@/components/FaqAccordion";
+import LocationReviews from "@/components/locations/LocationReviews";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { locations } from "@/content/locations";
@@ -47,6 +48,13 @@ const workGroups: { title: string; lead?: string; items: { slug: string; note: s
     ],
   },
 ];
+const heroSlug = "sofa-yellow-stains-from-strong-chemicals-eco-and-oxygen-cleaning-stoney-creek";
+const heroProject = getWorkProjects().find((project) => project.slug === heroSlug);
+const heroImageAlt = "Light grey sofa cushion in Stoney Creek, Hamilton, clean and even after our eco-friendly and oxygen cleaning";
+// Social previews want a wide image, so the Sanity CDN crops the portrait photo to 1200 x 630.
+const socialImage = heroProject?.image.startsWith("https://cdn.sanity.io/")
+  ? `${heroProject.image.split("?")[0]}?w=1200&h=630&fit=crop&auto=format`
+  : siteConfig.heroImage;
 const cityNames = locations.map((location) => location.name);
 const cityList = cityNames.length > 1 ? `${cityNames.slice(0, -1).join(", ")} and ${cityNames.at(-1)}` : cityNames.join("");
 const title = "Eco-Friendly Carpet & Upholstery Cleaning, GTA | SoftNest";
@@ -58,15 +66,15 @@ export const metadata: Metadata = {
   description,
   alternates: { canonical: "/eco-cleaning/" },
   openGraph: {
-    title: "Eco-friendly cleaning and the certified products we use | SoftNest Fabric Care",
+    title: "Eco-Friendly Carpet, Sofa & Upholstery Cleaning in the GTA | SoftNest",
     description,
     url: "/eco-cleaning/",
     type: "website",
-    images: [{ url: siteConfig.heroImage, alt: "SoftNest Fabric Care professional upholstery and carpet cleaning" }],
+    images: [{ url: socialImage, alt: heroImageAlt }],
   },
 };
 
-type Product = { name: string; tag: string; points: string[] };
+type Product = { name: string; tag: string; points: string[]; tech?: string[] };
 type Group = { title: string; lead: string; items: string[] };
 
 const ecoProducts: Product[] = [
@@ -74,31 +82,44 @@ const ecoProducts: Product[] = [
     name: "Plant-based carpet and fabric cleaner",
     tag: "Eco · carpets, rugs and fabric",
     points: [
-      "Made from botanical ingredients and readily biodegradable, by a Canadian company in Ontario.",
-      "It holds the Seal of Approval of the Carpet and Rug Institute (CRI), which tested it on mustard, ketchup, hot coffee, grape juice, permanent marker, chocolate syrup and dirty motor oil. Its maker states that, because of this approval, it will not void the warranties of carpet makers such as Shaw or Mohawk.",
-      "There is nothing in it you would not want in your home: no VOCs, EDTA, NTA, optical brighteners, fragrances, dyes, phosphates or alkyl/nonyl phenols. It does not burn and has almost no smell.",
+      "Made from plant-based ingredients and readily biodegradable, by a Canadian company in Ontario.",
+      "It holds the Seal of Approval of the Carpet and Rug Institute (CRI), which tested it on mustard, ketchup, hot coffee, grape juice, permanent marker, chocolate syrup and dirty motor oil.",
+      "No added fragrance, dyes or optical brighteners, and none of the harsh additives that eco labels warn about. It does not burn and has almost no smell.",
       "Its maker describes it as safe around children, pets and people sensitive to chemicals.",
-      "With a mild pH of 9.6 to 9.8, lower than most carpet cleaners, it suits both synthetic and natural fibres, and it deodorizes as it cleans.",
+      "It is mild enough for both synthetic and natural fibres, and it freshens the fabric as it cleans.",
+    ],
+    tech: [
+      "Its maker states that, because of the CRI approval, it will not void the warranties of the major carpet manufacturers.",
+      "Free of VOCs, EDTA, NTA, optical brighteners, fragrances, dyes, phosphates and alkyl/nonyl phenols. No flash point.",
+      "pH 9.6 to 9.8, lower than most carpet cleaners.",
     ],
   },
   {
     name: "ECOLOGO-certified oxygen stain remover",
     tag: "Eco · stains",
     points: [
-      "Certified ECOLOGO under UL 2759 and made in Canada.",
-      "It works with hydrogen peroxide, which means oxygen instead of chlorine, and hydrogen peroxide breaks down into simple water and oxygen.",
-      "Biodegradable, with a natural tangerine oil scent. Its maker states it is accepted for use in Canadian food processing plants.",
-      "Removing stains the eco-friendly way is the hardest part of green cleaning. This product is how we do it, and it brightens and deodorizes the carpet at the same time.",
+      "Certified ECOLOGO, an independent environmental standard for cleaning products, and made in Canada.",
+      "It cleans with oxygen (hydrogen peroxide) instead of chlorine, and simply breaks down into water and oxygen.",
+      "Biodegradable, with a natural tangerine oil scent.",
+      "Removing stains the eco-friendly way is the hardest part of green cleaning. This is how we do it, and it brightens and freshens the carpet at the same time.",
+    ],
+    tech: [
+      "Certified under UL 2759, the ECOLOGO standard for cleaning products run by UL.",
+      "Its maker states it is accepted for use in Canadian food processing plants.",
     ],
   },
   {
     name: "Oxygen cleaning booster",
     tag: "Almost eco · brightening",
     points: [
-      "A powder that combines gentle alkaline cleaners with colour-safe oxygen bleach. An accelerator switches the oxygen on the moment it meets water, and there is no chlorine.",
-      "We use only a quarter to half an ounce per gallon, so very little goes into your home or down the drain.",
-      "It brightens grey traffic lanes, brings colour back to tired upholstery, freshens olefin carpets and rug fringes, and helps correct browning and water marks.",
-      "Because it stays a dry powder until we mix it on site, it is always at full strength.",
+      "Not certified eco, but chlorine-free and used in very small amounts, so very little goes into your home or down the drain.",
+      "A powder that releases active oxygen the moment it meets water, so it brightens without chlorine bleach.",
+      "It brightens grey traffic lanes, brings colour back to tired upholstery, freshens olefin (polypropylene) carpets and rug fringes, and helps correct browning and water marks.",
+      "It stays a dry powder until we mix it on site, so it is always at full strength.",
+    ],
+    tech: [
+      "Gentle alkaline cleaners with colour-safe oxygen bleach and an oxygen accelerator.",
+      "Used at a quarter to half an ounce per gallon of water.",
     ],
   },
 ];
@@ -106,7 +127,7 @@ const ecoProducts: Product[] = [
 const certifications = [
   {
     title: "Every product we use",
-    text: "Every product comes from an established professional manufacturer and is bought from professional cleaning suppliers, never from a store shelf. Each one meets Canada's WHMIS standard and comes with an official Safety Data Sheet, so we always know exactly how to dilute it, what pH it works at and how to use it safely.",
+    text: "Every product comes from an established professional manufacturer and is bought from professional cleaning suppliers, never from a store shelf. Each one meets WHMIS, Canada's safety standard for workplace products, and comes with an official Safety Data Sheet, so we always know exactly how to dilute it and how to use it safely.",
   },
   {
     title: "CRI Seal of Approval",
@@ -118,7 +139,7 @@ const certifications = [
   },
   {
     title: "WoolSafe and fibre approvals",
-    text: "For delicate upholstery we use a fine-fabric prespray approved by WoolSafe, the international wool-safety organisation, and by the textile maker Collins & Aikman. Our gentle solvent prespray also meets its maker's standard for wool-safe balance.",
+    text: "For delicate upholstery we use a fine-fabric prespray approved by WoolSafe, the international wool-safety organisation, and by a major textile manufacturer. Our gentle solvent prespray also meets its maker's standard for wool-safe balance.",
   },
 ];
 
@@ -127,9 +148,9 @@ const fabricGroups: Group[] = [
     title: "Synthetic carpets and rugs",
     lead: "Nylon, polyester and olefin are tough fibres, so here we can choose real cleaning power and finish with a clean rinse.",
     items: [
-      "Our main prespray is a powder with three helpers: an encapsulated enzyme that digests protein soil, a natural citrus solvent (d-limonene) that cuts grease, and a gentle non-ionic surfactant. It is biodegradable and safe for septic systems.",
+      "Our main pre-treatment is a powder with three helpers: an enzyme that digests food and body soil, a natural citrus solvent (d-limonene) that cuts grease, and a gentle, mild soap. It is biodegradable and safe for septic systems.",
       "For the busiest, greyest paths in hallways and family rooms, we add a dedicated traffic-lane cleaner.",
-      "For food, drinks and other organic soil, we use an enzyme prespray.",
+      "For food, drinks and other organic soil, we use an enzyme pre-treatment.",
       "And if you prefer eco-friendly cleaning, our plant-based, CRI-approved cleaner does the job at the same price.",
     ],
   },
@@ -137,7 +158,7 @@ const fabricGroups: Group[] = [
     title: "Sofas and synthetic upholstery",
     lead: "Upholstery needs less water and gentler chemistry than carpet, and we always read the cleaning code on the tag before we start.",
     items: [
-      "A dedicated upholstery prespray lifts everyday soil and the body oils that collect on arms and headrests.",
+      "A dedicated upholstery pre-treatment lifts everyday soil and the body oils that collect on arms and headrests.",
       "When the fabric suits it, our plant-based, CRI-approved cleaner from the eco line works here too, at the same price.",
       "On dull, tired fabric, our oxygen booster brings the colour back.",
     ],
@@ -146,11 +167,11 @@ const fabricGroups: Group[] = [
     title: "Delicate and natural fabrics: wool, cotton, linen, viscose",
     lead: "Natural fibres do not like high pH or too much water. They get a clean that is close to neutral, as little moisture as possible and an acidic finish.",
     items: [
-      "A WoolSafe-approved fine-fabric prespray for delicate upholstery and wool.",
-      "A gentle prespray that cleans with high-grade solvents instead of strong alkali, at a mild pH of about 8. That greatly lowers the risk of light natural fabric turning yellow or brown, or of the dye bleeding, and it meets its maker's wool-safe standard.",
-      "A prespray made especially for natural fibres and wool rugs.",
+      "A WoolSafe-approved fine-fabric pre-treatment for delicate upholstery and wool.",
+      "A gentle pre-treatment that cleans with high-grade solvents instead of strong alkali, at a mild pH of about 8. That greatly lowers the risk of light natural fabric turning yellow or brown, or of the dye bleeding, and it meets its maker's wool-safe standard.",
+      "A pre-treatment made especially for natural fibres and wool rugs.",
       "A low-moisture shampoo for fine fabrics that should not get wet.",
-      "To finish, an acidic rinse that neutralizes alkaline residue and removes leftover detergent. It leaves fibres soft, helps hold dyes in place and prevents browning, and it meets the specifications for stain-resistant carpets. A powdered neutralizing rinse is our second option.",
+      "To finish, a gently acidic rinse that removes leftover soap, which would otherwise attract dirt and can turn fabric yellow. It leaves fibres soft, helps hold dyes in place and prevents browning, and it meets the specifications for stain-resistant carpets. A powdered neutralizing rinse is our second option.",
     ],
   },
 ];
@@ -158,7 +179,7 @@ const fabricGroups: Group[] = [
 const stainGroups: { title: string; text: string }[] = [
   {
     title: "Oxygen stain removers",
-    text: "Besides our ECOLOGO-certified remover, we carry a ready-to-use hydrogen peroxide spotter (1 to 5% peroxide, no phosphates, no VOCs, no rinsing needed) for coffee, soda, wine, blood, urine and vomit. For old coffee, tea, mustard, pigment and wood stains on synthetic fibres, we have a stronger professional oxidizing spotter.",
+    text: "Besides our ECOLOGO-certified remover, we carry a ready-to-use hydrogen peroxide stain remover (1 to 5% peroxide, no phosphates, no VOCs, no rinsing needed) for coffee, soda, wine, blood, urine and vomit. For old coffee, tea, mustard, pigment and wood stains on synthetic fibres, we have a stronger professional oxygen stain remover.",
   },
   {
     title: "Whitening white sofas and mattresses",
@@ -169,8 +190,8 @@ const stainGroups: { title: string; text: string }[] = [
     text: "When fabric has turned yellow or brown from chemical residue, over-wetting or storage, we use a professional acidic corrector (ready-to-use pH about 2.5). It works on nylon, olefin and many natural fibres, and it also removes browning from cotton and jute.",
   },
   {
-    title: "Specialty spotters",
-    text: "Every type of stain needs its own chemistry, so we carry separate spotters for paint, oil and grease, coffee and tea (tannin), protein stains such as blood and food, glue and sticky residue, and rust.",
+    title: "Specialty stain removers",
+    text: "Every type of stain needs its own chemistry, so we carry separate stain removers for paint, oil and grease, coffee and tea, protein stains such as blood and food, glue and sticky residue, and rust.",
   },
 ];
 
@@ -182,7 +203,7 @@ const urineFacts = [
 
 const bioEnzymePoints = [
   "It contains live beneficial bacteria and enzymes. They break down and digest the urine and other organic contamination, so the source of the smell is removed instead of covered.",
-  "Its pH is a neutral 7.0, and it is made to work on almost every kind of urine damage. Its maker states that it neutralizes urine, removes most urine stains and permanently eliminates existing organic odours.",
+  "It is pH-neutral, so it is gentle on fibres and colours, and it is made to work on almost every kind of urine damage. Its maker states that it neutralizes urine, removes most urine stains and permanently eliminates existing organic odours.",
   "It changes the smell right away, but the bacteria and enzymes need time to finish their work, usually 15 to 20 minutes and up to an hour in severe cases.",
   "To work, it has to reach the urine wherever it went: the fabric, the carpet backing, the padding or the cushion foam. That is why we inject it with a syringe deep into the spot when urine has soaked in.",
 ];
@@ -191,17 +212,23 @@ const urineSteps = [
   { title: "Find it", text: "A UV light makes dried urine glow, even where you cannot see it, so we treat every spot and not only the one you know about." },
   { title: "Break it down", text: "We apply our bio-enzyme urine treatment and inject it deep into the soaked spots, then give the bacteria and enzymes the time they need." },
   { title: "Flush it out", text: "We flush the area and extract it, so the broken-down urine leaves your home instead of staying in the foam or padding." },
-  { title: "Neutralize and rinse", text: "Our acidic rinse neutralizes the alkaline urine salts that cause yellow marks and returning smell, and a hydrogen peroxide spotter lifts any yellow stain that is left." },
-  { title: "Finish the smell", text: "For any odour that remains, we use our odour neutralizer and, in severe cases, a professional odour counteractant (pH 6.5, no oxidizers) that bonds with and encapsulates odour. A polymer in it helps the area stay clean longer." },
+  { title: "Neutralize and rinse", text: "Our gently acidic rinse neutralizes the urine salts that cause yellow marks and returning smell, and a hydrogen peroxide stain remover lifts any yellow stain that is left." },
+  { title: "Finish the smell", text: "For any odour that remains, we use our odour neutralizer, which removes odour instead of covering it. In severe cases we add a second, professional odour treatment that locks odour in and helps the area stay clean longer." },
 ];
 
 const odourPoints = [
-  "It removes odour instead of masking it, by bonding with it (chemisorption), counteracting it and absorbing it.",
-  "It contains no enzymes, bacteria, oxidizers or nose-numbing agents, so it works straight away, with no waiting time.",
-  "It is water-based and made of natural plant oils, deionized water and biodegradable organic compounds, at about pH 6.8 when diluted.",
+  "It removes odour instead of masking it: it bonds with odour, counteracts it and absorbs it.",
+  "There are no bleach-type chemicals and no smell-masking tricks in it, so it works straight away, with no waiting time.",
+  "It is water-based and made of natural plant oils, purified water and biodegradable organic compounds.",
   "Its maker describes it as non-toxic, non-irritating, non-flammable, non-staining, non-corrosive and safe on wool.",
   "It keeps working: whenever the area gets damp, it reactivates and stops old deposits from smelling again.",
   "It handles urine, feces, vomit, cat spray, smoke, mould, mildew and decaying organic matter.",
+];
+
+const odourTech = [
+  "Our odour neutralizer works by chemisorption, counteraction and absorption. It contains no enzymes, bacteria, oxidizers or desensitizers, and is about pH 6.8 when diluted.",
+  "The professional odour treatment we add in severe cases is a counteractant at pH 6.5 with no oxidizers. It bonds with and encapsulates odour, and a polymer in it helps stop quick re-soiling.",
+  "Our bio-enzyme urine treatment has a pH of 7.0.",
 ];
 
 const faqs: { q: string; a: string }[] = [
@@ -253,10 +280,12 @@ export default function EcoCleaningPage() {
     "@type": "WebPage",
     "@id": `${pageUrl}#webpage`,
     url: pageUrl,
-    name: "Eco-friendly cleaning and the certified products we use",
+    name: "Eco-friendly carpet, sofa and upholstery cleaning in the GTA, and the certified products we use",
     description,
     inLanguage: "en-CA",
     about: { "@id": organizationId },
+    mainEntity: { "@id": `${pageUrl}#service` },
+    primaryImageOfPage: { "@type": "ImageObject", url: socialImage },
   };
   const workProjects = getWorkProjects();
   const projectGroups = workGroups
@@ -277,7 +306,8 @@ export default function EcoCleaningPage() {
     serviceType: "Eco-friendly carpet and upholstery cleaning",
     url: pageUrl,
     description,
-    image: absoluteUrl(siteConfig.heroImage),
+    image: socialImage.startsWith("http") ? socialImage : absoluteUrl(socialImage),
+    audience: { "@type": "Audience", audienceType: "Households with children, pets or allergies" },
     provider: organizationProvider(),
     areaServed: locations.map((location) => ({ "@type": "City", name: location.name, containedInPlace: { "@type": "AdministrativeArea", name: "Ontario" } })),
   };
@@ -303,44 +333,66 @@ export default function EcoCleaningPage() {
 
       <main className={styles.page}>
         <article className={styles.shell}>
-          <header className={styles.introduction}>
-            <p className={styles.eyebrow}>Eco cleaning</p>
-            <h1>
-              <span>Eco-friendly</span> cleaning, and the safe, certified products we use
-            </h1>
-            <p>
-              Most of our customers have children, pets or allergies, and before we start they all ask the same
-              question: what are you going to use in my home? This page answers it in full. It starts with our
-              eco-friendly line, which costs the same as regular cleaning, and then shows everything else we bring: about
-              30 proven professional products, each made for one fabric or one problem, so most issues are solved in a
-              single visit.
-            </p>
-            <ul className={styles.facts}>
-              <li>Eco-friendly at the same price</li>
-              <li>Certified professional products</li>
-              <li>About 30 products on every visit</li>
-              <li>Oxygen-based, no chlorine</li>
-              <li>Rinsed out, no residue</li>
-            </ul>
-            <nav className={styles.jump} aria-label="On this page">
-              <a href="#eco">Eco-friendly line</a>
-              <a href="#certified">Safe and certified</a>
-              <a href="#by-fabric">By fabric</a>
-              <a href="#stains">Stains and whitening</a>
-              <a href="#odour">Pet urine</a>
-              <a href="#eco-work">Results</a>
-              <a href="#faq">Questions</a>
-            </nav>
+          <header className={styles.hero}>
+            <div className={styles.introduction}>
+              <p className={styles.eyebrow}>Eco cleaning</p>
+              <h1>
+                <span>Eco-friendly</span> carpet, sofa and upholstery cleaning in the GTA
+              </h1>
+              <p className={styles.subtitle}>and the safe, certified products we use</p>
+              <p>
+                Made for homes with children, pets and allergies, and the same price as our regular cleaning. In
+                Mississauga, Milton, Hamilton and across the GTA, we clean with plant-based and oxygen products first,
+                and bring certified professional products for the jobs that need more.
+              </p>
+              <ul className={styles.facts}>
+                <li>Eco-friendly at the same price</li>
+                <li>Oxygen-based, no chlorine</li>
+                <li>Rinsed out, no residue</li>
+                <li>About 30 professional products</li>
+              </ul>
+              <ul className={styles.badges} aria-label="Certifications">
+                <li>CRI Seal of Approval</li>
+                <li>ECOLOGO certified</li>
+                <li>WoolSafe approved</li>
+                <li>Safety Data Sheet for every product</li>
+              </ul>
+              <div className={styles.heroActions}>
+                <Link className={styles.primary} href="/quote/">Get a free quote</Link>
+                <a className={styles.outline} href={siteConfig.smsHref}>Text us a photo</a>
+                <small>Same price as regular cleaning. No pressure, ever.</small>
+              </div>
+            </div>
+            {heroProject ? (
+              <figure className={styles.heroPhoto}>
+                <Link href={`/our-work/projects/${heroProject.slug}/`}>
+                  <Image src={heroProject.image} alt={heroImageAlt} width={1080} height={1440} priority sizes="(max-width: 860px) 90vw, 360px" />
+                </Link>
+                <figcaption>
+                  Yellow stains from strong chemicals, removed with our eco-friendly products and oxygen in Stoney Creek.
+                </figcaption>
+              </figure>
+            ) : null}
           </header>
+
+          <nav className={styles.jump} aria-label="On this page">
+            <a href="#eco">Eco-friendly line</a>
+            <a href="#eco-work">Results</a>
+            <a href="#how-we-use">How we work</a>
+            <a href="#odour">Pet urine</a>
+            <a href="#stains">Stains and whitening</a>
+            <a href="#certified">Safe and certified</a>
+            <a href="#by-fabric">By fabric</a>
+            <a href="#faq">Questions</a>
+          </nav>
 
           <section className={styles.section} aria-labelledby="eco">
             <h2 id="eco">Our eco-friendly cleaning products</h2>
             <div className={styles.priceNote}>
               <strong>Eco-friendly at the same price</strong>
               <span>
-                Choosing eco-friendly cleaning should not cost you more, and with us it does not. A regular carpet or a
-                synthetic sofa is the same price either way. Only some delicate fabrics can occasionally cost a little
-                more, and we always tell you before we start. See our <Link href="/pricing/">prices</Link>.
+                Carpets and synthetic sofas cost the same as with our regular cleaning. A few delicate fabrics can cost
+                a little more, and we always tell you first. See our <Link href="/pricing/">prices</Link>.
               </span>
             </div>
             <p className={styles.lead}>
@@ -358,6 +410,16 @@ export default function EcoCleaningPage() {
                       <li key={point}>{point}</li>
                     ))}
                   </ul>
+                  {product.tech ? (
+                    <details className={styles.details}>
+                      <summary>Technical details</summary>
+                      <ul>
+                        {product.tech.map((point) => (
+                          <li key={point}>{point}</li>
+                        ))}
+                      </ul>
+                    </details>
+                  ) : null}
                 </section>
               ))}
             </div>
@@ -369,146 +431,11 @@ export default function EcoCleaningPage() {
             </p>
           </section>
 
-          <section className={styles.section} aria-labelledby="certified">
-            <h2 id="certified">Our other products are safe and certified too</h2>
-            <p className={styles.lead}>
-              Not every problem has an eco-friendly answer. Old pet urine, heavy stains and yellowing sometimes need
-              stronger chemistry. Even then, we use only professional products, never household chemistry from a
-              store shelf, and each one is certified for its own job: one standard for carpets, another for wool and
-              delicate fabrics, and environmental certification for our eco line.
-            </p>
-            <div className={styles.certGrid}>
-              {certifications.map((item) => (
-                <div key={item.title} className={styles.cert}>
-                  <h3>{item.title}</h3>
-                  <p>{item.text}</p>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          <section className={styles.section} aria-labelledby="by-fabric">
-            <h2 id="by-fabric">The right product for every fabric</h2>
-            <p className={styles.lead}>
-              A product that is perfect for a nylon carpet can damage a wool rug or a linen sofa. That is why we match
-              the chemistry to the fibre before we start, instead of using one cleaner for everything.
-            </p>
-            <div className={styles.purposeList}>
-              {fabricGroups.map((group) => (
-                <section key={group.title} className={styles.purpose} aria-label={group.title}>
-                  <h3>{group.title}</h3>
-                  <p>{group.lead}</p>
-                  <ul>
-                    {group.items.map((item) => (
-                      <li key={item}>{item}</li>
-                    ))}
-                  </ul>
-                </section>
-              ))}
-            </div>
-            <p className={styles.note}>
-              Learn more about our <Link href="/services/carpet-area-rug-cleaning/">carpet and area rug cleaning</Link>,{" "}
-              <Link href="/services/sofa-cleaning/">sofa cleaning</Link> and{" "}
-              <Link href="/services/upholstery-cleaning/">upholstery cleaning</Link>.
-            </p>
-          </section>
-
-          <section className={styles.section} aria-labelledby="stains">
-            <h2 id="stains">Stain removal, whitening and colour correction</h2>
-            <p className={styles.lead}>
-              Because the right product is already in our van, most problems are solved on the first visit, even
-              yellowing, delicate natural fibres and damage left by the wrong cleaner.
-            </p>
-            <div className={styles.solverGrid}>
-              {stainGroups.map((item) => (
-                <div key={item.title} className={styles.solver}>
-                  <h3>{item.title}</h3>
-                  <p>{item.text}</p>
-                </div>
-              ))}
-            </div>
-            <p className={styles.note}>
-              Read how we <Link href="/blog/sofa-turned-yellow-after-storage-or-strong-cleaner-milton/">saved a yellowed sofa in Milton</Link>{" "}
-              and how <Link href="/blog/how-sofa-whitening-works-three-treatments-light-fabric/">sofa whitening works</Link>.
-            </p>
-          </section>
-
-          <section className={styles.section} aria-labelledby="odour">
-            <h2 id="odour">Pet urine and odour removal</h2>
-            <p className={styles.lead}>
-              Pet urine is one of the most common reasons people call us, and one of the hardest jobs to do properly.
-              Fragrance only hides the smell for a few days. To get rid of it for good, the urine itself has to be
-              found, broken down and removed. Here is why it is so stubborn:
-            </p>
-            <ul className={styles.checkList}>
-              {urineFacts.map((fact) => (
-                <li key={fact}>{fact}</li>
-              ))}
-            </ul>
-            <h3 className={styles.subhead}>Our biological urine treatment</h3>
-            <p className={styles.lead}>
-              Our main tool against urine is biological. It breaks urine down the same way nature breaks down any
-              organic matter: with bacteria and enzymes.
-            </p>
-            <ul className={styles.checkList}>
-              {bioEnzymePoints.map((point) => (
-                <li key={point}>{point}</li>
-              ))}
-            </ul>
-            <h3 className={styles.subhead}>How we remove pet urine, step by step</h3>
-            <ol className={styles.steps}>
-              {urineSteps.map((step) => (
-                <li key={step.title}><strong>{step.title}.</strong> {step.text}</li>
-              ))}
-            </ol>
-            <p className={styles.lead}>
-              We will also be honest with you: one visit usually removes the smell, but urine that has soaked deep into
-              foam or padding for months can need a second treatment. We look first and tell you what to expect before
-              we start. Watch us <Link href="/our-work/projects/urine-odour-treatment-sofa-milton/">find urine with a UV light and treat a sofa in Milton</Link>.
-            </p>
-            <h3 className={styles.subhead}>How our odour neutralizer works</h3>
-            <ul className={styles.checkList}>
-              {odourPoints.map((point) => (
-                <li key={point}>{point}</li>
-              ))}
-            </ul>
-            <p className={styles.note}>
-              More on <Link href="/services/pet-stain-odour-removal/">pet stain and odour removal</Link> and{" "}
-              <Link href="/blog/how-urine-odour-treatment-works-on-a-sofa-milton/">how urine odour treatment works on a sofa</Link>.
-            </p>
-          </section>
-
-          <section className={styles.section} aria-labelledby="protect">
-            <h2 id="protect">Fabric and carpet protection</h2>
-            <p className={styles.lead}>
-              Once the clean is done, we can protect it. For upholstery we use a solvent-free protector with a
-              dye-locking ingredient that binds loose dyes and helps stop colours from bleeding, and for carpets a
-              separate protective treatment. Both dry quickly.
-            </p>
-          </section>
-
-          <section className={styles.section} aria-labelledby="how-we-use">
-            <h2 id="how-we-use">How we use our products</h2>
-            <p className={styles.lead}>Good products are only half of the result. The other half is how they are used:</p>
-            <ol className={styles.steps}>
-              <li><strong>Check the fabric.</strong> We read the cleaning code on the tag and look at the fibre, the colour and its condition.</li>
-              <li><strong>Test first.</strong> A hidden spot shows how the fabric and its dyes react before we treat the whole piece.</li>
-              <li><strong>Measure, never guess.</strong> Every product is mixed at its maker&rsquo;s dilution, at the right pH for the fibre.</li>
-              <li><strong>Rinse and neutralize.</strong> We finish with a rinse, so no cleaning product stays behind to attract dirt or turn the fabric yellow.</li>
-              <li><strong>Extract and dry.</strong> Professional extraction pulls the water out, and our air movers help the fabric dry faster.</li>
-            </ol>
-            <p className={styles.note}>
-              Why the last steps matter so much: <Link href="/blog/diy-couch-cleaning-sticky-residue/">DIY couch cleaning and sticky residue</Link> and{" "}
-              <Link href="/blog/what-cleaning-solution-can-i-use-on-my-couch/">what cleaning solution you can use on your couch</Link>.
-            </p>
-          </section>
-
           {projectGroups.length > 0 ? (
             <section className={styles.section} aria-labelledby="eco-work">
               <h2 id="eco-work">See our products at work</h2>
               <p className={styles.lead}>
-                The best proof is the work itself. These are real jobs from homes across the GTA, most of them filmed
-                from start to finish.
+                The best proof is the work itself. These are real jobs from homes across the GTA, many of them on video.
               </p>
               {projectGroups.map((group) => (
                 <section key={group.title} className={styles.workGroup} aria-label={group.title}>
@@ -534,15 +461,179 @@ export default function EcoCleaningPage() {
                 <Link href="/blog/uv-light-hidden-stains-linen-sofa-etobicoke/">what a UV light shows on a sofa</Link>{" "}
                 and <Link href="/blog/milky-foam-from-sofa-diy-cleaning-residue-hamilton/">milky foam from a sofa after DIY cleaning</Link>. Or browse <Link href="/our-work/">all our work</Link>.
               </p>
+              <div className={styles.ctaBand}>
+                <p>Want a result like this on your sofa or carpet?</p>
+                <div>
+                  <Link className={styles.primary} href="/quote/">Get a free quote</Link>
+                  <a className={styles.outline} href={siteConfig.smsHref}>Text us a photo</a>
+                </div>
+              </div>
             </section>
           ) : null}
+
+          <div className={styles.reviews}>
+            <LocationReviews />
+          </div>
+
+          <section className={styles.section} aria-labelledby="how-we-use">
+            <h2 id="how-we-use">How we use our products</h2>
+            <p className={styles.lead}>Good products are only half of the result. The other half is how they are used:</p>
+            <ol className={styles.steps}>
+              <li><strong>Check the fabric.</strong> We read the cleaning code on the tag and look at the fibre, the colour and its condition.</li>
+              <li><strong>Test first.</strong> A hidden spot shows how the fabric and its dyes react before we treat the whole piece.</li>
+              <li><strong>Measure, never guess.</strong> Every product is mixed exactly as its maker says, at the right strength for the fibre.</li>
+              <li><strong>Rinse.</strong> We finish with a rinse, so no cleaning product stays behind to attract dirt or turn the fabric yellow.</li>
+              <li><strong>Extract and dry.</strong> Professional extraction pulls the water out, and our air movers help the fabric dry faster.</li>
+            </ol>
+            <p className={styles.note}>
+              Why the last steps matter so much: <Link href="/blog/diy-couch-cleaning-sticky-residue/">DIY couch cleaning and sticky residue</Link> and{" "}
+              <Link href="/blog/what-cleaning-solution-can-i-use-on-my-couch/">what cleaning solution you can use on your couch</Link>.
+            </p>
+          </section>
+
+          <section className={styles.section} aria-labelledby="odour">
+            <h2 id="odour">Pet urine and odour removal</h2>
+            <p className={styles.lead}>
+              Pet urine is one of the most common reasons people reach out to us, and one of the hardest jobs to do
+              properly. Fragrance only hides the smell for a few days. To get rid of it for good, the urine itself has
+              to be found, broken down and removed. Here is why it is so stubborn:
+            </p>
+            <ul className={styles.checkList}>
+              {urineFacts.map((fact) => (
+                <li key={fact}>{fact}</li>
+              ))}
+            </ul>
+            <h3 className={styles.subhead}>Our biological urine treatment</h3>
+            <p className={styles.lead}>
+              Urine treatment is not part of our eco line. It is a professional product chosen for results, and it
+              works biologically: it breaks urine down the same way nature breaks down any organic matter, with
+              bacteria and enzymes.
+            </p>
+            <ul className={styles.checkList}>
+              {bioEnzymePoints.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+            <h3 className={styles.subhead}>How we remove pet urine, step by step</h3>
+            <ol className={styles.steps}>
+              {urineSteps.map((step) => (
+                <li key={step.title}><strong>{step.title}.</strong> {step.text}</li>
+              ))}
+            </ol>
+            <p className={styles.lead}>
+              We will also be honest with you: one visit usually removes the smell, but urine that has soaked deep into
+              foam or padding for months can need a second treatment. We look first and tell you what to expect before
+              we start. Watch us <Link href="/our-work/projects/urine-odour-treatment-sofa-milton/">find urine with a UV light and treat a sofa in Milton</Link>.
+            </p>
+            <h3 className={styles.subhead}>How our odour neutralizer works</h3>
+            <ul className={styles.checkList}>
+              {odourPoints.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+            <details className={styles.details}>
+              <summary>Technical details</summary>
+              <ul className={styles.checkList}>
+                {odourTech.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
+            </details>
+            <p className={styles.note}>
+              More on <Link href="/services/pet-stain-odour-removal/">pet stain and odour removal</Link> and{" "}
+              <Link href="/blog/how-urine-odour-treatment-works-on-a-sofa-milton/">how urine odour treatment works on a sofa</Link>.
+            </p>
+            <div className={styles.ctaBand}>
+              <p>Pet accident? Text us a photo, and we will tell you honestly what one visit can do.</p>
+              <div>
+                <a className={styles.primary} href={siteConfig.smsHref}>Text us a photo</a>
+                <Link className={styles.outline} href="/quote/">Get a free quote</Link>
+              </div>
+            </div>
+          </section>
+
+          <section className={styles.section} aria-labelledby="stains">
+            <h2 id="stains">Stain removal, whitening and colour correction</h2>
+            <p className={styles.lead}>
+              Because the right product is already in our van, most problems are solved on the first visit, even
+              yellowing, delicate natural fibres and damage left by the wrong cleaner.
+            </p>
+            <div className={styles.solverGrid}>
+              {stainGroups.map((item) => (
+                <div key={item.title} className={styles.solver}>
+                  <h3>{item.title}</h3>
+                  <p>{item.text}</p>
+                </div>
+              ))}
+            </div>
+            <p className={styles.note}>
+              Read how we <Link href="/blog/sofa-turned-yellow-after-storage-or-strong-cleaner-milton/">saved a yellowed sofa in Milton</Link>{" "}
+              and how <Link href="/blog/how-sofa-whitening-works-three-treatments-light-fabric/">sofa whitening works</Link>.
+            </p>
+          </section>
+
+          <section className={styles.section} aria-labelledby="certified">
+            <h2 id="certified">When a job needs stronger products, they are safe and certified too</h2>
+            <p className={styles.lead}>
+              Not every problem has an eco-friendly answer. Old pet urine, heavy stains and yellowing sometimes need
+              stronger chemistry. Even then, we use only professional products, never household chemistry from a
+              store shelf. Many of them hold independent certifications for their job, and every one comes with an
+              official Safety Data Sheet.
+            </p>
+            <div className={styles.certGrid}>
+              {certifications.map((item) => (
+                <div key={item.title} className={styles.cert}>
+                  <h3>{item.title}</h3>
+                  <p>{item.text}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section className={styles.section} aria-labelledby="by-fabric">
+            <h2 id="by-fabric">The right product for every fabric</h2>
+            <p className={styles.lead}>
+              A product that is perfect for a nylon carpet can damage a wool rug or a linen sofa. That is why we match
+              the chemistry to the fibre before we start, instead of using one cleaner for everything.
+            </p>
+            <div className={styles.purposeList}>
+              {fabricGroups.map((group) => (
+                <section key={group.title} className={styles.purpose} aria-label={group.title}>
+                  <h3>{group.title}</h3>
+                  <p>{group.lead}</p>
+                  <details className={styles.details}>
+                    <summary>The products we use</summary>
+                    <ul>
+                      {group.items.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  </details>
+                </section>
+              ))}
+            </div>
+            <p className={styles.note}>
+              Learn more about our <Link href="/services/carpet-area-rug-cleaning/">carpet and area rug cleaning</Link>,{" "}
+              <Link href="/services/sofa-cleaning/">sofa cleaning</Link> and{" "}
+              <Link href="/services/upholstery-cleaning/">upholstery cleaning</Link>.
+            </p>
+          </section>
+
+          <section className={styles.section} aria-labelledby="protect">
+            <h2 id="protect">Fabric and carpet protection</h2>
+            <p className={styles.lead}>
+              Once the clean is done, we can protect it. For upholstery we use a solvent-free protector with a
+              dye-locking ingredient that binds loose dyes and helps stop colours from bleeding, and for carpets a
+              separate protective treatment. Both dry quickly.
+            </p>
+          </section>
 
           <section className={styles.section} aria-labelledby="bulk">
             <h2 id="bulk">Professional quality at fair prices</h2>
             <p className={styles.lead}>
               Professional products cost more than household ones, but we keep our prices fair. We buy our main
-              products, such as our enzyme prespray, in large 36 lb pails instead of small jars. That costs us less,
-              and we pass the saving on to you in our <Link href="/pricing/">prices</Link>.
+              products, such as our enzyme pre-treatment, in large 36 lb pails instead of small jars. That costs us
+              less, and we pass the saving on to you in our <Link href="/pricing/">prices</Link>.
             </p>
           </section>
 
