@@ -3,6 +3,7 @@
 export const cityServiceCoverage: Record<string, "all" | string[]> = {
   mississauga: "all", toronto: "all", brampton: "all", oakville: "all",
   etobicoke: "all", burlington: "all", vaughan: "all", milton: "all", hamilton: "all",
+  markham: "all",
 };
 
 // Public labels and safe quote defaults; no customer data belongs in this map.

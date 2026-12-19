@@ -30,6 +30,9 @@ cropped from the following real photographs:
 - **Hamilton:** “HamiltonOntarioSkylineB (cropped)” by Rick Cordeiro,
   [public domain](https://creativecommons.org/publicdomain/mark/1.0/),
   [source](https://commons.wikimedia.org/wiki/File:HamiltonOntarioSkylineB_(cropped).JPG).
+- **Markham:** “MarkhamCivicCenter11” by Raysonho @ Open Grid Scheduler / Grid Engine,
+  [CC0](https://creativecommons.org/publicdomain/zero/1.0/),
+  [source](https://commons.wikimedia.org/wiki/File:MarkhamCivicCenter11.JPG).
 
 Changes: each source photograph was resized, cropped and encoded as WebP for
 web delivery.

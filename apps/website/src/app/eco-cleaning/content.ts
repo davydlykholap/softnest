@@ -268,7 +268,7 @@ export const productFaqs: Faq[] = [
     a: "Every product we use is a professional product from an established manufacturer, bought from professional suppliers and never from a store shelf. Each one meets Canada's WHMIS standard and comes with an official Safety Data Sheet. On top of that, our key products hold independent certifications for their purpose: the Carpet and Rug Institute Seal of Approval, ECOLOGO (UL 2700) and WoolSafe approval.",
   },
   {
-    q: "Are your products safe for children and pets?",
+    q: "How do you choose products for homes with children and pets?",
     a: "We choose our products with children and pets in mind. Our plant-based cleaner is described by its maker as safe around children, pets and chemically sensitive people, our odour neutralizer as non-toxic and non-irritating, and our peroxide stain remover breaks down into water and oxygen. Just as important, we rinse the fabric and extract the water, so very little is left in it. Please keep children and pets off the item until it is completely dry.",
   },
   {

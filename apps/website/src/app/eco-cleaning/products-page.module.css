@@ -963,3 +963,135 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Expert review fixes: hero review line, certificate thumbnails, theme labels on work cards, phone contact bar. */
+.heroReview {
+  display: grid;
+  gap: 6px;
+  margin-top: 18px;
+}
+
+.introduction .heroReview p.stars {
+  margin: 0;
+  color: var(--forest-dark);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.stars span {
+  color: #d99a00;
+  letter-spacing: 2px;
+}
+
+.stars a {
+  color: var(--forest);
+}
+
+.heroReview blockquote {
+  margin: 0;
+  color: #2b3a33;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.heroReview cite {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 13px;
+  font-style: normal;
+}
+
+.certThumb {
+  width: 120px;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 3px 10px rgba(7, 46, 33, 0.14);
+}
+
+.certMeaning a {
+  color: var(--forest);
+  font-weight: 800;
+}
+
+.workCard em {
+  color: var(--forest);
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.certImages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+  margin-top: 26px;
+}
+
+.certImages figure {
+  display: grid;
+  gap: 8px;
+  width: min(100%, 420px);
+  margin: 0;
+}
+
+.certImages figure:last-child {
+  width: min(100%, 300px);
+}
+
+.certImages img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(7, 46, 33, 0.14);
+}
+
+.certImages a {
+  color: var(--forest);
+  font-weight: 800;
+}
+
+.mobileBar {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .mobileBar {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 50;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 8px;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 -4px 16px rgba(7, 46, 33, 0.14);
+  }
+
+  .mobileBar a {
+    display: grid;
+    place-items: center;
+    min-height: 44px;
+    border: 1.5px solid var(--forest);
+    border-radius: 999px;
+    color: var(--forest-dark);
+    font-size: 15px;
+    font-weight: 800;
+    text-decoration: none;
+  }
+
+  .mobileBar a:first-child {
+    border-color: #f2c94c;
+    background: #f2c94c;
+  }
+
+  .page {
+    padding-bottom: 76px;
+  }
+}

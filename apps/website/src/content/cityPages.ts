@@ -824,6 +824,94 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
     "ctaTitle": "Get an Oakville cleaning quote.",
     "ctaDescription": "Tell us which pieces or carpeted areas need attention. You can text us or use the form, with or without photos.",
     "introductionHeading": "Care for the furniture you have."
+  },
+  "markham": {
+    "metaTitle": "Upholstery & Carpet Cleaning Markham | Sofa & Rug | SoftNest",
+    "metaDescription": "Upholstery, sofa and carpet cleaning in Markham, including Unionville, Cornell and Markham Village. Quick replies by text. Free quotes, tax included.",
+    "heroDescription": "Sofa, upholstery and carpet cleaning in Markham homes. Text us about a family couch, a basement carpet or a few rooms, and we will gladly help you plan the visit.",
+    "introductionParagraphs": [
+      "We clean in Markham houses, townhouses and condos, from Unionville and Markham Village to Cornell, Berczy Village and the towers near Downtown Markham. You can book a single sofa, a set of dining chairs or carpet across several rooms.",
+      "Busy family homes often have a mix of needs: a sectional in the family room, a rug in the basement and stairs that everyone uses. Tell us what matters most and we will check each piece before cleaning. A light grey sofa we cleaned in Markham is shown in our work gallery."
+    ],
+    "services": [
+      {
+        "title": "Sofas and sectionals",
+        "slug": "sofa-cleaning",
+        "description": "Family-room sofas and sectionals are cleaned in place. Tell us the seat count, chaise or recliner sections and the marks that bother you most, and we will check the fabric before treatment."
+      },
+      {
+        "title": "Carpets and basements",
+        "slug": "carpet-area-rug-cleaning",
+        "description": "List bedrooms, finished basements and hallways separately with rough sizes. Basement rooms can dry more slowly, so we talk about airflow and timing before the visit."
+      },
+      {
+        "title": "Carpeted stairs",
+        "slug": "stairs-hallways-cleaning",
+        "description": "Stairs in two- and three-storey homes see the most traffic. Count the steps and landings, and tell us if the stairs are the only route between floors so we can plan drying."
+      }
+    ],
+    "more": "Armchairs, dining chairs, leather furniture, mattresses and pet accidents can be added to the same request. Mention everything you have in mind so one quote covers the whole visit.",
+    "advantages": [
+      {
+        "title": "Quick, friendly replies.",
+        "description": "Text us or use the quote form. We usually reply quickly, and we are happy to answer questions before you decide anything."
+      },
+      {
+        "title": "Each piece checked first.",
+        "description": "Fabric, leather and carpet are inspected individually. Furniture in the same room does not automatically get the same method."
+      },
+      {
+        "title": "Condo and house access planned.",
+        "description": "Tell us about elevators, loading areas, visitor parking or a side basement entrance, and we will plan around them."
+      },
+      {
+        "title": "Honest about results.",
+        "description": "Many stains improve with treatment, but old or set-in marks may remain. We explain what to expect before we start."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do I get a quote in Markham?",
+        "answer": "Text us or use the website form. Tell us what needs cleaning and your area of Markham. Photos are optional. We confirm the final price, tax included, before you book."
+      },
+      {
+        "question": "Do you clean in condos near Downtown Markham?",
+        "answer": "Yes. Let us know about elevator booking, loading areas or visitor parking rules in your building, and we will plan the visit around them."
+      },
+      {
+        "question": "Can you clean carpet in a finished basement?",
+        "answer": "Yes. Give the room sizes and describe how the basement is reached. Basements can dry more slowly, so we share drying advice for your space."
+      },
+      {
+        "question": "How long does a sofa take to dry?",
+        "answer": "Most sofas take about six to eight hours. Thick padding, humidity and airflow can change that, and we give advice for each piece."
+      },
+      {
+        "question": "Can several items be cleaned in one visit?",
+        "answer": "Often, yes. List the furniture, rugs and carpeted areas together so we can plan the time and confirm one tax-inclusive price."
+      },
+      {
+        "question": "Will every stain come out?",
+        "answer": "We cannot promise that. Many marks improve, but old, dyed or previously treated stains may remain. We tell you honestly what to expect before cleaning."
+      }
+    ],
+    "neighbourhoods": [
+      "Unionville",
+      "Markham Village",
+      "Cornell",
+      "Cathedraltown",
+      "Berczy Village",
+      "Wismer",
+      "Angus Glen",
+      "Box Grove",
+      "Thornhill (Markham side)",
+      "Milliken"
+    ],
+    "coverage": "Markham coverage includes houses, townhouses and condos in these neighbourhoods. Furniture, carpet and rug requests can be combined.",
+    "coverageClosing": "For Thornhill, check that the address is on the Markham side, or send your postal code and we will confirm coverage.",
+    "ctaTitle": "Plan your Markham cleaning.",
+    "ctaDescription": "Text us or use the form to list the pieces and rooms you want cleaned. We reply quickly with a clear, tax-inclusive quote.",
+    "introductionHeading": "Help for busy family homes."
   }
 };
 

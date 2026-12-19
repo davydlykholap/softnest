@@ -57,7 +57,7 @@ test("every approved city-service URL is exported, self-canonical and discoverab
       paths.push(path);
     }
   }
-  expect(paths).toHaveLength(90);
+  expect(paths).toHaveLength(100);
   expect((await request.get("/location/oakville/nonexistent-cleaning/")).status()).toBe(404);
   expect((await request.get("/location/nonexistent-city/sofa-cleaning/")).status()).toBe(404);
 });
@@ -69,7 +69,7 @@ test("city and service hubs expose all local pages", async ({ page }) => {
   await directory.getByRole("link", { name: "Sofa & Couch Cleaning", exact: true }).click();
   await expect(page.locator("h1")).toHaveText("Sofa & Couch Cleaning in Oakville");
   await page.locator("footer.site-footer").getByRole("link", { name: "Sofa & Couch Cleaning", exact: true }).click();
-  await expect(page.getByRole("navigation", { name: "Sofa & Couch Cleaning by city", exact: true }).getByRole("link")).toHaveCount(9);
+  await expect(page.getByRole("navigation", { name: "Sofa & Couch Cleaning by city", exact: true }).getByRole("link")).toHaveCount(10);
 });
 
 test("local quote carries city, service and editable sofa selection into a submitted lead", async ({ page }) => {

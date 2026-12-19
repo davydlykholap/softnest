@@ -36,6 +36,7 @@ const aboutSchema = {
     "About SoftNest Fabric Care and our professional upholstery and carpet cleaning approach across the GTA.",
   inLanguage: "en-CA",
   mainEntity: { "@id": organizationId },
+  about: ["Andrey", "Michael", "David"].map((name) => ({ "@type": "Person", name, jobTitle: "Upholstery and carpet cleaning technician", worksFor: { "@id": organizationId } })),
 };
 
 const breadcrumbSchema = {
@@ -99,8 +100,19 @@ export default function AboutPage() {
                 before starting; complete removal or restoration is not promised.
               </p>
               <p className={styles.closing}>
-                You can text us or use the quote form. We would love to hear from you. Photos are optional.
+                You can text us or use the quote form, and we usually reply within minutes. We would love to hear from you. Photos are optional.
                 See examples of completed cleaning on our <Link href="/our-work/">Our Work page</Link>.
+              </p>
+            </div>
+          </section>
+
+          <section className={styles.story} aria-labelledby="our-team">
+            <h2 id="our-team">Who comes to your home</h2>
+            <div className={styles.storyCopy}>
+              <p>
+                Your sofa or carpet is cleaned by one of our own technicians: <strong>Andrey</strong>,{" "}
+                <strong>Michael</strong> or <strong>David</strong>. The same small team does every job, so you always
+                know who is coming, and you can text us any question before or after the visit.
               </p>
             </div>
           </section>

@@ -4,6 +4,7 @@ import SiteHeader from "@/components/SiteHeader";
 import { organizationId, siteConfig } from "@/lib/site";
 import { jsonLd } from "@/seo/structuredData";
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import {
   certifications, ecoPageUrl, ecoProducts, ecoUrl, fabricGroups, productFaqs,
@@ -61,7 +62,7 @@ export default function OurProductsPage() {
             <p className={styles.back}><Link href={ecoUrl}>← Eco Cleaning</Link></p>
             <p className={styles.eyebrow}>Our products</p>
             <h1>
-              The <span>products</span> we clean with
+              Eco-friendly and certified <span>products</span> we clean carpets and sofas with
             </h1>
             <p>
               Want to know exactly what we bring into your home? Here is all of it: our eco-friendly line first, then
@@ -141,6 +142,17 @@ export default function OurProductsPage() {
                 </div>
               ))}
             </div>
+            <div className={styles.certImages}>
+              <figure>
+                <Image src="/images/eco/cri-seal-certificate-benefect-impact.jpg" alt="Carpet and Rug Institute Seal of Approval certificate SOA100788 for Benefect Botanical Impact Cleaner, valid to June 30, 2027" width={1200} height={927} sizes="(max-width: 860px) 90vw, 420px" />
+                <figcaption>CRI Seal of Approval for our plant-based cleaner. <a href="https://carpet-rug.org/soa-solutions/e9c50298-506f-ed11-9562-0022482a49ac/" target="_blank" rel="noopener">Check it →</a></figcaption>
+              </figure>
+              <figure>
+                <Image src="/images/eco/ecologo-certificate-safeblend-oxy-blend-spray-away.jpg" alt="UL ECOLOGO certificate 417341-4270 for Safeblend Oxy Blend Spray Away, valid to July 2, 2027" width={900} height={1165} sizes="(max-width: 860px) 90vw, 300px" />
+                <figcaption>ECOLOGO certificate for our oxygen stain remover. <a href="https://www.safeblend.com/en/products/safeblend-oxy-blend-spray-away/" target="_blank" rel="noopener">Check it →</a></figcaption>
+              </figure>
+            </div>
+            <p className={styles.note}>These certifications belong to the products we use, not to SoftNest as a company.</p>
           </section>
 
           <section className={styles.section} aria-labelledby="by-fabric">

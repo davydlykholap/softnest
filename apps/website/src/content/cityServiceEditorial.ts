@@ -837,6 +837,98 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
         "answer": "Tell us the room and where the smell seems strongest. We can assess the area, but hidden or deep contamination may be difficult to locate or reach completely with surface treatment."
       }
     }
+  },
+  "markham": {
+    "upholstery-cleaning": {
+      "introduction": "Upholstery cleaning in Markham covers the fabric furniture that busy family homes rely on, from living-room sofas to basement chairs. We check each material, treat suitable marks and clean the surfaces agreed in your quote.",
+      "bookingNote": "List the pieces by room and floor, including anything in a finished basement. Care labels are helpful if you have them, and photos are optional.",
+      "visit": "Tell us whether you live in a detached house, townhouse or condo, and how we reach the rooms. Clear small items from the furniture before we arrive.",
+      "question": {
+        "question": "Can furniture on different floors be cleaned in one visit?",
+        "answer": "Yes. List what is upstairs, on the main floor and in the basement. We plan the order of work and the time needed, then confirm one tax-inclusive price."
+      }
+    },
+    "sofa-cleaning": {
+      "introduction": "Sofa and couch cleaning in Markham is done in your home. We inspect the fabric, cushions and stain history, then clean everyday soil and treat suitable marks. A light grey sofa we cleaned in Markham shows how this looks in practice.",
+      "bookingNote": "Tell us the seat count and whether the couch has a chaise, recliner or sofa bed. Describe the marks that bother you most, such as food, drinks or pet spots.",
+      "visit": "Most sofas take about six to eight hours to dry. Plan an evening or weekend when the family can use another seat in the meantime.",
+      "question": {
+        "question": "Can I use the sofa the same evening?",
+        "answer": "Most sofas take about six to eight hours to dry, so a morning visit often leaves the evening free. Thick cushions and humid rooms can take longer, and we give advice on the day."
+      }
+    },
+    "carpet-area-rug-cleaning": {
+      "introduction": "Carpet and rug cleaning in Markham often includes bedrooms, finished basements and loose rugs in family rooms. We check fibre, backing and condition before treating ordinary spots and cleaning the areas you choose.",
+      "bookingNote": "Give approximate room sizes and list each rug separately. Tell us which furniture sits on the carpet and whether you can move lighter pieces yourself.",
+      "visit": "Basement rooms can dry more slowly, especially in humid weather. Keep windows, fans or a dehumidifier available if you have them, and avoid putting furniture back until the carpet is dry.",
+      "question": {
+        "question": "Is it worth cleaning a basement carpet separately from upstairs rooms?",
+        "answer": "It depends on use. Basement playrooms and media rooms often collect more spills, so many families include them. List each area and we will help you decide what to book."
+      }
+    },
+    "sectional-furniture-cleaning": {
+      "introduction": "Sectional cleaning in Markham is planned around the full layout, from corner units to chaises and ottomans. We check the fabric and cushions, then clean the reachable surfaces and treat suitable stains.",
+      "bookingNote": "Describe the shape and list each section, including recliners and loose cushions. A wide photo can help if you wish to send one.",
+      "visit": "Leave the sectional assembled in its usual room. Tell us if it is in a basement or reached by narrow stairs so we can plan access.",
+      "question": {
+        "question": "Do I need to take the sectional apart before the visit?",
+        "answer": "No. Leave it as it is and clear personal items from the seats. We discuss any movement with you rather than having you lift heavy sections."
+      }
+    },
+    "leather-upholstery-cleaning": {
+      "introduction": "Leather cleaning and conditioning in Markham starts with checking the finish, wear and earlier products. We clean the surface gently and condition where suitable, so the furniture feels cared for rather than coated.",
+      "bookingNote": "Tell us which pieces are leather and which are fabric. Mention cracks, fading or wipes and conditioners you have already used.",
+      "visit": "Leave space around the arms and back for inspection. After treatment, keep the furniture uncovered while the products settle as advised.",
+      "question": {
+        "question": "Can cleaning fix faded or cracked leather?",
+        "answer": "Cleaning and conditioning can improve how leather looks and feels, but they do not repair cracks or replace lost colour. We explain what is realistic before we start."
+      }
+    },
+    "armchair-cleaning": {
+      "introduction": "Armchair and recliner cleaning in Markham covers the chairs people use every day, from reading chairs to family-room recliners. We check fabric, seams and mechanisms, then clean the reachable surfaces in your quote.",
+      "bookingNote": "Tell us which chairs recline, have power controls or come with a footstool. List leather chairs separately from fabric ones.",
+      "visit": "Leave the chair in its usual spot with some working space around it. Mention stairs or tight corners if it sits in a basement or upstairs den.",
+      "question": {
+        "question": "Can a power recliner be cleaned without moving it?",
+        "answer": "Usually, yes. We clean the reachable surfaces where the chair stands. Tell us about the cable and controls so we can work around them safely."
+      }
+    },
+    "dining-chair-cleaning": {
+      "introduction": "Dining chair cleaning in Markham helps with the spills that come with family meals and gatherings. We check each seat and back, treat suitable food and drink marks, and clean the upholstered areas agreed.",
+      "bookingNote": "Count the chairs and say whether the seats, backs or both are upholstered. Mention benches or kitchen stools separately.",
+      "visit": "Leave the chairs around the table with a little space to work. Plan time for drying before the next family dinner or celebration.",
+      "question": {
+        "question": "Can dining chairs be ready before a family gathering?",
+        "answer": "Usually, if we plan ahead. Tell us the date of your event, and we will suggest a visit time that leaves enough room for drying."
+      }
+    },
+    "mattress-cleaning": {
+      "introduction": "Mattress surface cleaning in Markham covers the reachable sides of the beds you list. We treat suitable spots and freshen the surface, and explain where older discolouration may remain.",
+      "bookingNote": "List each mattress by size and room, including guest beds in the basement. Tell us about earlier products used on any marks.",
+      "visit": "Remove the bedding before we arrive and leave the room free for airflow afterwards. Plan another place to sleep if drying runs into the evening.",
+      "question": {
+        "question": "Should I clean the children's mattresses at the same time?",
+        "answer": "You can include them in the same request. List each bed and the marks you want treated, and we confirm the total price before booking."
+      }
+    },
+    "stairs-hallways-cleaning": {
+      "introduction": "Carpeted stair and hallway cleaning in Markham covers the busiest routes in two- and three-storey homes. We check step edges, landings and wear, then clean the full flight and hallways you select.",
+      "bookingNote": "Count the steps and landings and estimate hallway lengths. Tell us if the stairs lead to a basement as well as the upper floor.",
+      "visit": "If the stairs are the only route between floors, plan the visit when the family can step lightly or wait for drying.",
+      "question": {
+        "question": "Can we use the stairs right after cleaning?",
+        "answer": "Walk carefully in clean socks if you need to, and avoid outdoor shoes until the carpet is dry. We give drying advice for your stairs on the day."
+      }
+    },
+    "pet-stain-odour-removal": {
+      "introduction": "Pet stain and odour treatment in Markham looks at where accidents have reached, from sofa cushions to basement carpet. We assess the material and earlier products before trying to improve the stain and smell.",
+      "bookingNote": "Describe each affected spot and whether accidents have repeated. Tell us which cleaners you have already tried.",
+      "visit": "Keep pets in another room or a crate until treated areas are fully dry. Judge any remaining smell once everything has dried.",
+      "question": {
+        "question": "Will the smell come back if my pet uses the same spot?",
+        "answer": "It can. Treatment works best when repeat accidents stop. We explain what may remain and how to keep the area dry, but we cannot promise complete odour removal."
+      }
+    }
   }
 };
 
