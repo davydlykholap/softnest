@@ -1095,3 +1095,73 @@
     padding-bottom: 76px;
   }
 }
+
+/* Before/after pair in the hero, made from frames of the Stoney Creek job video. */
+.beforeAfter {
+  position: relative;
+  display: block;
+}
+
+.beforeAfter em {
+  position: absolute;
+  top: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(3, 40, 29, 0.82);
+  color: #fff;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.beforeAfter em:first-of-type {
+  left: 10px;
+}
+
+.beforeAfter em:last-of-type {
+  left: calc(50% + 10px);
+}
+
+/* Small call to action right after the oxygen video. */
+.inlineCta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 22px 0;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: #eef7f1;
+}
+
+.inlineCta strong,
+.inlineCta span {
+  flex-basis: 100%;
+}
+
+.inlineCta span {
+  color: var(--muted);
+}
+
+/* Phone: show the before/after right under the review, before the buttons. */
+@media (max-width: 860px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .introduction {
+    display: contents;
+  }
+
+  .heroPhoto {
+    order: 1;
+    width: 100%;
+    margin-top: 22px;
+  }
+
+  .heroActions {
+    order: 2;
+  }
+}

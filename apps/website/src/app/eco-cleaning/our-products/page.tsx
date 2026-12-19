@@ -12,7 +12,7 @@ import {
 } from "../content";
 import styles from "../products-page.module.css";
 
-const title = "Cleaning Products & Certifications We Use | SoftNest";
+const title = "Eco-Friendly Cleaning Products We Use: CRI & ECOLOGO | SoftNest";
 const description =
   "The plant-based, oxygen and certified professional products we clean carpets, sofas and upholstery with, how each one works, and how we remove pet urine.";
 

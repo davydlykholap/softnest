@@ -198,7 +198,7 @@ export const odourPoints = [
   "It removes odour instead of masking it: it bonds with odour, counteracts it and absorbs it.",
   "There are no bleach-type chemicals and no smell-masking tricks in it, so it works straight away, with no waiting time.",
   "It is water-based and made of natural plant oils, purified water and biodegradable organic compounds.",
-  "Its maker describes it as non-toxic, non-irritating, non-flammable, non-staining, non-corrosive and safe on wool.",
+  "Its maker designed it for use around children and pets, and describes it as non-irritating, non-flammable, non-staining and safe on wool.",
   "It keeps working: whenever the area gets damp, it reactivates and stops old deposits from smelling again.",
   "It handles urine, feces, vomit, cat spray, smoke, mould, mildew and decaying organic matter.",
 ];
@@ -221,7 +221,7 @@ export type Faq = { q: string; a: string };
 // Owner's figures (Dec 2026): natural and wool fabrics cost about $10-20 more on an average sofa; carpet dries in
 // 6-8 hours by the makers' guidance, but with our air movers and an extra 15-20 minutes on site, about 3-4 hours.
 export const dryingAnswer =
-  "Much sooner than you might think. By the makers' guidance, a cleaned carpet dries in 6 to 8 hours. We bring professional air movers, so it dries much faster: we usually leave them running for an extra 15 to 20 minutes before we go, and after that it should be fully dry in about 3 to 4 hours.";
+  "The same day. By the makers' guidance, a cleaned carpet dries in 6 to 8 hours. We bring professional air movers, so it dries much faster: we usually leave them running for an extra 15 to 20 minutes before we go, and after that it should be fully dry in about 3 to 4 hours.";
 
 export const salesFaqs: Faq[] = [
   {
@@ -269,7 +269,7 @@ export const productFaqs: Faq[] = [
   },
   {
     q: "How do you choose products for homes with children and pets?",
-    a: "We choose our products with children and pets in mind. Our plant-based cleaner is described by its maker as safe around children, pets and chemically sensitive people, our odour neutralizer as non-toxic and non-irritating, and our peroxide stain remover breaks down into water and oxygen. Just as important, we rinse the fabric and extract the water, so very little is left in it. Please keep children and pets off the item until it is completely dry.",
+    a: "We choose our products with children and pets in mind. Our plant-based cleaner is described by its maker as safe around children, pets and chemically sensitive people, our odour neutralizer as designed for use around children and pets, and our peroxide stain remover breaks down into water and oxygen. Just as important, we rinse the fabric and extract the water, so very little is left in it. Please keep children and pets off the item until it is completely dry.",
   },
   {
     q: "Can you whiten a white sofa or a mattress?",

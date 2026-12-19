@@ -25,7 +25,10 @@ const heroImageAlt = "Light grey sofa cushion in Stoney Creek, Hamilton, clean a
 const socialImage = heroProject?.image.startsWith("https://cdn.sanity.io/")
   ? `${heroProject.image.split("?")[0]}?w=1200&h=630&fit=crop&auto=format`
   : siteConfig.heroImage;
-const title = "Eco-Friendly Carpet & Sofa Cleaning Toronto & GTA | SoftNest";
+const title = "Plant-Based Eco Carpet & Sofa Cleaning Toronto & GTA | SoftNest";
+const beforeAfterImage = "/images/eco/stoney-creek-sofa-cushion-before-after.webp";
+// Real lengths of the two job videos, for VideoObject.duration.
+const videoDurations: Record<string, string> = { "stoney-creek": "PT13S", milton: "PT12S" };
 const description =
   "Plant-based, fragrance-free carpet, sofa and upholstery cleaning in Toronto and the GTA. Oxygen instead of chlorine. Same price for carpets and synthetics.";
 const certificateImage = "/images/eco/cri-seal-certificate-benefect-impact.jpg";
@@ -93,7 +96,10 @@ export default function EcoCleaningPage() {
     ],
   };
   const videoSchemas = [heroProject, oxygenProject].flatMap((project) =>
-    project ? indexableVideos(project).map((video) => ({ "@context": "https://schema.org", ...videoSchema(video) })) : [],
+    project ? indexableVideos(project).map((video) => {
+      const key = Object.keys(videoDurations).find((name) => project.slug.includes(name));
+      return { "@context": "https://schema.org", ...videoSchema(video), ...(key ? { duration: videoDurations[key] } : {}) };
+    }) : [],
   );
   const faqSchema = {
     "@context": "https://schema.org",
@@ -124,13 +130,6 @@ export default function EcoCleaningPage() {
                 <li>Oxygen instead of chlorine bleach and harsh chemicals.</li>
                 <li>Professional products, the key ones independently certified (CRI, ECOLOGO).</li>
               </ul>
-              <div className={styles.heroActions}>
-                <a className={styles.primary} href={siteConfig.smsHref}>Text us a photo</a>
-                <Link className={styles.outline} href="/quote/">Get a free quote</Link>
-                <small>
-                  We usually reply within minutes and tell you honestly what to expect. <Link href={productsUrl}>See the products we use →</Link>
-                </small>
-              </div>
               <div className={styles.heroReview}>
                 <p className={styles.stars}>
                   <span aria-hidden="true">★★★★★</span> 5.0 on Google ·{" "}
@@ -141,13 +140,24 @@ export default function EcoCleaningPage() {
                   <cite>Kiko44, Google review</cite>
                 </blockquote>
               </div>
+              <div className={styles.heroActions}>
+                <a className={styles.primary} href={siteConfig.smsHref}>Text us a photo</a>
+                <Link className={styles.outline} href="/quote/">Get a free quote</Link>
+                <small>
+                  We usually reply within minutes and tell you honestly what to expect. <Link href={productsUrl}>See the products we use →</Link>
+                </small>
+              </div>
             </div>
             {heroProject ? (
               <figure className={styles.heroPhoto}>
                 <Link href={`/our-work/projects/${heroProject.slug}/`}>
-                  <Image src={heroProject.image} alt={heroImageAlt} width={1080} height={1440} priority sizes="(max-width: 860px) 90vw, 360px" />
+                  <span className={styles.beforeAfter}>
+                    <Image src={beforeAfterImage} alt="The same light grey sofa cushion in Stoney Creek, Hamilton: yellow chemical stains before, clean and even after our plant-based and oxygen cleaning" width={1080} height={720} priority sizes="(max-width: 860px) 92vw, 460px" />
+                    <em>Before</em>
+                    <em>After</em>
+                  </span>
                 </Link>
-                <figcaption>A sofa in Stoney Creek, cleaned with our plant-based cleaner and oxygen.</figcaption>
+                <figcaption>A real sofa cushion in Stoney Creek, before and after our plant-based cleaner and oxygen. Frames from our job video.</figcaption>
               </figure>
             ) : null}
           </header>
@@ -257,6 +267,12 @@ export default function EcoCleaningPage() {
                 </div>
               </div>
             ) : null}
+            <div className={styles.inlineCta}>
+              <strong>Yellowing or old stains on your sofa or carpet?</strong>
+              <span>Text us a photo and we will tell you honestly what oxygen cleaning can do.</span>
+              <a className={styles.primary} href={siteConfig.smsHref}>Text us a photo</a>
+              <a className={styles.outline} href={siteConfig.whatsappHref} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
             <h3 className={styles.subhead}>How oxygen cleaning works</h3>
             <ol className={styles.howSteps}>
               <li>
@@ -287,13 +303,11 @@ export default function EcoCleaningPage() {
             </p>
             <div className={styles.certMeaning}>
               <div>
-                <Image src={certificateImage} alt="" width={1200} height={927} className={styles.certThumb} sizes="120px" />
                 <strong>CRI Seal of Approval</strong>
                 <span>Our plant-based cleaner is lab-tested for cleaning power and low re-soiling, with no sticky residue.</span>
                 <a href={criRegistryUrl} target="_blank" rel="noopener">Check it →</a>
               </div>
               <div>
-                <Image src={ecologoImage} alt="" width={900} height={1165} className={styles.certThumb} sizes="120px" />
                 <strong>ECOLOGO certified</strong>
                 <span>Our oxygen stain remover meets an independent environmental standard that restricts ingredients linked to cancer and other serious health effects.</span>
                 <a href={ecologoMakerUrl} target="_blank" rel="noopener">Check it →</a>
@@ -331,7 +345,7 @@ export default function EcoCleaningPage() {
               </li>
               <li>
                 <strong>We clean, rinse and dry</strong>
-                <span>Andrey, Michael or David cleans with our eco products and rinses well. Carpets usually finish drying in about 3 to 4 hours. We leave our air movers running for an extra 15 to 20 minutes before we go to speed it up.</span>
+                <span>Andrey, Michael or David cleans with our eco products and rinses well. Carpets are dry the same day, usually in about 3 to 4 hours. We leave our air movers running for an extra 15 to 20 minutes before we go to speed it up.</span>
               </li>
             </ol>
             <div className={styles.ctaBand}>
