@@ -122,7 +122,10 @@ export default function HomeSections() {
     </div>
     <p className="home-result-videos-link"><Link href="/our-work/">View more results →</Link></p>
   </section>
-  <HomeFaqExplorer items={homeFaqs} />
+  <HomeFaqExplorer items={homeFaqs.map((item) => item.question === "Are your cleaning products safe for kids and pets?"
+    // Parents and pet owners asking this are exactly who the eco page is for.
+    ? { ...item, link: { href: "/eco-cleaning/", label: "For homes with kids and pets we also offer eco cleaning with plant-based and oxygen products →" } }
+    : item)} />
   <DirectoryFinalCta
     id="quote-cta"
     title={pageText(homeContent.copy, "sections-96")}
