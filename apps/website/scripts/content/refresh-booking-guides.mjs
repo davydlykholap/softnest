@@ -93,7 +93,7 @@ add("how-to-remove-pet-urine-smell-from-couch", `
 
 Let us know whether it was one recent accident or a repeated problem, whether the cushions come off and which products you've tried. There's no need to feel awkward about it. The history helps us understand whether the concern is near the surface or may involve the padding below it.
 
-Our upholstery clean includes deodorizing and sanitizing, with the products and handling chosen for the material. That doesn't tell us how deeply a particular accident has reached. We discuss any additional treatment needed and confirm the agreed work and written total before booking.
+Our upholstery clean includes deodorizing, with the products and handling chosen for the material. That doesn't tell us how deeply a particular accident has reached. We discuss any additional treatment needed and confirm the agreed work and written total before booking.
 
 After the appointment, let the item dry before judging the final smell. If something still concerns you, [contact us about the result](/blog/stains-or-odours-after-professional-cleaning/) so we can review it with you.
 `);
@@ -114,7 +114,7 @@ Many sofa appointments take around one to two hours for the cleaning itself. A l
 
 We use air movers while we work to help with drying; that isn't a promise that the cushions will be dry when we leave. Our [preparation guide](/blog/how-to-prepare-for-upholstery-and-carpet-cleaning/) explains what to arrange before the visit. If the sofa is still damp beyond the estimate we gave you, contact us and describe which areas remain damp rather than covering them or applying strong heat.
 `);
-replace("how-to-know-when-your-sofa-needs-professional-cleaning", "Our cleaning process includes treatment", "Our upholstery service includes stain treatment where needed, deep cleaning with professional extraction equipment, a thorough rinse, deodorizing and sanitizing. We clean all accessible upholstered areas agreed for the visit, including both sides of removable cushions where suitable, and use air movers while we work to help with drying.");
+replace("how-to-know-when-your-sofa-needs-professional-cleaning", "Our cleaning process includes treatment", "Our upholstery service includes stain treatment where needed, deep cleaning with professional extraction equipment, a thorough rinse and deodorizing. We clean all accessible upholstered areas agreed for the visit, including both sides of removable cushions where suitable, and use air movers while we work to help with drying.");
 add("how-to-know-when-your-sofa-needs-professional-cleaning", `
 ## Is cleaning still worth considering on an older sofa?
 
@@ -143,7 +143,7 @@ For the furniture and areas agreed in your quote, our service includes:
 - Stain treatment where needed, suited to the fabric and the type of mark.
 - Deep cleaning with professional extraction equipment.
 - A thorough rinse to recover loosened soil and cleaning solution.
-- Deodorizing and sanitizing with a fabric-appropriate approach.
+- Deodorizing with a fabric-appropriate approach.
 - All accessible upholstered areas, including both sides of removable cushions where suitable.
 - Air movers while we work to help the furniture begin drying.
 
@@ -199,7 +199,7 @@ We'll remind you the day before your appointment and text around 20–30 minutes
 add("what-to-expect-when-softnest-cleans-your-sofa", `
 ## What's included, and what happens afterwards?
 
-The agreed upholstery clean includes stain treatment where needed, professional extraction, a thorough rinse, deodorizing and sanitizing. We clean accessible upholstered areas, including both sides of removable cushions where suitable, and use air movers while we work. See [the full inclusions guide](/blog/what-is-included-in-sofa-cleaning/) if you're planning several pieces.
+The agreed upholstery clean includes stain treatment where needed, professional extraction, a thorough rinse and deodorizing. We clean accessible upholstered areas, including both sides of removable cushions where suitable, and use air movers while we work. See [the full inclusions guide](/blog/what-is-included-in-sofa-cleaning/) if you're planning several pieces.
 
 We review the work and explain drying and aftercare. Payment is collected after the service. If a mark or smell concerns you once the furniture is dry, contact us so we can review it with you and discuss the next step. Our [after-cleaning guide](/blog/stains-or-odours-after-professional-cleaning/) explains what information helps.
 `);
@@ -264,7 +264,7 @@ Photos are welcome if you'd like to share them, but they're optional. You don't 
 
 ## What does the price cover?
 
-Our upholstery cleaning includes stain treatment where needed, deep cleaning with professional extraction equipment, a thorough rinse, deodorizing and sanitizing. We clean all accessible upholstered areas agreed for the visit, including both sides of removable cushions where suitable, and use air movers while we work to help with drying.
+Our upholstery cleaning includes stain treatment where needed, deep cleaning with professional extraction equipment, a thorough rinse and deodorizing. We clean all accessible upholstered areas agreed for the visit, including both sides of removable cushions where suitable, and use air movers while we work to help with drying.
 
 We confirm the written total, including tax, before booking. Mention extra furniture, pet accidents or other concerns early so the quote reflects the work you want. Parking is confirmed with you. See [our quote guide](/blog/upholstery-cleaning-prices-toronto/) and [what's included](/blog/what-is-included-in-sofa-cleaning/) for more detail.
 
@@ -307,7 +307,7 @@ SoftNest provides sofa, upholstery and carpet cleaning across the GTA and Hamilt
 
 // Keep the comparison guide's general checklist; make the SoftNest promises
 // match the owner's confirmed service rather than open-ended guarantees.
-replace("how-to-choose-an-upholstery-cleaning-company", "At SoftNest Fabric Care, we follow these principles", "At SoftNest Fabric Care, we confirm a written, tax-inclusive quote for the agreed work before booking. Our upholstery service includes stain treatment where needed, deep extraction cleaning, a thorough rinse, deodorizing and sanitizing. We clean accessible upholstered areas, including both sides of removable cushions where suitable, and use air movers while we work. Parking and any furniture movement are clarified with you. If something concerns you afterwards, contact us so we can review it together.");
+replace("how-to-choose-an-upholstery-cleaning-company", "At SoftNest Fabric Care, we follow these principles", "At SoftNest Fabric Care, we confirm a written, tax-inclusive quote for the agreed work before booking. Our upholstery service includes stain treatment where needed, deep extraction cleaning, a thorough rinse and deodorizing. We clean accessible upholstered areas, including both sides of removable cushions where suitable, and use air movers while we work. Parking and any furniture movement are clarified with you. If something concerns you afterwards, contact us so we can review it together.");
 add("how-to-choose-an-upholstery-cleaning-company", `
 ## Put the answers together before deciding
 
@@ -324,7 +324,7 @@ function create(slug, title, markdown, services) {
 create("what-is-included-in-sofa-cleaning", "What's Included in Sofa Cleaning at SoftNest?", `
 When you book sofa cleaning, it helps to know exactly what the visit covers. At SoftNest Fabric Care, we confirm the furniture, accessible surfaces and written total before booking, so you can decide with a clear picture of the work.
 
-Our upholstery clean includes stain treatment where needed, deep cleaning with professional extraction equipment, a thorough rinse, deodorizing and sanitizing. We clean all accessible upholstered areas agreed for the visit, including both sides of removable cushions where suitable, and use air movers while we work to help with drying.
+Our upholstery clean includes stain treatment where needed, deep cleaning with professional extraction equipment, a thorough rinse and deodorizing. We clean all accessible upholstered areas agreed for the visit, including both sides of removable cushions where suitable, and use air movers while we work to help with drying.
 
 ## Which parts of the sofa do you clean?
 

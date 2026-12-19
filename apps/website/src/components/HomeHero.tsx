@@ -28,7 +28,7 @@ export default function HomeHero() {
 
         <div className="hero__content mobile-page-hero__copy">
           <h1 id="home-hero-heading" className="hero__title mobile-page-hero__title">
-            A Cleaner Home
+            A Cleaner Home{" "}
             <span className="hero__title-line">Feels <em>Better.</em></span>
           </h1>
           <p className="hero__description mobile-page-hero__description">
@@ -37,6 +37,13 @@ export default function HomeHero() {
             care to refresh your home’s comfort.
           </p>
           <HeroActionButtons primaryTone="gold" />
+          {/* Phones hide the benefits row below, so this one quiet line keeps eco cleaning visible there. */}
+          <Link prefetch={false} href="/eco-cleaning/" className="hero__eco-mobile">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 18 2 18 2c1 5-1 11-7 12m-1 6c0-3 1-7 5-10" />
+            </svg>
+            <span>Plant-based and oxygen cleaning: <u>see what we use&nbsp;→</u></span>
+          </Link>
           <ul className="hero__benefits" aria-label="Service benefits">
             <li>
               <Link prefetch={false} href="/eco-cleaning/our-products/" className="hero__benefit-link">

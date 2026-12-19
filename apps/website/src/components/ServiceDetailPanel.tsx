@@ -2,6 +2,7 @@ import FaqAccordion from "@/components/FaqAccordion";
 import Image from "@/components/ResponsiveImage";
 import ServiceResultCompare from "@/components/ServiceResultCompare";
 import Link from "next/link";
+import { bookingGroups, minimumVisit } from "@/content/bookingPrices";
 import type { Service } from "@/content/services";
 import { getTestimonials } from "@/content/pages";
 import testimonials from "@/content/generated/testimonials.json";
@@ -54,6 +55,21 @@ export default function ServiceDetailPanel({
   const project = getWorkProjects({ service: service.slug })[0];
   const carpetDemo = service.slug === "carpet-area-rug-cleaning";
   const sofaDemo = service.slug === "sofa-cleaning";
+  // "From" prices come straight from the /pricing/ list, so they always match it.
+  const price = (id: string) => bookingGroups.flatMap((group) => group.items).find((item) => item.id === id);
+  const from = (id: string) => { const item = price(id); return item ? "$" + item.min : ""; };
+  const heroPrices: Record<string, string> = {
+    "upholstery-cleaning": `Armchairs from ${from("armchair")}, sofas from ${from("loveseat")}`,
+    "leather-upholstery-cleaning": `Leather armchair ${from("leather-armchair")}, loveseat ${from("leather-loveseat")}, 3-seat sofa ${from("leather-sofa")}`,
+    "sectional-furniture-cleaning": `Sectionals from ${from("sectional-5")} (5 seats)`,
+    "carpet-area-rug-cleaning": `Carpet room ${from("room")}, area rugs $1.50 per sq. ft.`,
+    "mattress-cleaning": `Mattresses from ${from("twin")} (one side)`,
+    "dining-chair-cleaning": `Dining chairs from ${from("dining-seat")} per seat`,
+    "armchair-cleaning": `Armchair ${from("armchair")}, recliner ${from("recliner")}`,
+    "stairs-hallways-cleaning": `Stairs $5 per step, hallway or landing from ${from("hallway")}`,
+    "pet-stain-odour-removal": "Urine treatment $25 per cushion, added to the cleaning",
+  };
+  const heroPrice = heroPrices[service.slug];
   const featuredVideoProject = (featuredVideoProjects[service.slug]
     ? getWorkProjects({ service: service.slug }).find((item) => item.slug === featuredVideoProjects[service.slug])
     : undefined) ?? (project?.media[0]?.type === "video" ? project : undefined);
@@ -92,6 +108,7 @@ export default function ServiceDetailPanel({
             <a className={styles.heroSecondary} href={siteConfig.whatsappHref} target="_blank" rel="noopener noreferrer">WhatsApp</a>
             <Link className={`${styles.heroSecondary} ${styles.heroBooking}`} href="/pricing/#prices"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" /><path d="M16 3v4M8 3v4M3 11h18" /></svg>Prices &amp; booking</Link>
           </div>
+          {heroPrice ? <p className={styles.heroPrice}><strong>{heroPrice}.</strong> Minimum visit ${minimumVisit}, tax included. <Link href="/pricing/#prices">See all prices →</Link></p> : null}
           <p className={styles.heroTrust}>Free written quote, tax included. Rated {siteConfig.reviewScore} on Google.</p>
         </div>
       </section>

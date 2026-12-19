@@ -5,6 +5,7 @@ import { DirectoryFinalCta } from "@/components/DirectoryHubSections";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import LocalWorkEvidence from "@/components/LocalWorkEvidence";
+import LocalJobStories from "./LocalJobStories";
 import ServiceVideoSpotlight from "@/components/ServiceVideoSpotlight";
 import { getWorkProjects } from "@/content/work";
 import LocationReviews from "./LocationReviews";
@@ -57,6 +58,7 @@ export default function CityServicePage({ content }: { content: CityServicePageC
             <p className={styles.coverage}>Coverage includes {location.neighbourhoods.slice(0, 4).join(", ")}. Send your postal code to confirm your appointment.</p>
           </div>
         </section>
+        <LocalJobStories city={location.slug} cityName={location.name} service={service.slug} serviceTitle={profile.title} />
         <section className={styles.questions} aria-labelledby="questions-heading">
           <h2 id="questions-heading">Before you book</h2>
           <div>{faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</div>

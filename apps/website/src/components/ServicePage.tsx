@@ -13,12 +13,10 @@ import styles from "@/app/services/service-page.module.css";
 import "@/app/styles/locations-hub.css";
 
 export default function ServicePage({ service }: { service: Service }) {
-  const priorityCities = ["milton", "oakville", "etobicoke"];
   const localPages = cityServicePages.filter((page) => page.service.slug === service.slug);
   const serviceLocations = localPages.map((page) => page.location);
-  const featuredLocations = priorityCities
-    .map((slug) => serviceLocations.find((location) => location.slug === slug))
-    .filter((location) => location !== undefined);
+  // Every city where this service has a local page, in the site's city order.
+  const featuredLocations = serviceLocations;
   const relatedServices = service.relatedServices.map(getService)
     .filter((related): related is Service => related !== undefined && related.slug !== service.slug);
   const relatedPosts = getRelatedPosts(service.slug).slice(0, 2);

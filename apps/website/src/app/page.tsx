@@ -12,7 +12,7 @@ import "./styles/locations-hub.css";
 import "./styles/home-refinements.css";
 
 export const metadata: Metadata = {
-  title: "SoftNest Fabric Care",
+  title: { absolute: "Upholstery, Sofa & Carpet Cleaning Toronto & GTA | SoftNest" },
   description:
     "Professional upholstery, sofa, couch, sectional and furniture cleaning across the GTA. Pet stain treatment, odour removal and fast-drying service.",
   alternates: { canonical: "/" },

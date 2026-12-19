@@ -44,3 +44,41 @@
   .mobileQuote :global(.hero__actions) { margin: 0; align-items: stretch; }
   .mobileQuote :global(.button) { width: 100%; min-width: 0; }
 }
+
+/* Written stories of real local jobs: unique text for each city page. */
+.stories {
+  margin-top: 56px;
+}
+
+.stories > p {
+  max-width: 720px;
+  color: #4a5a52;
+}
+
+.stories ul {
+  display: grid;
+  gap: 18px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stories li {
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: #f3f8f5;
+}
+
+.stories h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.stories h3 a {
+  color: #0b4a35;
+}
+
+.stories li p {
+  margin: 0;
+  line-height: 1.55;
+}

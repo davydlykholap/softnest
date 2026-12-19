@@ -25,7 +25,7 @@ const serviceSearchItems = services.map(
 );
 
 export const metadata: Metadata = {
-  title: "Services | SoftNest Fabric Care",
+  title: { absolute: "Sofa & Carpet Cleaning Services, Toronto & GTA | SoftNest" },
   description:
     "Explore SoftNest sofa, sectional, upholstery, carpet, mattress, chair, stair and pet stain cleaning services across the GTA.",
   alternates: { canonical: "/services/" },

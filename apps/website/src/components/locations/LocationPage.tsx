@@ -39,7 +39,7 @@ export default function LocationPage({ location }: { location: Location }) {
           <div className="location-page-hero__wash mobile-page-hero__wash" aria-hidden="true" />
           <div className="location-page-hero__copy mobile-page-hero__copy">
             <h1 id="location-page-hero-title" className="mobile-page-hero__title">
-              Upholstery, sofa &amp;<br />carpet cleaning<span>in {location.name}</span>
+              Upholstery, sofa &amp;{" "}<br />carpet cleaning{" "}<span>in {location.name}</span>
             </h1>
             <p className="location-page-hero__description mobile-page-hero__description">{copy.heroDescription}</p>
             <HeroActionButtons

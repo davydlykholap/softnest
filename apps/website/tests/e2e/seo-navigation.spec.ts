@@ -19,7 +19,7 @@ test.beforeEach(async ({ page }) => {
 
 test("homepage title and memorable heading stay intact", async ({ page }) => {
   await page.goto("/");
-  await expect(page).toHaveTitle("SoftNest Fabric Care");
+  await expect(page).toHaveTitle("Upholstery, Sofa & Carpet Cleaning Toronto & GTA | SoftNest");
   await expect(page.locator("h1")).toHaveText("A Cleaner Home Feels Better.", { useInnerText: true });
   await expect(page.locator(".hero__description")).not.toContainText("Hamilton");
 });

@@ -24,7 +24,7 @@ test("every approved city-service URL is exported, self-canonical and discoverab
         const doc = new DOMParser().parseFromString(html, "text/html");
         const main = doc.querySelector("main")!;
         const editorial = main.cloneNode(true) as HTMLElement;
-        editorial.querySelectorAll("#local-work, #reviews").forEach(section => section.remove());
+        editorial.querySelectorAll("#local-work, #local-stories, #reviews").forEach(section => section.remove());
         return { title: doc.title, description: doc.querySelector('meta[name="description"]')?.getAttribute("content"),
           canonical: doc.querySelector('link[rel="canonical"]')?.getAttribute("href"),
           h1Count: doc.querySelectorAll("h1").length, robots: doc.querySelector('meta[name="robots"]')?.getAttribute("content"),
@@ -79,6 +79,8 @@ test("local quote carries city, service and editable sofa selection into a submi
     await route.fulfill({ status: 200, json: { success: true } });
   });
   await page.goto("/location/oakville/sofa-cleaning/");
+  // Let the real analytics script finish first, so it cannot replace the test stub below.
+  await page.waitForLoadState("networkidle");
   await page.evaluate(() => { window.gtag = (...args) => { (window.dataLayer ??= []).push(args); }; });
   await page.locator("main section").first().getByRole("link", { name: "Get a Quote", exact: true }).click();
   await expect(page).toHaveURL(/\/quote\/\?city=oakville&service=sofa-cleaning$/);

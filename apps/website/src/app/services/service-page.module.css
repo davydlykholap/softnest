@@ -745,3 +745,8 @@
 .priceStrip a { display:inline-flex; align-items:center; justify-content:center; min-height:46px; padding:0 24px; border-radius:999px; background:var(--quote-cta-background); color:#000; font-weight:700; text-decoration:none; box-shadow:0 8px 18px rgba(177,128,22,.24); }
 .priceStrip a:hover { background:var(--quote-cta-background-hover); }
 @media (max-width:820px) { .priceStrip a { width:100%; } }
+
+/* "From" price line in the service hero, taken from the pricing list. */
+.heroPrice { margin: 0 0 6px; color: #173f30; font-size: 15px; line-height: 1.45; }
+.heroPrice strong { color: #0b4a35; }
+.heroPrice a { color: #0b4a35; font-weight: 700; white-space: nowrap; }
