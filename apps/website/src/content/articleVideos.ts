@@ -40,8 +40,6 @@ const articleProjects: Record<string, string> = {
   "oxygen-cleaning-sofa-carpet-without-harsh-chemicals":"yellowed-sofa-after-storage-and-diy-cleaner-colour-restoration-milton",
   "sticky-chair-after-too-much-diy-cleaner-mississauga":"armless-chair-sticky-diy-cleaner-residue-mississauga",
   "ceiling-paint-drip-on-sofa-after-renovation-mississauga":"brown-recliner-sofas-paint-drip-diy-cleaner-odour-mississauga",
-  "after-hours-sofa-cleaning-for-a-store-burlington":"recliner-sectional-store-after-hours-cleaning-burlington",
-  "why-the-final-rinse-matters-grey-shag-rug-mississauga":"grey-shag-rug-deep-cleaning-acid-rinse-mississauga",
   "eco-friendly-sofa-cleaning-yellow-stains-strong-chemicals-stoney-creek":"sofa-yellow-stains-from-strong-chemicals-eco-and-oxygen-cleaning-stoney-creek",
   // Photo-only project: no video above the article, but the project page lists this guide first.
   "blood-stain-on-sofa-what-to-do-first-why-soap-and-water-is-not-enough-oakville":"blood-stain-removal-cream-sofa-oakville",
