@@ -59,7 +59,7 @@ export const bookingGroups: BookingGroup[] = [
     title: "Carpet",
     note: "Carpet rooms have their own discount: the 4th room is 20% off, the 5th and any after 30% off. The multi-item discount does not apply to rooms.",
     items: [
-      { id: "room", label: "Room (standard size)", min: 50, max: 50 },
+      { id: "room", label: "Room (standard size)", min: 59, max: 59 },
       { id: "hallway", label: "Hallway", min: 25, max: 30 },
       { id: "landing", label: "Landing", min: 25, max: 30 },
       { id: "stairs", label: "Stairs", note: "$5 per step", min: 5, max: 5, unit: "steps", maxQty: 60 },
