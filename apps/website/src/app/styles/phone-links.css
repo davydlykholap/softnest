@@ -19,27 +19,39 @@
 
   .phone-links {
     flex: 0 0 100%;
-    display: grid;
-    grid-template-columns: repeat(5, auto);
-    justify-content: space-between;
+    display: flex;
     max-height: 48px;
     margin: 4px 0 2px;
     padding: 2px 4px;
-    overflow: hidden;
+    overflow: auto hidden;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    /* The last item fades out to show there is more to swipe to. */
+    mask-image: linear-gradient(90deg, #000 calc(100% - 26px), rgba(0, 0, 0, .3));
     border-radius: 15px;
     background: #f0f6f2;
     transition: max-height .25s ease, margin .25s ease, padding .25s ease, opacity .18s ease, visibility .25s;
   }
 
+  .phone-links--end {
+    mask-image: none;
+  }
+
+  .phone-links::-webkit-scrollbar {
+    display: none;
+  }
+
   .phone-links a {
+    flex: 0 0 auto;
     display: flex;
-    min-width: 48px;
+    /* Five and a half items fit, so the cut-off one invites a swipe. */
+    min-width: calc(100% / 5.6);
     height: 44px;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: 3px;
-    padding: 0 5px;
+    padding: 0 3px;
     border-radius: 12px;
     color: #2f4a3e;
     font-size: 12px;
@@ -109,13 +121,8 @@
 }
 
 @media (max-width: 350px) {
-  .phone-links {
-    padding-inline: 2px;
-  }
-
   .phone-links a {
-    min-width: 44px;
-    padding: 0 2px;
+    min-width: calc(100% / 4.5);
   }
 
   .hero-action-buttons .button {
