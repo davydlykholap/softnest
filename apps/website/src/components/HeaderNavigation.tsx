@@ -68,15 +68,21 @@ export default function HeaderNavigation({
 
   useEffect(() => {
     const root = document.documentElement;
+    let lastY = window.scrollY;
     const updateScrollState = () => {
-      root.classList.toggle("is-page-scrolled", window.scrollY > 48);
+      const y = window.scrollY;
+      root.classList.toggle("is-page-scrolled", y > 48);
+      // Phones: the quick links step aside while reading down and return on the way up.
+      if (y <= 120) root.classList.remove("is-reading-down");
+      else if (Math.abs(y - lastY) > 6) root.classList.toggle("is-reading-down", y > lastY);
+      if (Math.abs(y - lastY) > 6) lastY = y;
     };
 
     updateScrollState();
     window.addEventListener("scroll", updateScrollState, { passive: true });
     return () => {
       window.removeEventListener("scroll", updateScrollState);
-      root.classList.remove("is-page-scrolled");
+      root.classList.remove("is-page-scrolled", "is-reading-down");
     };
   }, []);
 

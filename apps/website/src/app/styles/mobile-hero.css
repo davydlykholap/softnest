@@ -4,7 +4,8 @@
 
   :is(.new-hero-root, .location-page-page--city) .mobile-page-hero {
     width: 100%;
-    min-height: 100svh;
+    /* Short phones: keep the photo tall enough that the sofa starts below the text. */
+    min-height: max(100svh, 800px);
     margin: 0;
     border-radius: 0;
     box-shadow: none;
@@ -25,7 +26,8 @@
   :is(.new-hero-root, .location-page-page--city) .mobile-page-hero .mobile-page-hero__copy {
     width: 100%;
     max-width: none;
-    padding: 94px 22px 0;
+    /* Clears the header and its row of quick links. */
+    padding: 134px 22px 0;
     margin: 0;
     transform: none;
   }

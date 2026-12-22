@@ -4,6 +4,7 @@ import { siteConfig } from "@/lib/site";
 import Link from "next/link";
 import { useSyncExternalStore, type Dispatch, type SetStateAction } from "react";
 import type { NavigationService } from "./navigationData";
+import { PhoneQuickLinks } from "./PhoneQuickLinks";
 
 const subscribeToHydration = () => () => undefined;
 const clientSnapshot = () => true;
@@ -50,6 +51,13 @@ export function MobileHeaderNavigation({ open, mobileServicesOpen, setOpen, setM
           </svg>
         </button>
       </div>
+
+      <PhoneQuickLinks
+        onNavigate={() => {
+          setOpen(false);
+          setMobileServicesOpen(false);
+        }}
+      />
 
       <nav
         className={`mobile-nav ${open ? "mobile-nav--open" : ""}`}

@@ -26,10 +26,15 @@ test("mobile final CTA image starts at the top of the card", async ({ page }) =>
   await page.goto("/");
   const card = page.locator(".site-final-cta");
   await card.scrollIntoViewIfNeeded();
-  const cardBox = await card.boundingBox();
-  const imageBox = await card.locator(".locations-final-cta__image").boundingBox();
-  expect(cardBox).not.toBeNull();
-  expect(imageBox).not.toBeNull();
-  expect(imageBox!.y).toBeCloseTo(cardBox!.y, 0);
-  expect(imageBox!.width).toBeCloseTo(cardBox!.width, 0);
+  // Measured in one step: the page may still be scrolling smoothly.
+  const { cardBox, imageBox } = await card.evaluate((element) => {
+    const box = (target: Element) => {
+      const { y, width, height } = target.getBoundingClientRect();
+      return { y, width, height };
+    };
+    return { cardBox: box(element), imageBox: box(element.querySelector(".locations-final-cta__image")!) };
+  });
+  expect(imageBox.height).toBeGreaterThan(0);
+  expect(imageBox.y).toBeCloseTo(cardBox.y, 0);
+  expect(imageBox.width).toBeCloseTo(cardBox.width, 0);
 });

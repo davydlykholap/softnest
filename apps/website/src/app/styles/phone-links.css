@@ -1,0 +1,140 @@
+/* Quick links under the logo, phones only. Everything else stays in the menu. */
+.phone-links {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .site-header,
+  .is-page-scrolled .site-header {
+    height: auto;
+    flex-wrap: wrap;
+    row-gap: 0;
+    padding: 6px 14px;
+  }
+
+  .site-header > .brand,
+  .mobile-header-actions {
+    min-height: 52px;
+  }
+
+  .phone-links {
+    flex: 0 0 100%;
+    display: grid;
+    grid-template-columns: repeat(5, auto);
+    justify-content: space-between;
+    max-height: 48px;
+    margin: 4px 0 2px;
+    padding: 2px 4px;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #f0f6f2;
+    transition: max-height .25s ease, margin .25s ease, padding .25s ease, opacity .18s ease, visibility .25s;
+  }
+
+  .phone-links a {
+    display: flex;
+    min-width: 48px;
+    height: 44px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    padding: 0 5px;
+    border-radius: 12px;
+    color: #2f4a3e;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+    transition: transform .14s ease, background .14s ease;
+  }
+
+  .phone-links a:active {
+    background: #dcebe2;
+    transform: scale(.93);
+  }
+
+  .phone-links a[aria-current] {
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(7, 84, 59, .13);
+    color: #07543b;
+    font-weight: 700;
+  }
+
+  .phone-links a:focus-visible {
+    outline: 2px solid var(--forest);
+    outline-offset: -2px;
+  }
+
+  .phone-links svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: #3f7a60;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .phone-links__fill {
+    fill: #d3e7db;
+  }
+
+  .phone-links__gold svg {
+    stroke: #a87a1a;
+  }
+
+  .phone-links__gold .phone-links__fill {
+    fill: #f8e4a6;
+  }
+
+  .is-reading-down .site-header:not(:has(.mobile-nav--open)) .phone-links {
+    max-height: 0;
+    margin-block: 0;
+    padding-block: 0;
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .mobile-nav {
+    top: calc(100% + 8px);
+    max-height: calc(100vh - 150px);
+    max-height: calc(100dvh - 150px);
+  }
+
+  /* Pages without the full-screen photo start lower by the height of the quick links. */
+  body:has(.site-header):not(:has(.mobile-page-hero)) {
+    padding-top: 42px;
+  }
+}
+
+@media (max-width: 350px) {
+  .phone-links {
+    padding-inline: 2px;
+  }
+
+  .phone-links a {
+    min-width: 44px;
+    padding: 0 2px;
+  }
+
+  .hero-action-buttons .button {
+    flex: 1 1 auto;
+    padding-inline: 10px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 640px) and (prefers-reduced-motion: reduce) {
+  .phone-links,
+  .phone-links a {
+    transition: none;
+  }
+}
+
+/* City photos show the technician mid-frame: a taller photo keeps the face below the buttons. */
+@media (max-width: 640px) {
+  .location-page-page--city .mobile-page-hero.location-page-hero {
+    min-height: max(100svh, 980px);
+  }
+}

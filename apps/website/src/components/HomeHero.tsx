@@ -32,9 +32,8 @@ export default function HomeHero() {
             <span className="hero__title-line">Feels <em>Better.</em></span>
           </h1>
           <p className="hero__description mobile-page-hero__description">
-            Professional cleaning for the furniture and carpets you live with every
-            day—using fabric-safe products, professional equipment, and meticulous
-            care to refresh your home’s comfort.
+            <span className="hero__offer">Carpet &amp; upholstery cleaning, done with care across the GTA and beyond.</span>{" "}
+            <span className="hero__wish">Here’s to softer, brighter days at home.</span>
           </p>
           <HeroActionButtons primaryTone="gold" />
           <ul className="hero__benefits" aria-label="Service benefits">

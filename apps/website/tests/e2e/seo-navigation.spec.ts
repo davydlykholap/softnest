@@ -41,6 +41,8 @@ test("GA4 configures once on the production host and excludes local previews", a
   });
   await page.goto("https://softnestcare.ca/");
   await expect.poll(analyticsConfigs).toEqual([["config", "G-CM48WEXDDQ"]]);
+  // Files still loading when the check is done must not fail the test.
+  await page.unrouteAll({ behavior: "ignoreErrors" });
 });
 
 test("city service links lead to relevant services with a route back to priority cities", async ({ page }) => {
