@@ -45,10 +45,12 @@ test("sectional seats require a specific valid count", () => {
     items: {
       "quote-category-2": [entry("sectional-1", { sectional_seats: "7+" }, { sectional_seats: "" })],
     },
-    businessAmounts: {},
+    businessAmounts: { "quote-category-2": "1" },
   };
 
-  expect(validateQuoteItems(options, "Individual", answers)?.kind).toBe("exact");
+  expect(validateQuoteItems(options, "Business", answers)?.kind).toBe("exact");
+  // At home the exact number can wait: “7+” is enough to start.
+  expect(validateQuoteItems(options, "Individual", answers)).toBeNull();
   answers.items["quote-category-2"][0].exactQuantities.sectional_seats = "6";
   expect(validateQuoteItems(options, "Individual", answers)?.kind).toBe("exact");
   answers.items["quote-category-2"][0].exactQuantities.sectional_seats = "7";
@@ -149,12 +151,15 @@ test("carpet questions follow the selected surface type", () => {
   const quoteEntry = entry("carpet-1", { carpet_type: "Area rug" });
   const answers = { items: { "quote-category-6": [quoteEntry] }, businessAmounts: {} };
 
-  expect(validateQuoteItems([option], "Individual", answers)?.name).toBe("rug_length_ft");
+  expect(validateQuoteItems([option], "Business", answers)?.name).toBe("rug_length_ft");
+  expect(validateQuoteItems([option], "Individual", answers)).toBeNull();
   quoteEntry.answers.rug_length_ft = "8";
   quoteEntry.answers.rug_width_ft = "10";
   expect(validateQuoteItems([option], "Individual", answers)).toBeNull();
 
   quoteEntry.answers.carpet_type = "Stairs / landing";
+  expect(validateQuoteItems([option], "Business", answers)?.name).toBe("stair_count");
+  quoteEntry.answers.stair_count = "0";
   expect(validateQuoteItems([option], "Individual", answers)?.name).toBe("stair_count");
   quoteEntry.answers.stair_count = "14";
   expect(validateQuoteItems([option], "Individual", answers)).toBeNull();

@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 };
 
 const includedItems = [
-  { title: "Fabric inspection and test", text: "Before we start, we look closely at your fabric and its care label and test in a hidden spot. Then we choose the right cleaning solution for your fabric and your stains from the many we bring with us." },
+  { title: "Fabric inspection", text: "Before we start, we look closely at your fabric and its care label. Then we choose the right cleaning solution for your fabric and your stains from the many we bring with us." },
   { title: "Thorough vacuuming first", text: "We vacuum the whole piece first, including seams and crevices, so dry dust and crumbs are gone before any moisture touches the fabric." },
   { title: "UV check for hidden stains", text: "On delicate fabrics, and whenever it helps, we check with a UV light. It shows marks and soil that your eyes cannot see, so we can treat them too and your furniture is truly clean, not only clean-looking." },
   { title: "Deep cleaning and rinsing", text: "Stain pre-treatment, deep cleaning with professional extraction, and a thorough rinse to take out the loosened dirt and the cleaning solution." },

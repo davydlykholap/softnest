@@ -1,16 +1,9 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 
 // Keep synthetic browser checks independent of third-party analytics loading.
 test.beforeEach(async ({ page }) => {
   await page.route("https://www.googletagmanager.com/**", (route) => route.fulfill({ status: 200, body: "" }));
 });
-
-async function chooseQuoteOption(page: Page, label: string, option: string) {
-  const control = page.getByRole("combobox", { name: label });
-  await control.click();
-  await page.getByRole("option", { name: option, exact: true }).click();
-  return control;
-}
 
 test("hero descriptions use the same responsive typography across page types", async ({ page }) => {
   for (const [width, expectedSize] of [[400, "17px"], [1280, "19px"]] as const) {
@@ -104,12 +97,31 @@ test("location search reaches a city page", async ({ page }) => {
 test("quote form shows useful validation", async ({ page }) => {
   await page.goto("/quote/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("refresh your space");
-  await page.getByRole("textbox", { name: "Your name" }).fill("Test Customer");
+  await page.getByRole("textbox", { name: "First name" }).fill("Test Customer");
   await page.getByRole("textbox", { name: "Phone number" }).fill("4165550123");
-  await page.getByRole("textbox", { name: "Service city", exact: true }).fill("Toronto");
+  await page.getByRole("textbox", { name: "City", exact: true }).fill("Toronto");
   await page.getByRole("textbox", { name: "Anything else we should know?" }).fill("None");
-  await page.getByRole("button", { name: "Get my quote" }).click();
-  await expect(page.locator("#quote-page-error")).toHaveText("Please select at least one item.");
+  await page.getByRole("button", { name: "Get my free quote" }).click();
+  await expect(page.locator("#quote-page-error")).toHaveText("Please pick at least one thing to clean.");
+  await expect(page.locator("#quote-page-error")).toBeInViewport();
+});
+
+test("a home quote needs only an item, a first name, a phone and a city", async ({ page }) => {
+  let payload = "";
+  await page.route("https://api.web3forms.com/submit", async (route) => {
+    payload = route.request().postData() ?? "";
+    await route.fulfill({ status: 200, json: { success: true } });
+  });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/quote/");
+  await page.getByRole("button", { name: "Sofa or couch" }).click();
+  await page.getByRole("textbox", { name: "First name" }).fill("Anna");
+  await page.getByRole("textbox", { name: "Phone number" }).fill("4165550123");
+  await page.getByRole("textbox", { name: "City", exact: true }).fill("Toronto");
+  await page.getByRole("button", { name: "Get my free quote" }).click();
+  await expect(page).toHaveURL(/\/quote\/thank-you\/$/);
+  expect(payload).toContain('name="name"\r\n\r\nAnna');
+  expect(payload).toContain("Sofa 1 — no details given");
 });
 
 test("mobile navigation opens and exposes services", async ({ page }) => {
@@ -158,18 +170,13 @@ test("quote form supports multiple sofas with separate seat counts", async ({ pa
   await page.goto("/quote/");
   await page.getByRole("button", { name: "Sofa or couch" }).click();
 
-  const firstSofa = await chooseQuoteOption(page, "How many seats? for sofa 1", "2");
-  await firstSofa.click();
-  await expect(page.getByRole("option", { name: "2", exact: true })).toBeVisible();
-  await expect(page.getByRole("option", { name: "3", exact: true })).toBeVisible();
-  await expect(page.getByRole("option", { name: "4+", exact: true })).toBeVisible();
-  await expect(page.locator(".quote-select-option.is-active")).toHaveCount(0);
-  await firstSofa.click();
+  const seats = (sofa: number, count: string) => page.getByRole("radiogroup", { name: `How many seats? for sofa ${sofa}` }).getByRole("radio", { name: count, exact: true });
+  await expect(seats(1, "4+")).toBeVisible();
+  await seats(1, "2").check();
   await page.getByRole("button", { name: "+ Add another sofa" }).click();
-
-  const secondSofa = await chooseQuoteOption(page, "How many seats? for sofa 2", "3");
-  await expect(firstSofa).toContainText("2");
-  await expect(secondSofa).toContainText("3");
+  await seats(2, "3").check();
+  await expect(seats(1, "2")).toBeChecked();
+  await expect(seats(2, "3")).toBeChecked();
   await expect(page.getByRole("button", { name: "Remove sofa 2" })).toBeVisible();
 });
 
@@ -183,14 +190,14 @@ test("quote category controls wait for hydration before accepting a click", asyn
   await page.goto("/quote/", { waitUntil: "domcontentloaded" });
   const sofa = page.getByRole("button", { name: "Sofa or couch" });
   await expect(sofa).toBeDisabled();
-  await expect(page.getByRole("textbox", { name: "Your name" })).toBeDisabled();
-  await expect(page.getByRole("button", { name: "Get my quote" })).toBeDisabled();
+  await expect(page.getByRole("textbox", { name: "First name" })).toBeDisabled();
+  await expect(page.getByRole("button", { name: "Get my free quote" })).toBeDisabled();
   releaseScripts();
   await expect(sofa).toBeEnabled();
-  await expect(page.getByRole("textbox", { name: "Your name" })).toBeEnabled();
+  await expect(page.getByRole("textbox", { name: "First name" })).toBeEnabled();
   await sofa.click();
   await expect(sofa).toHaveAttribute("aria-pressed", "true");
-  await expect(page.getByRole("combobox", { name: "How many seats? for sofa 1" })).toBeVisible();
+  await expect(page.getByRole("radiogroup", { name: "How many seats? for sofa 1" })).toBeVisible();
 });
 
 test("directory search waits for hydration before accepting input", async ({ page }) => {
@@ -214,12 +221,11 @@ test("carpet quote reveals inputs for the selected surface type", async ({ page 
   await page.goto("/quote/");
   await page.getByRole("button", { name: "Carpet or rug" }).click();
 
-  const type = await chooseQuoteOption(page, "What type? for carpet / rug 1", "Area rug");
+  await page.getByRole("radio", { name: "Area rug", exact: true }).check();
   await expect(page.getByRole("textbox", { name: "Length (ft) for carpet / rug 1" })).toBeVisible();
   await expect(page.getByRole("textbox", { name: "Width (ft) for carpet / rug 1" })).toBeVisible();
 
-  await type.click();
-  await page.getByRole("option", { name: "Stairs / landing", exact: true }).click();
+  await page.getByRole("radio", { name: "Stairs / landing", exact: true }).check();
   await expect(page.getByRole("textbox", { name: "Number of stairs for carpet / rug 1" })).toBeVisible();
   await expect(page.getByRole("textbox", { name: "Landings for carpet / rug 1" })).toBeVisible();
   await expect(page.getByRole("textbox", { name: "Length (ft) for carpet / rug 1" })).toHaveCount(0);

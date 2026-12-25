@@ -49,8 +49,7 @@ function entryQuestions(
   });
 }
 
-function validateInputQuestion(question: QuickQuestion, value: string) {
-  const required = question.required !== false;
+function validateInputQuestion(question: QuickQuestion, value: string, required: boolean) {
   if (!value) return required ? "required" : null;
   if (question.type === "text") {
     return question.max && value.length > question.max ? "invalid" : null;
@@ -64,6 +63,7 @@ function validateInputQuestion(question: QuickQuestion, value: string) {
   return null;
 }
 
+// People at home may skip any detail and we ask later. A business quote still needs every answer.
 export function validateQuoteItems(
   options: QuoteItemOption[],
   customerType: CustomerType,
@@ -85,7 +85,7 @@ export function validateQuoteItems(
         const entryName = `${option.presentation.entryLabel ?? option.presentation.label} ${entryIndex + 1}`;
 
         if (question.type === "number" || question.type === "text") {
-          if (validateInputQuestion(question, value)) {
+          if (validateInputQuestion(question, value, customerType === "Business" && question.required !== false)) {
             return {
               itemId: option.id,
               entryId: entry.id,
@@ -97,6 +97,7 @@ export function validateQuoteItems(
           continue;
         }
 
+        if (!value && customerType === "Individual") continue;
         const choices = question.choices ?? [];
         if (!choices.includes(value)) {
           return {
@@ -110,6 +111,7 @@ export function validateQuoteItems(
 
         if (isPlusChoice(value)) {
           const exact = entry.exactQuantities[question.name] ?? "";
+          if (!exact && customerType === "Individual") continue;
           if (!/^\d{1,3}$/.test(exact) || Number(exact) < Number(value.slice(0, -1))) {
             return {
               itemId: option.id,
@@ -147,15 +149,16 @@ export function formatItemDetails(
       const entryLabel = option.presentation.entryLabel ?? option.presentation.label;
       const entries = answers.items[option.id] ?? [];
       const entryDetails = entries.map((entry, index) => {
-        const details = entryQuestions(option, customerType, entry)
+        const questions = entryQuestions(option, customerType, entry);
+        const details = questions
           .filter((question) => entry.answers[question.name])
           .map((question) => {
             const value = entry.answers[question.name];
             return `${question.label}: ${isPlusChoice(value)
-              ? entry.exactQuantities[question.name]
+              ? entry.exactQuantities[question.name] || value
               : value}`;
           });
-        return details.length ? `${entryLabel} ${index + 1} — ${details.join(", ")}` : "";
+        return details.length ? `${entryLabel} ${index + 1} — ${details.join(", ")}` : questions.length ? `${entryLabel} ${index + 1} — no details given` : "";
       }).filter(Boolean);
 
       if (customerType === "Business") {

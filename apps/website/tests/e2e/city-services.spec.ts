@@ -84,18 +84,17 @@ test("local quote carries city, service and editable sofa selection into a submi
   await page.evaluate(() => { window.gtag = (...args) => { (window.dataLayer ??= []).push(args); }; });
   await page.locator("main section").first().getByRole("link", { name: "Get a Quote", exact: true }).click();
   await expect(page).toHaveURL(/\/quote\/\?city=oakville&service=sofa-cleaning$/);
-  await expect(page.getByRole("textbox", { name: "Service city", exact: true })).toHaveValue("Oakville");
+  await expect(page.getByRole("textbox", { name: "City", exact: true })).toHaveValue("Oakville");
   expect(await page.evaluate(() => window.dataLayer)).toContainEqual(["event", "quote_click", { source_city: "oakville" }]);
   await expect(page.getByRole("button", { name: "Sofa or couch", exact: true })).toHaveAttribute("aria-pressed", "true");
-  await page.getByRole("textbox", { name: "Your name" }).fill("Local Page Test");
+  await page.getByRole("textbox", { name: "First name" }).fill("Local Page Test");
   await page.getByRole("textbox", { name: "Phone number" }).fill("4165550123");
-  await page.getByRole("textbox", { name: "Service city", exact: true }).fill("Milton");
+  await page.getByRole("textbox", { name: "City", exact: true }).fill("Milton");
   for (const [name, value] of [["How many seats? for sofa 1", "3"], ["Sofa type for sofa 1", "Standard"]]) {
-    await page.getByRole("combobox", { name }).click();
-    await page.getByRole("option", { name: value, exact: true }).click();
+    await page.getByRole("radiogroup", { name }).getByRole("radio", { name: value, exact: true }).check();
   }
   await page.getByRole("textbox", { name: "Anything else we should know?" }).fill("None");
-  await page.getByRole("button", { name: "Get my quote", exact: true }).click();
+  await page.getByRole("button", { name: "Get my free quote", exact: true }).click();
   await expect(page).toHaveURL(/\/quote\/thank-you\/$/);
   expect(payload).toContain('name="landing_page"\r\n\r\n/location/oakville/sofa-cleaning/');
   expect(payload).toContain('name="requested_service"\r\n\r\nsofa-cleaning');
@@ -105,14 +104,14 @@ test("local quote carries city, service and editable sofa selection into a submi
 test("stairs prefill selects the correct carpet subtype; general treatments let users choose the item", async ({ page }) => {
   await page.goto("/quote/?city=brampton&service=stairs-hallways-cleaning");
   await expect(page.getByRole("button", { name: "Carpet or rug", exact: true })).toHaveAttribute("aria-pressed", "true");
-  await expect(page.getByRole("combobox", { name: "What type? for carpet / rug 1" })).toContainText("Stairs / landing");
+  await expect(page.getByRole("radiogroup", { name: "What type? for carpet / rug 1" }).getByRole("radio", { name: "Stairs / landing" })).toBeChecked();
   await page.goto("/quote/?city=milton&service=pet-stain-odour-removal");
   await expect(page.locator(".quote-page-service-context")).toHaveCount(0);
   await expect(page.locator('input[name="requested_service"]')).toHaveValue("pet-stain-odour-removal");
   await expect(page.locator('button[aria-pressed="true"]')).toHaveCount(0);
   await page.goto("/quote/?city=oakville&service=constructor");
   await expect(page.locator(".quote-page-service-context")).toHaveCount(0);
-  await expect(page.getByRole("textbox", { name: "Your name" })).toBeEnabled();
+  await expect(page.getByRole("textbox", { name: "First name" })).toBeEnabled();
 });
 
 for (const width of [390, 1280]) {

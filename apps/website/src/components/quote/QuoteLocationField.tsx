@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { quoteLocationValue } from "@/lib/locationSearch";
 
@@ -10,13 +11,15 @@ export function QuoteLocationInputs({ individual, cityValue = "", postalCode = "
   cityValue?: string;
   postalCode?: string;
 }) {
+  const [showPostal, setShowPostal] = useState(false);
   return <>
     <label className="quote-page-field">
-      <span>{individual ? "Service city" : "Service city or postal code"}</span>
+      <span>{individual ? "City" : "City or postal code"}</span>
       <input key={cityValue || "unknown"} name="service_location" type="text" autoComplete="address-level2"
-        placeholder={individual ? "City" : "City or postal code"} defaultValue={cityValue} minLength={2} maxLength={120} required />
+        defaultValue={cityValue} minLength={2} maxLength={120} required />
     </label>
-    {individual ? <label className="quote-page-field">
+    {individual && !showPostal && !postalCode ? <button type="button" className="quote-page-postal" onClick={() => setShowPostal(true)}>+ Add postal code</button> : null}
+    {individual && (showPostal || postalCode) ? <label className="quote-page-field">
       <span>Postal code (optional)</span>
       <input key={postalCode || "unknown"} name="postal_code" type="text" autoComplete="postal-code"
         placeholder="e.g. L5G 1A1" defaultValue={postalCode} maxLength={10} />

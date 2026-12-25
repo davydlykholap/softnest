@@ -83,17 +83,17 @@ const reviews = [
 const road = [
   {
     place: "Ukraine",
-    text: "We come from here. We made cleaning products and sold them, wholesale and retail. So we know what's inside the bottle.",
+    text: "This is where we're from. We made cleaning products there and sold them, wholesale and retail. So we know what's inside the bottle.",
     flag: <><path fill="#0057b7" d="M0 0h24v8H0z" /><path fill="#ffd700" d="M0 8h24v8H0z" /></>,
   },
   {
     place: "Germany",
-    text: "We lived here for a while. We learned new ways to work, and to do things in the right order without skipping a step.",
+    text: "We lived there for a while and picked up new ways of working. We also learned to do things in order and never skip a step.",
     flag: <><path fill="#111" d="M0 0h24v5.400H0z" /><path fill="#d00" d="M0 5.300h24v5.400H0z" /><path fill="#ffce00" d="M0 10.600h24V16H0z" /></>,
   },
   {
     place: "Canada",
-    text: "Home now. We studied sofa and carpet cleaning in depth here, and SoftNest was born.",
+    text: "This is home now. We studied sofa and carpet cleaning in depth here, and that's how SoftNest was born.",
     flag: <><path fill="#fff" d="M0 0h24v16H0z" /><path fill="#d52b1e" d="M0 0h6v16H0zM18 0h6v16h-6z" /><path fill="#d52b1e" transform="translate(6.600 2.600) scale(.45)" d="M21.790 13 16 16l1 2-4-.750V21h-2v-3.750L7 18l1-2-5.790-3 1-1-1-3.890L5.210 9l1-1L8.500 11.500l-.290-6 2 .5L12 2l1.790 4 2-.5-.290 6L17.790 8l1 1 3-.890-1 3.890z" /></>,
   },
 ];
@@ -113,12 +113,12 @@ const homeCare = [
   },
   {
     title: "We share what we know",
-    text: "What to do with a fresh spill, how to keep your sofa clean for longer. Ask us anything!",
+    text: "We'll show you what to do with a fresh spill and how to keep your sofa clean for longer. Ask us anything!",
     icon: "M4 5h16v11h-9l-4 4v-4H4ZM8 9h8M8 12h5",
   },
   {
     title: "We leave you a little brochure",
-    text: "The most common mistakes people make at home, so store-bought cleaners don't ruin a good sofa.",
+    text: "It covers the most common cleaning mistakes, so a store-bought spray doesn't ruin a good sofa.",
     icon: "M12 6c-2-1.500-5-2-9-2v14c4 0 7 .500 9 2 2-1.500 5-2 9-2V4c-4 0-7 .500-9 2ZM12 6v14",
   },
 ];
@@ -187,7 +187,7 @@ export default function AboutPage() {
                 <WorkVideo item={teamVideo} showTitle={false} />
                 <p className={`${styles.caption} ${styles.text}`}>
                   That&rsquo;s really us! Our customer in Milton liked our work so much that she made this video.{" "}
-                  <Link href="/our-work/projects/carpets-stairs-sofa-cleaning-milton-customer-video/">See her home</Link>
+                  <Link href="/our-work/projects/carpets-stairs-sofa-cleaning-milton-customer-video/">See the whole job</Link>
                 </p>
               </div>
             </div>
@@ -227,33 +227,31 @@ export default function AboutPage() {
                 <h2 id="our-story">Your sofa is not a place for experiments</h2>
                 <p>
                   We know how it goes. Something spills, you grab one spray, then another, then a trick from the
-                  internet. You just wanted to save your sofa! We never judge.
+                  internet. You just wanted to save your sofa! We get it, and we never judge.
                 </p>
                 <p>
-                  We used to make cleaning products ourselves, so we don&rsquo;t guess. We know what to use, when, and how
-                  much. Your kids nap here, and your dog thinks it&rsquo;s his. We think about that too.
+                  We used to make cleaning products ourselves, so we don&rsquo;t have to guess. We know what to use, when, and how much. And we remember who the sofa is for: the kids who nap on it, and the dog who&rsquo;s sure it&rsquo;s his.
                 </p>
               </div>
             </div>
             <ul className={styles.know}>
               <li>
-                <h3>The right one for your fabric</h3>
+                <h3>Gentle with delicate fabrics</h3>
                 <p>
-                  One bottle for everything would be lighter to carry! But milk, blood and pet accidents all need
-                  different care. So we have more than 36 products, and four of them are just for delicate fabrics.
+                  One bottle for everything would be easier to carry! But delicate fabrics need their own care, so we
+                  have four products just for them.
+                </p>
+              </li>
+              <li>
+                <h3>Something for every stain</h3>
+                <p>
+                  Milk, blood and pet accidents all need different care. So we bring several enzyme cleaners, and four
+                  different whitening treatments too.
                 </p>
               </li>
               <li>
                 <h3>Only as much as it needs</h3>
-                <p>We test on a hidden spot first. Then we give each product the time it needs to work, and no more.</p>
-              </li>
-              <li className={styles.text}>
-                <h3>Nothing left behind</h3>
-                <p>
-                  Leftover cleaner makes fabric sticky, and then it{" "}
-                  <Link href="/blog/diy-couch-cleaning-sticky-residue/">gets dirty faster</Link>. So we rinse well and
-                  pull it out together with the dirt.
-                </p>
+                <p>We use the right product, in the right amount, and give it the time it needs to work.</p>
               </li>
             </ul>
           </section>
@@ -262,8 +260,7 @@ export default function AboutPage() {
             <div className={styles.text}>
               <h2 id="our-tools">Yes, we&rsquo;re a little crazy about our tools</h2>
               <p>
-                Two good hand tools were enough. Then we bought one more, because we wanted to clean your sofa even
-                better. We keep learning, and we keep adding special tools for the small, tricky jobs too.
+                We already had two good hand tools. Then we bought a third, because we wanted to clean your sofa even better. We never stop learning, and we keep adding special tools for small, tricky jobs.
               </p>
               <ul className={styles.tools}>
                 <li><strong>$200+</strong> our regular hand tool</li>
@@ -286,13 +283,12 @@ export default function AboutPage() {
           <section className={`${styles.wrap} ${styles.ready}`} aria-labelledby="our-load">
             <h2 id="our-load">Ready for whatever your sofa has seen</h2>
             <ul>
-              <li><strong>36+</strong> cleaning products, for all kinds of fabrics, stains and smells</li>
+              <li><strong>38+</strong> cleaners and treatments, for all kinds of fabrics, stains and smells</li>
               <li><strong>100+ kg</strong> of equipment that we carry into your home</li>
-              <li><strong>50 kg</strong> or so more, waiting in the van just in case</li>
+              <li><strong>50+ kg</strong> more, waiting in the van just in case</li>
             </ul>
             <p>
-              It&rsquo;s a good workout! But this way we don&rsquo;t have to say &ldquo;sorry, we don&rsquo;t have anything
-              for that.&rdquo; Even for a surprise, we almost always have something with us.
+              It&rsquo;s a good workout, and it means we don&rsquo;t have to say &ldquo;sorry, we don&rsquo;t have anything for that.&rdquo; Even when a stain surprises us, we almost always have the right thing with us.
             </p>
           </section>
 
@@ -300,13 +296,11 @@ export default function AboutPage() {
             <div className={`${styles.wrap} ${styles.text}`}>
               <h2 id="our-goal">We stay until it&rsquo;s right</h2>
               <p>
-                We don&rsquo;t come to do the minimum, get paid and leave. If a stain is stubborn, we go over it again. If we
-                need to stay longer, we stay. People say Ukrainians are hard workers, and we do our best to live up to it.
+                We want you to love your sofa again, not just get the job done. If a stain is stubborn, we go over it again. If it takes longer, we stay longer. People say Ukrainians are hard workers, and we do our best to live up to that.
               </p>
               <p>
-                That&rsquo;s why stains almost always come out, old ones too. Once in a while one stays, usually because the
-                wrong product has already burned the fabric. If we see that, we tell you before we start.{" "}
-                <Link href="/our-work/">See real before and afters</Link>
+                That&rsquo;s why stains almost always come out, even old ones. The rare exception is fabric that the wrong product has already burned. If we see that, we&rsquo;ll tell you before we start.{" "}
+                <Link href="/our-work/">See our real before-and-afters</Link>
               </p>
             </div>
           </section>
@@ -344,7 +338,7 @@ export default function AboutPage() {
 
           <section className={`${styles.wrap} ${styles.reviews}`} aria-labelledby="kind-words">
             <h2 id="kind-words">What people say after we leave</h2>
-            <p>We&rsquo;re simple people. We read every review, and each one makes our day.</p>
+            <p>We read every review, and each one makes our day.</p>
             <ul>
               {reviews.map((item) => (
                 <li key={item.name}>
@@ -364,10 +358,9 @@ export default function AboutPage() {
               <div>
                 <h2 id="say-hello">Got a sofa that needs some love?</h2>
                 <p>
-                  Tell us about it. A photo helps, but you don&rsquo;t have to send one. We&rsquo;ll write back with your
-                  price, tax included.
+                  Tell us what happened to it. Send a photo if you have one, and we&rsquo;ll write back with your price, tax included.
                 </p>
-                <p>Just need advice about a stain? Ask us too. We&rsquo;re happy to help.</p>
+                <p>Just need some advice about a stain? Write to us anyway. We&rsquo;re happy to help.</p>
                 <div className={styles.actions}>
                   <Link className={styles.primary} href="/quote/">Get a free quote</Link>
                   <a href={siteConfig.smsHref}>Text us</a>

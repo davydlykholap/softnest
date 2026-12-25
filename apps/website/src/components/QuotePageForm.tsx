@@ -18,7 +18,7 @@ import { integrations } from "@/lib/integrations";
 import { useHydrated } from "@/lib/useHydrated";
 import { submitQuote } from "@/domain/quote";
 import { attributionStorageKey } from "@/lib/marketingAttribution";
-import { QuoteOptionCard } from "@/components/quote/QuoteOptionCard";
+import { QuoteItemDetails, QuoteOptionCard } from "@/components/quote/QuoteOptionCard";
 import { QuoteContactFields } from "@/components/quote/QuoteContactFields";
 import type { QuoteCity } from "@/components/quote/QuoteLocationField";
 import { serviceOptions } from "@/components/quote/quoteOptions";
@@ -55,10 +55,7 @@ function QuoteForm({ cities, initialService = "" }: { cities: QuoteCity[]; initi
   const isInteractive = useHydrated();
   const router = useRouter();
   const [customerType, setCustomerType] = useState<"Individual" | "Business">("Individual");
-  const [{ selected, activeDetailId }, setSelectionState] = useState({
-    selected: initialCategory ? [initialCategory] : [] as string[],
-    activeDetailId: initialCategory ?? "",
-  });
+  const [selected, setSelected] = useState<string[]>(initialCategory ? [initialCategory] : []);
   const [quoteItems, setQuoteItems] = useState<Record<string, QuoteEntry[]>>(() => initialCategory ? {
     [initialCategory]: [{ id: "quote-entry-1", answers: { ...initialProfile?.answers }, exactQuantities: {} }],
   } : {});
@@ -67,11 +64,12 @@ function QuoteForm({ cities, initialService = "" }: { cities: QuoteCity[]; initi
   const [phone, setPhone] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [sent, setSent] = useState(false);
-  const [error, setError] = useState("");
+  const [error, setErrorState] = useState({ message: "", place: "form" as "form" | "items" });
+  const setError = useCallback((message: string, place: "form" | "items" = "form") => setErrorState({ message, place }), []);
+  const itemsRef = useRef<HTMLFieldSetElement>(null);
   const openedAt = useRef(0);
   const submissionInFlight = useRef(false);
   const quoteStarted = useRef(false);
-  const collapseCleanupTimers = useRef<Record<string, ReturnType<typeof setTimeout>>>({});
   const selectedSet = useMemo(() => new Set(selected), [selected]);
   const selectedOptions = useMemo(
     () => serviceOptions.filter((option) => selectedSet.has(option.id)),
@@ -83,60 +81,18 @@ function QuoteForm({ cities, initialService = "" }: { cities: QuoteCity[]; initi
     exactQuantities: {},
   }), []);
 
+  // Answers stay in memory, so an item tapped off by accident comes back filled in.
   const toggleOption = useCallback((id: string) => {
     setError("");
-    const existingCleanup = collapseCleanupTimers.current[id];
-    if (existingCleanup) {
-      clearTimeout(existingCleanup);
-      delete collapseCleanupTimers.current[id];
-    }
+    setSelected((current) => current.includes(id) ? current.filter((item) => item !== id) : [...current, id]);
+    setQuoteItems((current) => current[id]?.length ? current : { ...current, [id]: [createEntry()] });
+  }, [createEntry, setError]);
 
-    const isSelected = selectedSet.has(id);
-    const willDeselect = isSelected && activeDetailId === id;
-
-    setSelectionState((current) => {
-      if (current.selected.includes(id)) {
-        if (current.activeDetailId !== id) {
-          return { ...current, activeDetailId: id };
-        }
-        return {
-          selected: current.selected.filter((item) => item !== id),
-          activeDetailId: "",
-        };
-      }
-      return { selected: [...current.selected, id], activeDetailId: id };
-    });
-
-    if (!isSelected) {
-      setQuoteItems((current) => current[id]?.length
-        ? current
-        : { ...current, [id]: [createEntry()] });
-    } else if (willDeselect) {
-      collapseCleanupTimers.current[id] = setTimeout(() => {
-        setQuoteItems((current) => {
-          const next = { ...current };
-          delete next[id];
-          return next;
-        });
-        setBusinessAmounts((current) => {
-          const next = { ...current };
-          delete next[id];
-          return next;
-        });
-        delete collapseCleanupTimers.current[id];
-      }, 340);
-    }
-  }, [activeDetailId, createEntry, selectedSet]);
-
-  const activateOption = useCallback((id: string) => {
-    setSelectionState((current) => ({ ...current, activeDetailId: id }));
-  }, []);
-
-  const deactivateOption = useCallback((id: string) => {
-    setSelectionState((current) => current.activeDetailId === id
-      ? { ...current, activeDetailId: "" }
-      : current);
-  }, []);
+  const askForItem = useCallback(() => {
+    setError("Please pick at least one thing to clean.", "items");
+    itemsRef.current?.scrollIntoView({ block: "start" });
+    itemsRef.current?.querySelector<HTMLElement>("button")?.focus({ preventScroll: true });
+  }, [setError]);
 
   const addEntry = useCallback((id: string) => {
     setQuoteItems((current) => ({
@@ -175,35 +131,35 @@ function QuoteForm({ cities, initialService = "" }: { cities: QuoteCity[]; initi
   }, []);
 
   const changeCustomerType = useCallback((nextType: "Individual" | "Business") => {
-    Object.values(collapseCleanupTimers.current).forEach(clearTimeout);
-    collapseCleanupTimers.current = {};
     setCustomerType(nextType);
-    setSelectionState({ selected: [], activeDetailId: "" });
+    setSelected([]);
     setQuoteItems({});
     setBusinessAmounts({});
     setError("");
-  }, []);
+  }, [setError]);
 
   useEffect(() => {
     openedAt.current = Date.now();
-    return () => {
-      Object.values(collapseCleanupTimers.current).forEach(clearTimeout);
-      collapseCleanupTimers.current = {};
-    };
   }, []);
 
   const submit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     if (submissionInFlight.current) return;
     if (!selected.length) {
-      setError("Please select at least one item.");
+      askForItem();
       return;
     }
 
     const formData = new FormData(event.currentTarget);
     const formElement = event.currentTarget;
     const website = String(formData.get("website") ?? "");
-    if (website || Date.now() - openedAt.current < 800) return;
+    if (website) return;
+    // Bots submit instantly. Hold a very early request for a moment instead of losing a real one.
+    const early = 800 - (Date.now() - openedAt.current);
+    if (early > 0) {
+      window.setTimeout(() => formElement.requestSubmit(), early);
+      return;
+    }
 
     try {
       const lastSubmission = Number(window.sessionStorage.getItem(lastQuoteStorageKey) ?? "0");
@@ -223,7 +179,7 @@ function QuoteForm({ cities, initialService = "" }: { cities: QuoteCity[]; initi
         ? phoneDigits.slice(1)
         : phoneDigits;
     if (name.length < 2 || name.length > 80) {
-      setError("Please enter your name.");
+      setError("Please enter your first name.");
       return;
     }
     if (localPhoneDigits.length !== 10) {
@@ -232,7 +188,7 @@ function QuoteForm({ cities, initialService = "" }: { cities: QuoteCity[]; initi
     }
     const serviceLocation = String(formData.get("service_location") ?? "").trim();
     if (serviceLocation.length < 2 || serviceLocation.length > 120) {
-      setError(customerType === "Individual" ? "Please enter the service city." : "Please enter the service city or postal code.");
+      setError(customerType === "Individual" ? "Please enter your city." : "Please enter your city or postal code.");
       return;
     }
     formData.set("service_location", serviceLocation);
@@ -263,11 +219,10 @@ function QuoteForm({ cities, initialService = "" }: { cities: QuoteCity[]; initi
       businessAmounts,
     });
     if (itemError) {
-      setSelectionState((current) => ({ ...current, activeDetailId: itemError.itemId }));
-      setError(itemError.message);
+      setError(itemError.message, "items");
       window.setTimeout(() => {
         const selector = itemError.kind === "amount"
-          ? `#quote-item-details-${itemError.itemId} .quote-page-option__amount input`
+          ? `#quote-item-details-${itemError.itemId} .quote-page-question--amount input`
           : itemError.entryId && itemError.name
             ? `[data-quote-entry="${itemError.entryId}"] ${itemError.kind === "exact"
               ? `[data-quote-exact="${itemError.name}"]`
@@ -335,6 +290,10 @@ function QuoteForm({ cities, initialService = "" }: { cities: QuoteCity[]; initi
     }
   };
 
+  const errorMessage = (
+    <p className="quote-page-error" id="quote-page-error" role="alert">{error.message}</p>
+  );
+
   if (sent) {
     return (
       <div className="quote-page-success" role="status" aria-live="polite">
@@ -400,16 +359,46 @@ function QuoteForm({ cities, initialService = "" }: { cities: QuoteCity[]; initi
         <h1>Let’s refresh your space.</h1>
         <p>
           {customerType === "Business"
-            ? "Tell us about the furniture and carpets in your business space. We’ll recommend a practical cleaning plan and follow up with a clear quote."
-            : "Tell us about the furniture and carpets you’d like refreshed. We’ll recommend fabric-safe care and follow up with a clear quote."}
-        </p>
-        <p>
-          We confirm the work and a written total, including tax, before booking.
-          Photos are optional. Payment is collected after the service.
-          {" "}<Link href="/blog/upholstery-cleaning-prices-toronto/">How our quotes work</Link>
+            ? "Two easy steps, and we’ll write back with a cleaning plan and your price, tax included."
+            : "Two easy steps, and we’ll write back with your price, tax included."}
         </p>
       </div>
 
+      <fieldset className="quote-page-options" ref={itemsRef}>
+        <legend className="quote-page-step"><span aria-hidden="true">1</span>What would you like cleaned?</legend>
+        <p className="quote-page-options__hint">Tap everything you need. You can pick more than one.</p>
+        <div className="quote-page-options__grid">
+          {serviceOptions.map((option) => (
+            <QuoteOptionCard
+              disabled={!isInteractive}
+              key={option.id}
+              option={option}
+              selected={selectedSet.has(option.id)}
+              onToggle={toggleOption}
+            />
+          ))}
+        </div>
+        {error.message && error.place === "items" ? errorMessage : null}
+        {selectedOptions.length ? <div className="quote-page-details-list">
+          {customerType === "Individual" ? <p className="quote-page-options__hint">Not sure about something? Just skip it.</p> : null}
+          {selectedOptions.map((option) => (
+            <QuoteItemDetails
+              key={option.id}
+              option={option}
+              customerType={customerType}
+              entries={quoteItems[option.id] ?? []}
+              businessAmount={businessAmounts[option.id] ?? ""}
+              onAddEntry={addEntry}
+              onRemoveEntry={removeEntry}
+              onAnswerChange={updateEntryAnswer}
+              onExactQuantityChange={updateEntryExactQuantity}
+              onAmountChange={updateBusinessAmount}
+            />
+          ))}
+        </div> : null}
+      </fieldset>
+
+      <h2 className="quote-page-step"><span aria-hidden="true">2</span>Who should we send the price to?</h2>
       <QuoteContactFields
         disabled={!isInteractive}
         key={customerType}
@@ -419,70 +408,47 @@ function QuoteForm({ cities, initialService = "" }: { cities: QuoteCity[]; initi
         cities={cities}
       />
 
-      <fieldset className="quote-page-options">
-        <legend>What would you like cleaned?</legend>
-        <p className="quote-page-options__hint">Select all that apply and answer the questions for each item.</p>
-        <div className="quote-page-options__grid">
-          {serviceOptions.map((option) => (
-            <QuoteOptionCard
-              disabled={!isInteractive}
-              key={option.id}
-              option={option}
-              selected={selectedSet.has(option.id)}
-              active={activeDetailId === option.id}
-              customerType={customerType}
-              entries={quoteItems[option.id] ?? []}
-              businessAmount={businessAmounts[option.id] ?? ""}
-              onToggle={toggleOption}
-              onActivate={activateOption}
-              onDeactivate={deactivateOption}
-              onAddEntry={addEntry}
-              onRemoveEntry={removeEntry}
-              onAnswerChange={updateEntryAnswer}
-              onExactQuantityChange={updateEntryExactQuantity}
-              onAmountChange={updateBusinessAmount}
-            />
-          ))}
-        </div>
-      </fieldset>
-
       <label className="quote-page-field quote-page-field--notes">
         <span>Anything else we should know? (optional)</span>
         <textarea
           disabled={!isInteractive}
           name="notes"
-          rows={4}
+          rows={3}
           maxLength={1500}
           placeholder={customerType === "Business"
-            ? "Access details, preferred timing, cleaning concerns..."
-            : "Stains, pet odour, access notes, preferred timing..."}
+            ? "For example: parking, the best time to come, stains"
+            : "For example: a coffee stain, a cat, the best day for you"}
           onInput={(event) => growNotes(event.currentTarget)}
         />
       </label>
 
+      {error.message && error.place === "form" ? errorMessage : null}
       <div className="quote-page-form__footer">
         <button
           className="quote-cta quote-cta--pulse"
           type="submit"
           disabled={submitting || !isInteractive}
+          onClick={(event) => {
+            // Step 1 first: otherwise the browser would point at the empty name field.
+            if (selected.length) return;
+            event.preventDefault();
+            askForItem();
+          }}
         >
-          {submitting ? "Sending…" : "Get my quote"}
+          {submitting ? "Sending…" : "Get my free quote"}
         </button>
+        <ul className="quote-page-promises">
+          <li>Written total before you book</li>
+          <li>Pay after the cleaning</li>
+          <li>Photos are optional</li>
+        </ul>
+        <p className="quote-page-stars"><span aria-hidden="true">★★★★★</span> Every Google review so far is five stars</p>
         <p>
           By submitting, you agree that SoftNest may contact you about this
-          request. See our <Link href="/privacy/">Privacy Policy</Link>.
+          request. See our <Link href="/privacy/">Privacy Policy</Link> and{" "}
+          <Link href="/blog/upholstery-cleaning-prices-toronto/">how our quotes work</Link>.
         </p>
       </div>
-      {error && (
-        <p
-          className="quote-page-error"
-          id="quote-page-error"
-          role="alert"
-          aria-live="assertive"
-        >
-          {error}
-        </p>
-      )}
     </form>
   );
 }

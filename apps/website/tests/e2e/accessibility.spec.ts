@@ -54,8 +54,7 @@ test("expanded quote controls have no serious automated accessibility violations
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/quote/");
   await page.getByRole("button", { name: "Carpet or rug" }).click();
-  await page.getByRole("combobox", { name: "What type? for carpet / rug 1" }).click();
-  await page.getByRole("option", { name: "Area rug", exact: true }).click();
+  await page.getByRole("radio", { name: "Area rug", exact: true }).check();
 
   const results = await new AxeBuilder({ page })
     .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])

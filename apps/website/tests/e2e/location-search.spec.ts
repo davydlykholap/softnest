@@ -24,7 +24,7 @@ test("postal code inquiry keeps its value without inventing a city attribution",
   await expect(page.getByRole("status")).toContainText("Postal codes are confirmed individually");
   await page.getByRole("link", { name: "Ask about this location" }).click();
   await expect(page.getByRole("textbox", { name: "Postal code (optional)", exact: true })).toHaveValue("L5G 1A1");
-  await expect(page.getByRole("textbox", { name: "Service city", exact: true })).toHaveValue("");
+  await expect(page.getByRole("textbox", { name: "City", exact: true })).toHaveValue("");
   await expect(page.locator('input[name="source_city"]')).toHaveCount(0);
 });
 
@@ -44,8 +44,8 @@ test("city CTA events and explicit quote prefills keep city context without cust
   // The page defines gtag after hydration, so wait for it before swapping in the test double.
   await page.waitForFunction(() => (window.dataLayer?.length ?? 0) >= 2);
   await page.evaluate(() => { window.gtag = (...args) => { (window.dataLayer ??= []).push(args); }; });
-  await expect(page.getByRole("textbox", { name: "Service city", exact: true })).toHaveValue("Toronto");
-  await page.getByRole("textbox", { name: "Your name" }).fill("Private Customer");
+  await expect(page.getByRole("textbox", { name: "City", exact: true })).toHaveValue("Toronto");
+  await page.getByRole("textbox", { name: "First name" }).fill("Private Customer");
   const events = await page.evaluate(() => window.dataLayer);
   const eventTuples = (events ?? []).map((entry) => {
     const indexed = entry as Record<number, unknown>;

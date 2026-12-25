@@ -231,7 +231,6 @@ export default function OurProductsPage() {
             <p className={styles.lead}>Good products are only half of the result. The other half is how they are used:</p>
             <ol className={styles.steps}>
               <li><strong>Check the fabric.</strong> We read the cleaning code on the tag and look at the fibre, the colour and its condition.</li>
-              <li><strong>Test first.</strong> A hidden spot shows how the fabric and its dyes react before we treat the whole piece.</li>
               <li><strong>Measure, never guess.</strong> Every product is mixed exactly as its maker says, at the right strength for the fibre.</li>
               <li><strong>Rinse.</strong> We finish with a rinse, so no cleaning product stays behind to attract dirt or turn the fabric yellow.</li>
               <li><strong>Extract and dry.</strong> Professional extraction pulls the water out, and our air movers help the fabric dry faster.</li>

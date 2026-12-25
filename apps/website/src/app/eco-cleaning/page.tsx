@@ -228,7 +228,7 @@ export default function EcoCleaningPage() {
               first-aid kit. It does the hard work, and then it breaks down.
             </p>
             <ul className={styles.benefits}>
-              <li><strong>No chlorine bleach, ever.</strong> No bleach fumes on your furniture, and we always test a hidden spot first.</li>
+              <li><strong>No chlorine bleach, ever.</strong> No bleach fumes on your furniture.</li>
               <li><strong>Breaks down after use.</strong> The stain remover becomes water and oxygen. The booster leaves a little soda ash, and we rinse it out.</li>
               <li><strong>A certified stain remover.</strong> Our oxygen stain remover is ECOLOGO certified and made in Canada.</li>
               <li><strong>Brings tired fabric back.</strong> Our oxygen booster brightens grey traffic lanes and lifts yellowing and browning.</li>
@@ -290,7 +290,7 @@ export default function EcoCleaningPage() {
             </ol>
             <p className={styles.note}>
               Oxygen is colour-safe on most fabrics, but a few delicate fibres such as some wool, silk and natural dyes
-              can react, so we always check the fibre and test a hidden spot first.
+              can react, so we always check the fibre first.
             </p>
           </section>
 
@@ -317,7 +317,7 @@ export default function EcoCleaningPage() {
             </div>
             <p className={styles.note}>These certifications belong to the products we use, not to SoftNest as a company.</p>
             <ul className={styles.benefits}>
-              <li><strong>The right product for each job.</strong> We carry about 30 products, so we match the cleaner to your fabric and your stain instead of using one strong formula for everything.</li>
+              <li><strong>The right product for each job.</strong> We have 38+ cleaners and treatments, so we match the cleaner to your fabric and your stain instead of using one strong formula for everything.</li>
               <li><strong>Soft, clean fibres.</strong> A gentle acidic rinse removes leftover detergent and leaves the fabric soft for little hands and paws.</li>
               <li><strong>No guesswork mixing.</strong> We use measured amounts of products made to work together. Health Canada warns that mixing household cleaners can release harmful gases.</li>
             </ul>

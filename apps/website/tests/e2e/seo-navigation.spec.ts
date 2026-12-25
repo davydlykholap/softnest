@@ -1,14 +1,12 @@
 import { expect, test, type Page } from "@playwright/test";
 
 async function fillSofaQuote(page: Page) {
-  await page.getByRole("textbox", { name: "Your name" }).fill("SEO Test Customer");
+  await page.getByRole("textbox", { name: "First name" }).fill("SEO Test Customer");
   await page.getByRole("textbox", { name: "Phone number" }).fill("4165550123");
-  await page.getByRole("textbox", { name: "Service city", exact: true }).fill("Oakville");
+  await page.getByRole("textbox", { name: "City", exact: true }).fill("Oakville");
   await page.getByRole("button", { name: "Sofa or couch" }).click();
-  await page.getByRole("combobox", { name: "How many seats? for sofa 1" }).click();
-  await page.getByRole("option", { name: "3", exact: true }).click();
-  await page.getByRole("combobox", { name: "Sofa type for sofa 1" }).click();
-  await page.getByRole("option", { name: "Standard", exact: true }).click();
+  await page.getByRole("radio", { name: "3", exact: true }).check();
+  await page.getByRole("radio", { name: "Standard", exact: true }).check();
   await page.getByRole("textbox", { name: "Anything else we should know?" }).fill("None");
 }
 
@@ -76,8 +74,8 @@ test("quote page preselects the item without a contact block or service notice",
     await expect(page.locator("main")).not.toContainText("Choose how to get in touch");
     await expect(page.locator("main")).not.toContainText("Your request:");
     await expect(page.getByRole("button", { name: "Sofa or couch", exact: true })).toHaveAttribute("aria-pressed", "true");
-    await expect(page.getByRole("textbox", { name: "Service city", exact: true })).toHaveValue("Etobicoke");
-    await expect(page.getByRole("textbox", { name: "Your name" })).toHaveValue("");
+    await expect(page.getByRole("textbox", { name: "City", exact: true })).toHaveValue("Etobicoke");
+    await expect(page.getByRole("textbox", { name: "First name" })).toHaveValue("");
   }
 });
 
@@ -91,13 +89,14 @@ test("successful quote retains its origin separately from an edited city and cou
   });
   await page.goto("/location/milton/");
   await page.locator(".location-page-hero .hero-action-buttons").getByRole("link", { name: /Get a Quote/ }).click();
-  await expect(page.getByRole("textbox", { name: "Service city", exact: true })).toHaveValue("Milton");
+  await expect(page.getByRole("textbox", { name: "City", exact: true })).toHaveValue("Milton");
   await page.evaluate(() => { window.gtag = (...args) => { (window.dataLayer ??= []).push(args); }; });
   await fillSofaQuote(page);
   // An inquiry with nothing extra to add must not require typing “None”.
   await page.getByRole("textbox", { name: "Anything else we should know?" }).fill("");
+  await page.getByRole("button", { name: "+ Add postal code" }).click();
   await page.getByRole("textbox", { name: "Postal code (optional)", exact: true }).fill("l6h 1a1");
-  await page.getByRole("button", { name: "Get my quote" }).click();
+  await page.getByRole("button", { name: "Get my free quote" }).click();
   await expect(page).toHaveURL(/\/quote\/thank-you\/$/);
   expect(submissions).toBe(1);
   expect(payload).toContain('name="source_city"\r\n\r\nmilton');
@@ -115,10 +114,11 @@ test("individual city and optional postal fields fit both layouts and business k
   for (const width of [390, 1280]) {
     await page.setViewportSize({ width, height: 900 });
     await page.goto("/quote/?city=oakville&service=sofa-cleaning");
-    const city = page.getByRole("textbox", { name: "Service city", exact: true });
+    const city = page.getByRole("textbox", { name: "City", exact: true });
     const postal = page.getByRole("textbox", { name: "Postal code (optional)", exact: true });
     await expect(city).toHaveValue("Oakville");
-    await expect(city).toHaveAttribute("placeholder", "City");
+    await expect(postal).toHaveCount(0);
+    await page.getByRole("button", { name: "+ Add postal code" }).click();
     await expect(postal).toHaveValue("");
     expect(await postal.evaluate((input: HTMLInputElement) => input.required)).toBe(false);
     const cityBox = (await city.boundingBox())!;
@@ -132,7 +132,7 @@ test("individual city and optional postal fields fit both layouts and business k
     await postal.fill("L6H 1A1");
     await page.getByRole("radio", { name: "Business", exact: true }).check();
     await expect(postal).toHaveCount(0);
-    await expect(page.getByRole("textbox", { name: "Service city or postal code", exact: true })).toHaveValue("Oakville");
+    await expect(page.getByRole("textbox", { name: "City or postal code", exact: true })).toHaveValue("Oakville");
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   }
 });
@@ -169,11 +169,11 @@ test("failed delivery preserves the form and a tracking failure cannot block a s
   });
   await page.goto("/quote/?city=oakville");
   await fillSofaQuote(page);
-  await page.getByRole("button", { name: "Get my quote" }).click();
+  await page.getByRole("button", { name: "Get my free quote" }).click();
   await expect(page.locator("#quote-page-error")).toContainText("We couldn’t send the form");
-  await expect(page.getByRole("textbox", { name: "Your name" })).toHaveValue("SEO Test Customer");
+  await expect(page.getByRole("textbox", { name: "First name" })).toHaveValue("SEO Test Customer");
   await page.evaluate(() => { window.gtag = () => { throw new Error("Synthetic tracking failure"); }; });
-  await page.getByRole("button", { name: "Get my quote" }).click();
+  await page.getByRole("button", { name: "Get my free quote" }).click();
   await expect(page).toHaveURL(/\/quote\/thank-you\/$/);
   expect(submissions).toBe(2);
 });

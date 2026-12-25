@@ -4,10 +4,6 @@
 
 .quotePage :global(.quote-page-form__grid) { border: 0; padding: 0; margin: 0; min-width: 0; }
 
-.quotePage :global(.quote-page-form__footer) {
-  margin-top: 22px;
-}
-
 .booking {
   margin-top: 28px;
   padding: 26px 24px;

@@ -50,12 +50,11 @@ export function QuoteContactFields({ customerType, phone, onPhoneChange, cities,
           </label>
         )}
         <label className="quote-page-field">
-          <span>{customerType === "Business" ? "Contact name" : "Your name"}</span>
+          <span>First name</span>
           <input
             name="name"
             type="text"
-            autoComplete="name"
-            placeholder="Full name"
+            autoComplete="given-name"
             minLength={2}
             maxLength={80}
             required

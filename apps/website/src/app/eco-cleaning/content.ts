@@ -242,7 +242,7 @@ export const salesFaqs: Faq[] = [
   },
   {
     q: "Can oxygen lighten my fabric?",
-    a: "On most fabrics oxygen is colour-safe. A few delicate fibres, such as some wool, silk and natural dyes, can react, so we always check the fibre and test a hidden spot before we treat the whole piece.",
+    a: "On most fabrics oxygen is colour-safe. A few delicate fibres, such as some wool, silk and natural dyes, can react, so we always check the fibre before we choose the treatment.",
   },
   {
     q: "Are all your products certified?",
