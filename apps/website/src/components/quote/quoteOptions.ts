@@ -29,7 +29,7 @@ const optionPresentation: Record<string, OptionPresentation> = {
   "quote-category-1": {
     label: "Sofa or couch",
     entryLabel: "Sofa",
-    image: "/images/quote-options/sofa.webp",
+    image: "/images/quote-furniture/sofa.webp",
     imageAlt: "Three-seat upholstered sofa",
     quickQuestions: [
       { name: "sofa_seats", label: "How many seats?", choices: ["2", "3", "4+"] },
@@ -43,7 +43,7 @@ const optionPresentation: Record<string, OptionPresentation> = {
   "quote-category-2": {
     label: "Sectional",
     entryLabel: "Sectional",
-    image: "/images/quote-options/sectional.webp",
+    image: "/images/quote-furniture/sectional.webp",
     imageAlt: "L-shaped upholstered sectional",
     quickQuestions: [
       { name: "sectional_seats", label: "How many seats?", choices: ["3", "4", "5", "6", "7+"] },
@@ -58,7 +58,7 @@ const optionPresentation: Record<string, OptionPresentation> = {
   "quote-category-3": {
     label: "Armchair",
     entryLabel: "Armchair group",
-    image: "/images/quote-options/armchair.webp",
+    image: "/images/quote-furniture/armchair.webp",
     imageAlt: "Upholstered armchair",
     quickQuestions: [
       {
@@ -72,7 +72,7 @@ const optionPresentation: Record<string, OptionPresentation> = {
   "quote-category-4": {
     label: "Dining chairs",
     entryLabel: "Chair group",
-    image: "/images/quote-options/dining-chairs.webp",
+    image: "/images/quote-furniture/dining-chairs.webp",
     imageAlt: "Pair of upholstered dining chairs",
     quickQuestions: [
       { name: "dining_chair_quantity", label: "How many chairs?", choices: ["1", "2", "4", "6", "8+"] },
@@ -86,7 +86,7 @@ const optionPresentation: Record<string, OptionPresentation> = {
   "quote-category-5": {
     label: "Mattress",
     entryLabel: "Mattress",
-    image: "/images/quote-options/mattress.webp",
+    image: "/images/quote-furniture/mattress.webp",
     imageAlt: "Quilted mattress",
     quickQuestions: [
       {
@@ -104,7 +104,7 @@ const optionPresentation: Record<string, OptionPresentation> = {
   "quote-category-6": {
     label: "Carpet or rug",
     entryLabel: "Carpet / rug",
-    image: "/images/quote-options/rug.webp",
+    image: "/images/quote-furniture/rug.webp",
     imageAlt: "Partially rolled woven area rug",
     quickQuestions: [
       {
@@ -211,7 +211,7 @@ const optionPresentation: Record<string, OptionPresentation> = {
   "quote-category-7": {
     label: "Other furniture",
     entryLabel: "Item",
-    image: "/images/quote-options/other-furniture.webp",
+    image: "/images/quote-furniture/other-furniture.webp",
     imageAlt: "Upholstered storage ottoman",
     quickQuestions: [
       {

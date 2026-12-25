@@ -543,15 +543,39 @@
   }
 
   .wrap {
-    width: calc(100% - 36px);
+    width: calc(100% - 48px);
   }
 
   .hero {
     padding: 156px 0 60px;
   }
 
+  /* !important: the shared phone styles shrink every h2 the same way */
   .page h2 {
-    font-size: 2.15rem;
+    font-size: 1.9rem !important;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  .page p {
+    text-wrap: pretty;
+  }
+
+  .hero h1,
+  .hero .eyebrow,
+  .hero .intro,
+  .page .road .sum {
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  .hero .stars {
+    justify-content: center;
+  }
+
+  .page .road .sum {
+    font-size: 1.35rem;
+    letter-spacing: -0.02em;
   }
 
   .videoCard {

@@ -892,7 +892,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "question": "Will the stains come out?",
-        "answer": "Almost always, yes. In our experience, about 99% of stains come out. A mark stays only once in a while, usually when the wrong product has already burned the fabric. If we see that, we tell you before we start."
+        "answer": "Almost always, yes. In our experience, about 99% of stains come out. A mark stays only once in a while, usually when the wrong product has already damaged the fabric. If we see that, we tell you before we start."
       }
     ],
     "neighbourhoods": [
