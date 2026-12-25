@@ -345,7 +345,7 @@ export default function EcoCleaningPage() {
               </li>
               <li>
                 <strong>We clean, rinse and dry</strong>
-                <span>Andrey, Michael or David cleans with our eco products and rinses well. Carpets are dry the same day, usually in about 3 to 4 hours. We leave our air movers running for an extra 15 to 20 minutes before we go to speed it up.</span>
+                <span>Andrey, Michael or David cleans with our eco products and rinses well. Most carpets are fully dry in about 6 to 12 hours. We leave our air movers running for an extra 15 to 20 minutes before we go to speed it up.</span>
               </li>
             </ol>
             <div className={styles.ctaBand}>

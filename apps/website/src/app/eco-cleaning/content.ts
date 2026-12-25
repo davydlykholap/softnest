@@ -218,10 +218,10 @@ export const productsPageUrl = `${siteConfig.url}${productsUrl}`;
 
 export type Faq = { q: string; a: string };
 
-// Owner's figures (Dec 2026): natural and wool fabrics cost about $10-20 more on an average sofa; carpet dries in
-// 6-8 hours by the makers' guidance, but with our air movers and an extra 15-20 minutes on site, about 3-4 hours.
+// Owner's figures (Dec 2026): natural and wool fabrics cost about $10-20 more on an average sofa; carpet
+// drying is 6-12 hours, up to 24 for thick pile or humid air (industry guidance; owner asked not to promise 3-4 hours).
 export const dryingAnswer =
-  "The same day. By the makers' guidance, a cleaned carpet dries in 6 to 8 hours. We bring professional air movers, so it dries much faster: we usually leave them running for an extra 15 to 20 minutes before we go, and after that it should be fully dry in about 3 to 4 hours.";
+  "Most carpets are fully dry in about 6 to 12 hours. A thick carpet or a humid day can stretch that to 24 hours. We run professional air movers while we work, and usually for an extra 15 to 20 minutes before we go, so your carpet gets a head start. To help it along, keep a fan on and let the air move through the room.";
 
 export const salesFaqs: Faq[] = [
   {

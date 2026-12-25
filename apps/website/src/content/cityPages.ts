@@ -621,7 +621,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "question": "How much drying time should I leave?",
-        "answer": "Most sofas need about six to eight hours and most carpets about four to eight. Thick materials or a humid basement can take longer. Use them only when fully dry."
+        "answer": "Most sofas need about 6 to 8 hours and most carpets about 6 to 12. Thick materials or a humid basement can take up to 24 hours. Use them only when fully dry."
       },
       {
         "question": "What if a pet stain has been there for months?",
@@ -716,7 +716,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "question": "When can carpeted stairs be used again?",
-        "answer": "They often need about four to eight hours to dry. If they are the only route between floors, tell us beforehand so we can discuss safe access and timing."
+        "answer": "They usually need about 6 to 12 hours to dry, and up to 24 if the carpet is thick or the air is humid. If they are the only route between floors, tell us beforehand so we can discuss safe access and timing."
       },
       {
         "question": "Do you serve Waterdown and Binbrook?",

@@ -29,7 +29,7 @@ const includedItems = [
   { title: "The whole piece, not only the seats", text: "We clean both sides of removable cushions, and also the sides, the lower parts and, wherever we can reach, the back. We gently move the furniture a little away from the wall to get there. A special narrow tool lets us work along the seams, and we pay special attention to corners, cushion edges and armrests." },
   { title: "Deodorizing", text: "We treat the source of an odour, not just the surface, so we are not simply covering it with a fragrance. Your furniture is left fresh as well as clean." },
   { title: "Extra attention to dirty areas", text: "Armrests, headrests and other high-contact or delicate areas get extra care. If an area is especially dirty, we clean it again from the start, the whole cycle, and this is included. Sometimes it needs a third pass, though two are usually enough. The first extra hour is on us: it is built into our schedule and price in case the job needs it. If it is needed, we take it, because the result matters more to us than keeping to the schedule. If it is not needed, we simply do not use it." },
-  { title: "Complimentary drying while we work", text: "We bring three air movers, and they run the whole time we are in your home, as a small gift from us. Drying on site lets us see the result, and treat any older stain that rises, before we leave. The parts we clean first are almost dry by the time we finish. We switch them off when we leave, so the last area we clean is still damp. Full drying usually takes 6–8 hours." },
+  { title: "Complimentary drying while we work", text: "We bring three air movers, and they run the whole time we are in your home, as a small gift from us. Drying on site lets us see the result, and treat any older stain that rises, before we leave. The parts we clean first are almost dry by the time we finish. We switch them off when we leave, so the last area we clean is still damp. Full drying usually takes 6–8 hours for a sofa and 6–12 hours for a carpet." },
   { title: "Care for your home", text: "We lay waterproof drop cloths on the floor to protect the area where we work. Our equipment, including the extractor, stands on a soft blanket, so your floor does not get scratched. We change into clean shoes before we come in, and we keep an eye on this every time." },
   { title: "An honest price, confirmed first", text: "We confirm the work and the final price in writing before we start, tax included, and you pay only after the service." },
 ];
@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     q: "How long does drying take, and is it included?",
-    a: "Drying with our air movers while we work is complimentary, and full drying usually takes 6–8 hours. The last area we clean is still damp when we leave, because we switch the air movers off. If you want it dried faster, extra air-mover time is $55 per hour.",
+    a: "Drying with our air movers while we work is complimentary. Full drying usually takes 6–8 hours for a sofa and 6–12 hours for a carpet, or up to 24 if the carpet is thick or the air is humid. The last area we clean is still damp when we leave, because we switch the air movers off. If you want it dried faster, extra air-mover time is $55 per hour.",
   },
   {
     q: "How can I help you prepare?",
