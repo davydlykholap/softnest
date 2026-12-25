@@ -43,6 +43,8 @@ const articleProjects: Record<string, string> = {
   "eco-friendly-sofa-cleaning-yellow-stains-strong-chemicals-stoney-creek":"sofa-yellow-stains-from-strong-chemicals-eco-and-oxygen-cleaning-stoney-creek",
   // Photo-only project: no video above the article, but the project page lists this guide first.
   "blood-stain-on-sofa-what-to-do-first-why-soap-and-water-is-not-enough-oakville":"blood-stain-removal-cream-sofa-oakville",
+  "how-to-get-paint-and-playdough-out-of-couch-north-york":"couch-paint-playdough-stain-removal-north-york-toronto",
+  "can-you-clean-a-whole-couch-with-a-spot-cleaner-milton":"couch-discolored-after-diy-cleaning-sectional-restored-milton",
 };
 
 // Articles that also show the project's other videos, one after the other, under the lead video.
