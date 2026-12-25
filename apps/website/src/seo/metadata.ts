@@ -63,5 +63,16 @@ export function pageMetadata({
         ? { images: [{ url: socialImageUrl(image), alt: imageAlt || title }] }
         : {}),
     },
+    // Without this, X shows the site-wide picture instead of the page's own.
+    ...(image
+      ? {
+          twitter: {
+            card: "summary_large_image",
+            title,
+            description,
+            images: [{ url: socialImageUrl(image), alt: imageAlt || title }],
+          },
+        }
+      : {}),
   };
 }
