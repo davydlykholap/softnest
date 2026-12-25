@@ -112,6 +112,11 @@ const homeCare = [
     icon: "M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11ZM9.500 14.500a2.500 2.500 0 0 0 2.500 2.500",
   },
   {
+    title: "We tell you what we found",
+    text: "When we finish, we tell you how much dirt came out, what kind it was, and if anything was left in the fabric from past cleanings. Then we explain how to keep your sofa from getting that dirty again.",
+    icon: "M6 3h12v18H6ZM9 8h6M9 12h6M9 16h4",
+  },
+  {
     title: "We share what we know",
     text: "We tell you what to do when something spills and how to keep your sofa clean for longer. Ask us anything!",
     icon: "M4 5h16v11h-9l-4 4v-4H4ZM8 9h8M8 12h5",
