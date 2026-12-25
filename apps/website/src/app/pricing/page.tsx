@@ -81,8 +81,8 @@ const faqs = [
     a: "Yes, and we are happy to. We clean across the GTA, and we also travel farther, up to about 150 km beyond it, depending on the job: the order should be large enough to make the trip worthwhile. Depending on the order, a travel fee may or may not apply. We tell you before we book.",
   },
   {
-    q: "Will every stain come out?",
-    a: "We do everything we can, and the vast majority come out. Honestly, fabric that has already been treated with harsh chemicals or bleach, or that has permanently changed colour, may not return to its original look. We always tell you honestly what to expect before we start.",
+    q: "Will the stains come out?",
+    a: "Almost always, yes. In our experience, about 99% of stains come out. Once in a while a mark stays, usually because harsh chemicals or bleach have already burned the fabric. It's rare, and if we see it, we'll tell you before we start.",
   },
 ];
 

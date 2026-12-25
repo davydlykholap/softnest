@@ -18,11 +18,11 @@ const inspectionNotes: Record<string, string> = {
   "leather-upholstery-cleaning": "Leather type and finish condition matter. We check for cracking, peeling, worn colour and previous products so cleaning and conditioning are limited to surfaces that can be treated safely.",
   "sectional-furniture-cleaning": "We count the sections, removable cushions, recliners and attached pieces before work begins. This makes the agreed work clear and helps us give each reachable area the attention it needs.",
   "carpet-area-rug-cleaning": "The material, backing, edges and how carpet is fitted all affect how it should be cleaned. Delicate rugs or those with an unstable backing may need specialist care away from your home.",
-  "mattress-cleaning": "We check the mattress surface, padding, stains and the sides you want cleaned before choosing a treatment with carefully controlled moisture. Deep colour changes may remain after dirt has been removed.",
+  "mattress-cleaning": "We check the mattress surface, padding, stains and the sides you want cleaned before choosing a treatment with carefully controlled moisture.",
   "dining-chair-cleaning": "Chair sets can vary more than they appear to. We inspect each seat and back for fabric condition, food dye, edge wear and differences in padding before confirming the cleaning approach.",
   "armchair-cleaning": "We inspect the fabric, seams, cushions and any reclining mechanism first. Special care is taken around moving parts and the high-contact areas that usually hold the most body oils and soil.",
   "stairs-hallways-cleaning": "We review the number of steps, risers, landings and connected hallways, paying particular attention to worn edges, flattened pile and transitions into other flooring.",
-  "pet-stain-odour-removal": "A small visible mark can hide a deeper pet accident. We discuss how far it may have soaked into fabric, foam, carpet backing or underlay before explaining what treatment can reasonably reach.",
+  "pet-stain-odour-removal": "A small visible mark can hide a deeper pet accident. We discuss how far it may have soaked into fabric, foam, carpet backing or underlay before choosing the right treatment.",
 };
 
 // Services whose page shows a chosen appointment video. Any other service shows the video of its lead project when it has one, and a photo otherwise.
@@ -374,7 +374,7 @@ export default function ServiceDetailPanel({
             <p>{service.drying}</p>
           </div>
           <div>
-            <NoteHeading>Realistic results</NoteHeading>
+            <NoteHeading>Will the stains come out?</NoteHeading>
             <p>{service.limitations}</p>
           </div>
         </div>

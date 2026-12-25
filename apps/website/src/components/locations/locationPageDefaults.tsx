@@ -145,8 +145,8 @@ export const defaultLocalAdvantages = [
   },
   {
     icon: "inspection",
-    title: "Honest stain expectations",
-    description: "We explain what appears treatable and where wear or fibre damage may remain.",
+    title: "Nearly all stains come out",
+    description: "Old stains too. In the rare case that the fabric itself is damaged, we tell you before we start.",
   },
   {
     icon: "home",

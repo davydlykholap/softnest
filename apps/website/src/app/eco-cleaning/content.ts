@@ -238,7 +238,7 @@ export const salesFaqs: Faq[] = [
   },
   {
     q: "Does plant-based mean it cleans less?",
-    a: "No. Our plant-based cleaner passed the CRI Seal of Approval tests for cleaning power, and it removes odours too. On a sofa in Stoney Creek damaged by strong chemicals, it cleaned most of the fabric, and oxygen finished the yellow stains. Very tough stains may need an extra spot treatment, and we tell you first if a stain might not come out.",
+    a: "No. Our plant-based cleaner passed the CRI Seal of Approval tests for cleaning power, and it removes odours too. On a sofa in Stoney Creek damaged by strong chemicals, it cleaned most of the fabric, and oxygen finished the yellow stains. Very tough stains may need an extra spot treatment, and almost all of them come out.",
   },
   {
     q: "Can oxygen lighten my fabric?",
@@ -273,7 +273,7 @@ export const productFaqs: Faq[] = [
   },
   {
     q: "Can you whiten a white sofa or a mattress?",
-    a: "Very often, yes. We whiten with oxygen rather than chlorine bleach. How white it gets depends on the fabric and on what caused the grey or yellow tint, and we tell you honestly what to expect before we start.",
+    a: "Very often, yes. We whiten with oxygen rather than chlorine bleach. How white it gets depends on the fabric and on what caused the grey or yellow tint, and we tell you what to expect before we start.",
   },
   {
     q: "Why not just use a household cleaner?",

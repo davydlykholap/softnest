@@ -46,7 +46,7 @@ test("every approved city-service URL is exported, self-canonical and discoverab
       expect(introductions.has(introduction), path).toBe(false);
       introductions.add(introduction);
       expect(result.content, path).toContain("Photos can help, but you don't have to send any.");
-      expect(result.content, path).toMatch(/(?:try to|best to|often) (?:improve|make)/);
+      expect(result.content, path).toMatch(/almost always|nearly all stains/i);
       expect(result.content, path).not.toMatch(/cannot (?:repair|reverse|be cleaned away|be corrected)/i);
       // Guard authored template copy; published jobs/reviews can grow independently.
       expect(result.words, path).toBeLessThan(600);

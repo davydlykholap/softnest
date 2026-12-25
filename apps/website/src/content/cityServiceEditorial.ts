@@ -26,7 +26,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Booking before a move? Tell us when the room will be clear and when the couch needs to be used again.",
       "question": {
         "question": "Can you treat a stain that has been on the couch for years?",
-        "answer": "We can assess and try to improve older stains. Tell us what caused the mark and which cleaners were used. Age, wear and permanent colour change can limit the result."
+        "answer": "Yes, older stains almost always come out. Tell us what caused the mark and which cleaners were used. It helps us pick the right treatment."
       }
     },
     "carpet-area-rug-cleaning": {
@@ -53,7 +53,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "If cleaning is part of a move or renovation, keep sanding and painting away from the furniture until that work is finished.",
       "question": {
         "question": "Will cleaning restore colour on a worn leather seat?",
-        "answer": "Cleaning and conditioning may improve the overall appearance, but lost colour and physical damage can remain. We can assess the seat without promising recolouring or leather repair."
+        "answer": "Cleaning and conditioning make the leather look and feel better. Lost colour and scratches are damage, not dirt, so cleaning doesn't repair them. We'll look at the seat and tell you what we can do."
       }
     },
     "mattress-cleaning": {
@@ -145,11 +145,11 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Leave access to the seating and keep throws off after treatment until the products have settled. We explain the timing for that particular finish.",
       "question": {
         "question": "Is conditioning the same as repairing leather?",
-        "answer": "No. Conditioning is part of care for a suitable leather finish. It does not replace damaged material or guarantee restoration of colour, although cleaning and care can improve the overall appearance."
+        "answer": "No. Conditioning is part of care for a suitable leather finish. It doesn't repair damaged leather or bring back lost colour, but cleaning and care make the leather look and feel better."
       }
     },
     "mattress-cleaning": {
-      "introduction": "Mattress surface cleaning in Oakville can improve everyday dirt, suitable spots and light odours. We inspect the surface and discuss older yellowing separately, without promising a return to the original colour.",
+      "introduction": "Mattress surface cleaning in Oakville takes care of everyday dirt, stains and light odours. We check the surface first and choose a treatment for older yellowing separately.",
       "bookingNote": "Describe the mattress size, which sides can be reached and what caused the stains if you know. Do not include a bed base unless you want it assessed too.",
       "visit": "If the bed is needed that night, tell us in advance. Keep bedding off and leave airflow around it until the mattress is fully dry.",
       "question": {
@@ -181,11 +181,11 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Pick up shoes and small objects from the whole route. Tell us which stairs people need to use while the carpet is drying.",
       "question": {
         "question": "Will cleaning make worn stair edges look new?",
-        "answer": "Removing dirt can improve them, but wear and permanent fibre damage may remain. We check the edges first and explain what treatment can reasonably improve without promising restoration."
+        "answer": "The dirt almost always comes out, and the edges look much better. Worn fibres are wear, not dirt, so they can still show. We check the edges with you first."
       }
     },
     "pet-stain-odour-removal": {
-      "introduction": "Pet stain and odour treatment in Oakville considers both the visible mark and the material beneath it. We assess furniture, carpet and suitable rugs to decide what treatment may improve the problem.",
+      "introduction": "Pet stain and odour treatment in Oakville considers both the visible mark and the material beneath it. We check the furniture, carpet or rug and choose the right treatment.",
       "bookingNote": "If the same accident affected a sofa and rug, list both. Tell us about repeat incidents and any deodoriser or spot cleaner already applied.",
       "visit": "Keep pets out of the treatment area until it is dry. If several pieces need attention, allow space to reach each one.",
       "question": {
@@ -268,7 +268,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "stairs-hallways-cleaning": {
-      "introduction": "Carpeted stair cleaning in Etobicoke includes landings and hallways when requested. We check the step count, spot-treat suitable marks and clean the carpet without promising to reverse existing wear.",
+      "introduction": "Carpeted stair cleaning in Etobicoke includes landings and hallways when requested. We check the step count, treat the stains and clean the whole carpet.",
       "bookingNote": "Describe whether the stairs are inside your home or in a shared area. Count carpeted steps and include the length and width of connecting halls.",
       "visit": "For shared stairs, check management permission and access rules first. We need to know who uses the route during cleaning and drying.",
       "question": {
@@ -282,7 +282,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "In a smaller apartment, plan where pets can stay away from the treatment area. Leave access for cleaning and allow the fabric to dry fully.",
       "question": {
         "question": "Can a pet smell remain even when the stain is gone?",
-        "answer": "Yes. Odour can come from padding or backing below a clean-looking surface. We assess and try suitable treatment, but a visible improvement does not guarantee complete odour removal."
+        "answer": "Yes. Odour can come from padding or backing below a clean-looking surface. We treat the deeper layers we can reach too, and we can usually remove the smell."
       }
     }
   },
@@ -324,7 +324,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "leather-upholstery-cleaning": {
-      "introduction": "Leather cleaning in Mississauga combines suitable surface cleaning with conditioning and protection. We assess the finish before starting, separating dirt that may clean away from wear or damaged colour that may remain.",
+      "introduction": "Leather cleaning in Mississauga combines suitable surface cleaning with conditioning and protection. We check the finish before we start, so we know what is dirt and what is wear.",
       "bookingNote": "Describe the full item and affected panels. Mention the last conditioner or cleaning product used, even if it did not seem to change the stain.",
       "visit": "Let us know whether the furniture is in a house or condo. Keep access to the arms and back clear for assessment.",
       "question": {
@@ -416,7 +416,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "leather-upholstery-cleaning": {
-      "introduction": "Leather furniture cleaning in Toronto includes assessment of the finish before suitable cleaning and conditioning. We address surface dirt while explaining where scratches, peeling or lost colour may remain visible.",
+      "introduction": "Leather furniture cleaning in Toronto includes assessment of the finish before suitable cleaning and conditioning. We take off the dirt and tell you about any scratches, peeling or lost colour we see.",
       "bookingNote": "Describe each leather piece and any fabric panels. Mention previous products, especially if a surface became sticky or changed appearance after treatment.",
       "visit": "For apartments and condos, provide service parking and loading instructions. Keep covers off afterwards until the products have settled as advised.",
       "question": {
@@ -466,7 +466,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Arrange a place for pets away from the work, especially if there is limited spare space. Treated fabric needs to dry before normal use.",
       "question": {
         "question": "Can I judge the odour result while the fabric is still damp?",
-        "answer": "Wait until the treated area is fully dry. If a smell remains, contact us to discuss it. Repeated accidents or contamination below the surface can limit what cleaning reaches."
+        "answer": "Wait until the treated area is fully dry. If you still notice a smell then, text us. Repeated accidents can soak deep below the surface and need more work."
       }
     }
   },
@@ -490,7 +490,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "carpet-area-rug-cleaning": {
-      "introduction": "Carpet cleaning in Brampton is quoted for the rooms, stairs and walkways you want done. We inspect the carpet and any loose rugs, then treat suitable marks and clean with an appropriate method.",
+      "introduction": "Carpet cleaning in Brampton is quoted for the rooms, stairs and walkways you want done. We inspect the carpet and any loose rugs, then treat the stains and clean with the right method.",
       "bookingNote": "List bedroom and basement dimensions separately. Add the stair count, landings and rug sizes so none of these are assumed to be part of a room price.",
       "visit": "Tell us about separate basement access and floors that need to stay reachable. Pick up shoes, toys and other small items before the visit.",
       "question": {
@@ -573,7 +573,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "sofa-cleaning": {
-      "introduction": "Sofa cleaning in Burlington can address dirt on arms, seat fronts and headrests as well as suitable stains. We assess the couch and explain which marks may improve and which are existing wear.",
+      "introduction": "Sofa cleaning in Burlington takes out dirt on arms, seat fronts and headrests, and stains too. We look at the couch with you and tell you what is dirt and what is wear.",
       "bookingNote": "Tell us whether the couch has thick cushions or a chaise and what caused the main marks. Include any matching pieces you want cleaned at the same time.",
       "visit": "Keep throws off afterwards and allow air around the cushions. If the sofa is needed for an event, leave a drying margin rather than a last-minute slot.",
       "question": {
@@ -582,12 +582,12 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "carpet-area-rug-cleaning": {
-      "introduction": "Carpet and area rug cleaning in Burlington can improve everyday dirt and marks along busy paths. We check whether visible differences are soil, flattened fibres or wear before agreeing on suitable treatment.",
+      "introduction": "Carpet and area rug cleaning in Burlington takes out everyday dirt and marks along busy paths. We check what is soil and what is wear first, and then choose the right treatment.",
       "bookingNote": "Give the room and rug sizes, and point out walkways you want checked. Tell us about furniture that stays in place and any rug with a missing label.",
       "visit": "Think about when you need the room again. We discuss drying and furniture movement before the visit so freshly cleaned areas are not covered too soon.",
       "question": {
         "question": "Can cleaning remove every dark traffic mark?",
-        "answer": "Some marks are dirt; others involve wear or permanent colour change. We assess the carpet and try to improve its appearance, but worn fibres may still look different after cleaning."
+        "answer": "Dirt and stains almost always come out. Worn fibres are a different thing: they are wear, not dirt, so they can still look different after cleaning. We check the carpet and tell you which is which."
       }
     },
     "sectional-furniture-cleaning": {
@@ -596,7 +596,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Leave space around the sectional and decide where people can sit while it dries. Thick seat cushions may need longer than the lighter fabric parts.",
       "question": {
         "question": "Can one heavily used seat be dirtier than the rest?",
-        "answer": "Yes. Point it out so we can give it attention. Differences in use, wear and earlier products can affect the result even when all sections are cleaned together."
+        "answer": "Yes. Point it out so we can give it attention. We spend more time on it, so the whole sectional looks even."
       }
     },
     "leather-upholstery-cleaning": {
@@ -605,7 +605,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Clear the surfaces and nearby small items. After the work, wait for care products to settle as advised before replacing throws or using the furniture.",
       "question": {
         "question": "Can cleaning help darkened leather armrests?",
-        "answer": "We can assess and treat suitable surface dirt. If the finish is worn or colour has changed, some difference may remain. We explain the likely improvement after checking the leather."
+        "answer": "We can assess and treat suitable surface dirt. Dirt almost always comes off. If the finish itself is worn, cleaning won't bring the colour back, and we'll tell you that when we check the leather."
       }
     },
     "mattress-cleaning": {
@@ -650,7 +650,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Keep the area available for drying and pets away from it. The final smell should be judged once the fabric or carpet is fully dry.",
       "question": {
         "question": "What should I do if an odour is still there after drying?",
-        "answer": "Text us and describe what remains. We can discuss the affected material and next step. Deeper contamination can limit treatment, so we cannot promise complete odour removal, but we always do our very best and tell you honestly what to expect."
+        "answer": "Text us and describe what remains. We can discuss the affected material and next step. We can usually remove the smell. If the accident has soaked deep into the padding, it needs more work, and we'll tell you what to expect before we start."
       }
     }
   },
@@ -665,7 +665,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "sofa-cleaning": {
-      "introduction": "Sofa cleaning in Vaughan is planned for the couch design as well as the stains. We check the material, loose or fixed cushions and the reachable upholstery before cleaning everyday soil and suitable marks.",
+      "introduction": "Sofa cleaning in Vaughan is planned for the couch design as well as the stains. We check the material, loose or fixed cushions and the reachable upholstery before cleaning everyday soil and stains.",
       "bookingNote": "Say whether the piece is a loveseat, straight couch or sofa bed. Mention trim, contrasting cushion covers or other fabric differences that may affect treatment.",
       "visit": "Keep access to the room clear and identify the floor. If cleaning follows decorating, wait until dust-producing work is finished where possible.",
       "question": {
@@ -701,7 +701,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "mattress-cleaning": {
-      "introduction": "Mattress surface cleaning in Vaughan is assessed by size, condition and the marks you want treated. We clean suitable reachable surfaces and explain why older discolouration may remain after the dirt is removed.",
+      "introduction": "Mattress surface cleaning in Vaughan is assessed by size, condition and the marks you want treated. We clean the surfaces we can reach and treat the stains, old ones too.",
       "bookingNote": "List mattress sizes individually and mention an upholstered headboard separately. Tell us about earlier products, particularly when a stain changed colour after treatment.",
       "visit": "Clear the bedroom route and remove bedding. If rooms are being redecorated, plan the clean after dusty work and leave the bed uncovered for drying.",
       "question": {
@@ -784,12 +784,12 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "leather-upholstery-cleaning": {
-      "introduction": "Leather furniture cleaning in Hamilton includes a finish check before suitable cleaning, conditioning and protection. We discuss worn panels and marks separately so you know what care may improve and what may remain.",
+      "introduction": "Leather furniture cleaning in Hamilton includes a finish check before suitable cleaning, conditioning and protection. We look at worn panels and marks separately and tell you what we'll do for each.",
       "bookingNote": "Describe each leather sofa or chair and any cracks, peeling or colour loss. Mention previous conditioners or wipes rather than applying more before assessment.",
       "visit": "Give the room location and entrance details. Keep the furniture uncovered after treatment until the products have settled as advised.",
       "question": {
         "question": "Can you assess worn leather without promising a repair?",
-        "answer": "Yes. We explain whether cleaning and conditioning are suitable and what they may improve. Physical damage or lost colour can remain; repair and restoration are not guaranteed by cleaning."
+        "answer": "Yes. We check the leather, clean it and condition it. Everyday dirt almost always comes off. Scratches and lost colour are damage, not dirt, so cleaning doesn't repair them."
       }
     },
     "mattress-cleaning": {
@@ -829,7 +829,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "pet-stain-odour-removal": {
-      "introduction": "Pet stain and odour treatment in Hamilton considers where the accident has spread, from furniture covers to carpet backing. We assess suitable materials and explain treatment options before trying to improve the affected areas.",
+      "introduction": "Pet stain and odour treatment in Hamilton considers where the accident has spread, from furniture covers to carpet backing. We check the material, choose the right treatment and get to work on the stain and the smell.",
       "bookingNote": "Describe visible marks and smell separately. Tell us how long the problem has lasted and whether the same area has been affected repeatedly.",
       "visit": "Identify upstairs, basement or separate-entry rooms involved. Keep access clear and pets away until treated surfaces have fully dried.",
       "question": {
@@ -840,7 +840,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
   },
   "markham": {
     "upholstery-cleaning": {
-      "introduction": "Upholstery cleaning in Markham covers the fabric furniture that busy family homes rely on, from living-room sofas to basement chairs. We check each material, treat suitable marks and clean the surfaces agreed in your quote.",
+      "introduction": "Upholstery cleaning in Markham covers the fabric furniture that busy family homes rely on, from living-room sofas to basement chairs. We check each material, treat the stains and clean the surfaces agreed in your quote.",
       "bookingNote": "List the pieces by room and floor, including anything in a finished basement. Care labels are helpful if you have them, and photos are optional.",
       "visit": "Tell us whether you live in a detached house, townhouse or condo, and how we reach the rooms. Clear small items from the furniture before we arrive.",
       "question": {
@@ -849,7 +849,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "sofa-cleaning": {
-      "introduction": "Sofa and couch cleaning in Markham is done in your home. We inspect the fabric, cushions and stain history, then clean everyday soil and treat suitable marks. A light grey sofa we cleaned in Markham shows how this looks in practice.",
+      "introduction": "Sofa and couch cleaning in Markham is done in your home. We inspect the fabric, cushions and stain history, then clean everyday soil and treat the stains. A light grey sofa we cleaned in Markham shows how this looks in practice.",
       "bookingNote": "Tell us the seat count and whether the couch has a chaise, recliner or sofa bed. Describe the marks that bother you most, such as food, drinks or pet spots.",
       "visit": "Most sofas take about six to eight hours to dry. Plan an evening or weekend when the family can use another seat in the meantime.",
       "question": {
@@ -903,7 +903,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "mattress-cleaning": {
-      "introduction": "Mattress surface cleaning in Markham covers the reachable sides of the beds you list. We treat suitable spots and freshen the surface, and explain where older discolouration may remain.",
+      "introduction": "Mattress surface cleaning in Markham covers the reachable sides of the beds you list. We treat the stains, old ones too, and freshen the surface.",
       "bookingNote": "List each mattress by size and room, including guest beds in the basement. Tell us about earlier products used on any marks.",
       "visit": "Remove the bedding before we arrive and leave the room free for airflow afterwards. Plan another place to sleep if drying runs into the evening.",
       "question": {
@@ -921,12 +921,12 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "pet-stain-odour-removal": {
-      "introduction": "Pet stain and odour treatment in Markham looks at where accidents have reached, from sofa cushions to basement carpet. We assess the material and earlier products before trying to improve the stain and smell.",
+      "introduction": "Pet stain and odour treatment in Markham looks at where accidents have reached, from sofa cushions to basement carpet. We check the material and earlier products first, then treat the stain and the smell.",
       "bookingNote": "Describe each affected spot and whether accidents have repeated. Tell us which cleaners you have already tried.",
       "visit": "Keep pets in another room or a crate until treated areas are fully dry. Judge any remaining smell once everything has dried.",
       "question": {
         "question": "Will the smell come back if my pet uses the same spot?",
-        "answer": "It can. Treatment works best when repeat accidents stop. We explain what may remain and how to keep the area dry, but we cannot promise complete odour removal."
+        "answer": "It can if the accidents continue. We can usually remove the smell, and we'll show you how to keep the area dry afterwards."
       }
     }
   }

@@ -240,7 +240,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "title": "Treatment where needed.",
-        "description": "Show us heavy-use areas and spills. We assess stains individually and explain when repeated accidents or wear may limit improvement."
+        "description": "Show us heavy-use areas and spills. We treat each stain on its own, and nearly all of them come out."
       },
       {
         "title": "Changes agreed first.",
@@ -270,7 +270,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "question": "What about stains that keep coming back?",
-        "answer": "Tell us where the mark returns and whether it is from repeated spills or pet accidents. We can investigate and try treatment, but deeper contamination may not be fully removable."
+        "answer": "Tell us where the mark returns and whether it is from repeated spills or pet accidents. Nearly all stains come out, and we'll find out why this one keeps returning and treat the deeper layers too."
       },
       {
         "question": "Can you quote just one room?",
@@ -329,8 +329,8 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
         "description": "Boucle, velvet and linen-look upholstery can need different care. We inspect and test the material rather than choosing a method from its appearance alone."
       },
       {
-        "title": "Clear treatment limits.",
-        "description": "Cleaning can improve dirt and many stains. We explain when faded colour, worn fabric or earlier treatment may affect the result."
+        "title": "Stains almost always come out.",
+        "description": "Dirt and nearly all stains come out. If the fabric itself is worn or faded, we tell you before we start."
       },
       {
         "title": "Your choice of contact.",
@@ -442,7 +442,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "question": "Will carpet cleaning remove flattened walkways?",
-        "answer": "It removes dirt and can improve appearance, but worn or crushed fibres may still look different. We check the carpet and explain what is realistic before cleaning."
+        "answer": "It takes out the dirt and nearly all stains, so the carpet looks much better. Crushed fibres are wear, not dirt, so they can still show. We check the carpet with you first."
       },
       {
         "question": "What if a rug has no care label?",
@@ -513,7 +513,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "title": "Limits discussed openly.",
-        "description": "We can try to improve old stains and marked areas. Permanent colour change or wear may remain, and we explain that before starting."
+        "description": "Old stains almost always come out. In the rare case that the fabric itself is damaged, we tell you before we start."
       }
     ],
     "faqs": [
@@ -574,7 +574,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       {
         "title": "Sofas",
         "slug": "sofa-cleaning",
-        "description": "Armrests, seat cushions and a chaise can collect dirt at different rates. We check the whole sofa, treat spots and clean the surfaces included in your quote. Old marks can be treated too, although full removal isn't guaranteed."
+        "description": "Armrests, seat cushions and a chaise can collect dirt at different rates. We check the whole sofa, treat spots and clean the surfaces included in your quote. Old marks almost always come out too."
       },
       {
         "title": "Carpets",
@@ -686,7 +686,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "title": "Advice for older marks.",
-        "description": "Tell us the age of a stain and anything used on it. We can assess treatment without promising that worn or discoloured areas will look new."
+        "description": "Tell us the age of a stain and anything used on it. Nearly all stains come out, and this helps us choose the right treatment."
       },
       {
         "title": "No transport needed.",
@@ -712,7 +712,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "question": "What if the carpet is old but still usable?",
-        "answer": "We can clean suitable older carpet and try to improve stains. Worn edges, flattened fibres or permanent colour changes may remain. We assess the condition before starting."
+        "answer": "We are happy to clean it. Nearly all stains come out, even on older carpet. Worn edges and flattened fibres are wear, not dirt, so they can still show. We check the carpet before we start."
       },
       {
         "question": "When can carpeted stairs be used again?",
@@ -751,7 +751,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       {
         "title": "Sofas",
         "slug": "sofa-cleaning",
-        "description": "We clean the agreed sofa surfaces, including accessible cushions and well-used arms. Point out the areas that bother you most. Cleaning can improve old marks, but it won't always restore worn fabric or lost colour."
+        "description": "We clean the agreed sofa surfaces, including accessible cushions and well-used arms. Point out the areas that bother you most. Nearly all stains come out, old ones too."
       },
       {
         "title": "Carpets",
@@ -798,7 +798,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "question": "Will cleaning fix worn areas on my sofa?",
-        "answer": "Dirt and stains may improve, while wear, faded colour and damaged fibres can still show. We assess the area and explain what treatment is worth trying without promising restoration."
+        "answer": "Dirt and stains almost always come out. Worn or faded fibres are wear, not dirt, so they can still show. We look at the area and tell you what we'll do before we start."
       },
       {
         "question": "Is fabric protection worth adding?",
@@ -865,8 +865,8 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
         "description": "Tell us about elevators, loading areas, visitor parking or a side basement entrance, and we will plan around them."
       },
       {
-        "title": "Honest about results.",
-        "description": "Many stains improve with treatment, but old or set-in marks may remain. We explain what to expect before we start."
+        "title": "Stains almost always come out.",
+        "description": "Old stains too. In the rare case that the fabric itself is damaged, we tell you before we start."
       }
     ],
     "faqs": [
@@ -891,8 +891,8 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
         "answer": "Often, yes. List the furniture, rugs and carpeted areas together so we can plan the time and confirm one tax-inclusive price."
       },
       {
-        "question": "Will every stain come out?",
-        "answer": "We cannot promise that. Many marks improve, but old, dyed or previously treated stains may remain. We tell you honestly what to expect before cleaning."
+        "question": "Will the stains come out?",
+        "answer": "Almost always, yes. In our experience, about 99% of stains come out. A mark stays only once in a while, usually when the wrong product has already burned the fabric. If we see that, we tell you before we start."
       }
     ],
     "neighbourhoods": [
