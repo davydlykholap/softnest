@@ -8,7 +8,7 @@ export const serviceReading: Record<string, ServiceReading> = {
   "carpet-area-rug-cleaning": { before: "Our guide to ", label: "vacuuming and deeper carpet cleaning", href: "/blog/does-vacuuming-clean-carpet/", after: " explains the difference between everyday upkeep and a professional clean." },
   "pet-stain-odour-removal": { before: "Our ", label: "pet urine odour guide", href: "/blog/how-to-remove-pet-urine-smell-from-couch/", after: " explains why a smell can return after the surface has been cleaned." },
   "leather-upholstery-cleaning": { before: "Read what our ", label: "leather cleaning and conditioning service", href: "/services/leather-upholstery-cleaning/", after: " includes and how we assess worn or marked finishes." },
-  "mattress-cleaning": { before: "See our ", label: "mattress cleaning service details", href: "/services/mattress-cleaning/", after: " for surface-cleaning limits and preparation advice." },
+  "mattress-cleaning": { before: "See our ", label: "mattress cleaning service details", href: "/services/mattress-cleaning/", after: " for how we clean and how to prepare." },
   "dining-chair-cleaning": { before: "Our ", label: "dining chair cleaning overview", href: "/services/dining-chair-cleaning/", after: " explains how we assess seats, backs and fabric differences." },
   "armchair-cleaning": { before: "See the ", label: "armchair and recliner service details", href: "/services/armchair-cleaning/", after: " for the surfaces we assess and how we work around moving parts." },
   "stairs-hallways-cleaning": { before: "Our ", label: "carpeted stair and hallway service", href: "/services/stairs-hallways-cleaning/", after: " explains the step counts and measurements used to plan the work." },

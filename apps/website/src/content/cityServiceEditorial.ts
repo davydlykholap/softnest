@@ -57,7 +57,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "mattress-cleaning": {
-      "introduction": "Mattress cleaning in Milton focuses on the surface, everyday dirt and suitable stains. Tell us the bed size and the areas of concern so we can explain the work and its limits.",
+      "introduction": "Mattress cleaning in Milton focuses on the surface, everyday dirt and stains. Tell us the bed size and what bothers you, and we will explain what we will do.",
       "bookingNote": "For several bedrooms, list each mattress separately. Mention whether both accessible sides need attention and whether a bed must be used that evening.",
       "visit": "Remove bedding before arrival and plan where the bed can stay uncovered afterwards. A basement room with limited airflow may need extra drying time.",
       "question": {
@@ -113,12 +113,12 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "sofa-cleaning": {
-      "introduction": "Sofa and couch cleaning in Oakville covers the agreed upholstery, cushions and arms. We treat everyday dirt and suitable stains, with an assessment of older marks and any worn areas before starting.",
+      "introduction": "Sofa and couch cleaning in Oakville covers the agreed upholstery, cushions and arms. We treat everyday dirt and stains, with an assessment of older marks and any worn areas before starting.",
       "bookingNote": "Tell us which cushions detach and whether you want accessible sides or backs cleaned. Mention anything against a wall that may limit access.",
       "visit": "If other seating is being cleaned at the same time, plan somewhere to sit while the upholstery dries. Leave room around the couch for access.",
       "question": {
         "question": "Are loose decorative cushions part of the sofa quote?",
-        "answer": "Include them in your request rather than assuming they are. Their fabric and filling may differ from the sofa. We check suitability and agree on the pieces to be cleaned."
+        "answer": "Add them to your request if you want them cleaned. Their fabric and filling may differ from the sofa. We check suitability and agree on the pieces to be cleaned."
       }
     },
     "carpet-area-rug-cleaning": {
@@ -219,7 +219,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "For multi-unit buildings, share service hours and access arrangements. Tell us if a carpeted hallway is the only route to the rest of your unit.",
       "question": {
         "question": "Can you clean carpet without moving all the furniture?",
-        "answer": "Yes, accessible areas can be discussed. Identify what stays in place so the quote is clear. Do not assume heavy furniture will be moved without arranging it first."
+        "answer": "Yes, accessible areas can be discussed. Identify what stays in place so the quote is clear. If something heavy needs moving, tell us in advance so we can plan it together."
       }
     },
     "sectional-furniture-cleaning": {
@@ -228,7 +228,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "If the room or doorway is tight, tell us in advance. We plan access to the furniture; you do not need to dismantle it to request a quote.",
       "question": {
         "question": "Can you clean a sectional that cannot be moved away from the wall?",
-        "answer": "Tell us which sides are blocked. We can discuss reachable surfaces and any safe movement before booking. Areas we cannot access should not be assumed to be included."
+        "answer": "Tell us which sides are blocked. We can discuss reachable surfaces and any safe movement before booking. Your quote lists the areas we can reach."
       }
     },
     "leather-upholstery-cleaning": {
@@ -277,7 +277,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "pet-stain-odour-removal": {
-      "introduction": "Pet stain treatment in Etobicoke looks beyond a visible patch on the sofa or carpet. We ask about repeated accidents, the smell and earlier products before assessing how much the affected material may improve.",
+      "introduction": "Pet stain treatment in Etobicoke looks beyond a visible patch on the sofa or carpet. We ask about repeated accidents, the smell and earlier products so we can choose the right treatment and tell you what to expect.",
       "bookingNote": "Identify every affected item and describe where the smell is strongest. Tell us if covers were washed or the area was treated already.",
       "visit": "In a smaller apartment, plan where pets can stay away from the treatment area. Leave access for cleaning and allow the fabric to dry fully.",
       "question": {
@@ -315,7 +315,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "sectional-furniture-cleaning": {
-      "introduction": "Sectional and furniture cleaning in Mississauga is based on the whole arrangement, including corners and a chaise. We inspect the fabric, treat suitable stains and clean the accessible upholstery in the agreed work.",
+      "introduction": "Sectional and furniture cleaning in Mississauga is based on the whole arrangement, including corners and a chaise. We inspect the fabric, treat stains and clean the accessible upholstery in the agreed work.",
       "bookingNote": "Include the number of sections, reclining seats and ottomans. If some cushions differ in material, identify them so the assessment covers more than the main fabric.",
       "visit": "Explain access to the room, especially when the sectional is upstairs. Check condo reservations early rather than after an appointment has been agreed.",
       "question": {
@@ -333,7 +333,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "mattress-cleaning": {
-      "introduction": "Mattress surface cleaning in Mississauga can treat everyday buildup and suitable spots on the accessible sides. We inspect the mattress first and explain the limits for old staining, yellowing or deeper odours.",
+      "introduction": "Mattress surface cleaning in Mississauga can treat everyday buildup and spots on the accessible sides. We check the mattress first and choose the right treatment, for old stains and yellowing too.",
       "bookingNote": "State the bed size and whether more than one mattress needs cleaning. Note any fabric headboard or base as a separate item if you want it assessed.",
       "visit": "Strip the bed before arrival and keep a clear route to the bedroom. Tell us about condo access and when you need the mattress for sleeping.",
       "question": {
@@ -374,7 +374,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Keep pets and loose belongings away from the spots to be assessed. Tell us if access to more than one room is needed.",
       "question": {
         "question": "Should I show spots that no longer look stained?",
-        "answer": "Yes, if they still smell or have been affected repeatedly. The visible surface does not show how far an accident has soaked in. That history helps us explain suitable treatment and its limits."
+        "answer": "Yes, if they still smell or have been affected repeatedly. The visible surface does not show how far an accident has soaked in. That history helps us choose the right treatment."
       }
     }
   },
@@ -389,7 +389,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "sofa-cleaning": {
-      "introduction": "Sofa and couch cleaning in Toronto handles everyday dirt and suitable stains without taking the furniture away. We check the fabric, fixed or loose cushions and any earlier spot treatment before cleaning.",
+      "introduction": "Sofa and couch cleaning in Toronto handles everyday dirt and stains without taking the furniture away. We check the fabric, fixed or loose cushions and any earlier spot treatment before cleaning.",
       "bookingNote": "Tell us if the couch doubles as a bed or is your only seating. Include any removable cushions or reclining parts in the description.",
       "visit": "Arrange loading and elevator access if the building requires it. Allow drying time after the visit, not just time for the cleaning itself.",
       "question": {
@@ -425,7 +425,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "mattress-cleaning": {
-      "introduction": "Mattress cleaning in Toronto is a surface service for suitable stains, light odours and everyday dirt. We discuss the mattress condition and drying needs before you plan to sleep on it again.",
+      "introduction": "Mattress cleaning in Toronto is a surface service for stains, light odours and everyday dirt. We discuss the mattress condition and drying needs before you plan to sleep on it again.",
       "bookingNote": "State the size and whether the bed is needed that night. Tell us if access is restricted by a frame, nearby furniture or a small room.",
       "visit": "In a condo, check elevator and service-hour rules. Remove bedding in advance and keep space for airflow around the mattress after the visit.",
       "question": {
@@ -434,7 +434,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "dining-chair-cleaning": {
-      "introduction": "Dining chair cleaning in Toronto can cover a compact set or additional upholstered seating. We check which seats and backs are fabric, treat suitable food marks and clean the areas included in your quote.",
+      "introduction": "Dining chair cleaning in Toronto can cover a compact set or additional upholstered seating. We check which seats and backs are fabric, treat food marks and clean the areas included in your quote.",
       "bookingNote": "Tell us the number of chairs and benches, including any pieces in storage that you want done. Identify chairs with a different fabric or padding.",
       "visit": "Keep a clear working area near the dining set. If access is through a loading dock or booked elevator, include those arrangements before the visit.",
       "question": {
@@ -461,7 +461,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "pet-stain-odour-removal": {
-      "introduction": "Pet stain and odour treatment in Toronto can address affected fabric furniture and carpets. We look at the accident history and depth as well as the visible mark before explaining suitable treatment.",
+      "introduction": "Pet stain and odour treatment in Toronto can address affected fabric furniture and carpets. We look at the accident history and depth as well as the visible mark before we choose the treatment.",
       "bookingNote": "Tell us which rooms or items are affected and whether cleaning was tried before. Smell without a visible stain is still worth mentioning.",
       "visit": "Arrange a place for pets away from the work, especially if there is limited spare space. Treated fabric needs to dry before normal use.",
       "question": {
@@ -481,7 +481,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "sofa-cleaning": {
-      "introduction": "Couch cleaning in Brampton can treat dark arms, seat marks and suitable spills on sofas and loveseats. We inspect the upholstery before choosing treatment and explain where wear may still show.",
+      "introduction": "Couch cleaning in Brampton can treat dark arms, seat marks and spills on sofas and loveseats. We inspect the upholstery before choosing treatment and explain where wear may still show.",
       "bookingNote": "State the seat count and mention a chaise, reclining section or loose cushions. If two couches need cleaning, describe each rather than counting them as one set.",
       "visit": "Give the room and entrance route for each sofa. Leave a path to the seating and tell us about anything heavy blocking access.",
       "question": {
@@ -553,7 +553,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "pet-stain-odour-removal": {
-      "introduction": "Pet stain and odour treatment in Brampton can address several affected rooms or furniture pieces. We assess each material and discuss repeated accidents before explaining what targeted treatment may improve.",
+      "introduction": "Pet stain and odour treatment in Brampton can address several affected rooms or furniture pieces. We check each material, ask about repeated accidents and tell you what to expect before we start.",
       "bookingNote": "Make a separate note for each spot, including when it happened and products already used. A stain on a sofa and one on carpet may need different treatment.",
       "visit": "Identify any basement or upstairs areas involved. Keep pets away during the work and until the treated surfaces are fully dry.",
       "question": {
@@ -564,7 +564,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
   },
   "burlington": {
     "upholstery-cleaning": {
-      "introduction": "Upholstery cleaning in Burlington gives everyday furniture a deeper clean than routine vacuuming. We inspect fabrics, treat suitable spots and clean the agreed surfaces, with advice on using the pieces again after drying.",
+      "introduction": "Upholstery cleaning in Burlington gives everyday furniture a deeper clean than routine vacuuming. We inspect fabrics, treat spots and clean the agreed surfaces, with advice on using the pieces again after drying.",
       "bookingNote": "Tell us which sofa, chairs or cushions need attention and what you notice on them. General dirt, a food spill and a pet accident are different concerns.",
       "visit": "Plan which seating you will use while the cleaned pieces dry. If a room is needed for guests, discuss the date before booking.",
       "question": {
@@ -605,11 +605,11 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Clear the surfaces and nearby small items. After the work, wait for care products to settle as advised before replacing throws or using the furniture.",
       "question": {
         "question": "Can cleaning help darkened leather armrests?",
-        "answer": "We can assess and treat suitable surface dirt. Dirt almost always comes off. If the finish itself is worn, cleaning won't bring the colour back, and we'll tell you that when we check the leather."
+        "answer": "We can assess and treat surface dirt. Dirt almost always comes off. If the finish itself is worn, cleaning won't bring the colour back, and we'll tell you that when we check the leather."
       }
     },
     "mattress-cleaning": {
-      "introduction": "Mattress cleaning in Burlington treats suitable surface stains and everyday buildup. We discuss the bed size, condition and drying needs first, especially if you plan to sleep on it the same day.",
+      "introduction": "Mattress cleaning in Burlington treats surface stains and everyday buildup. We discuss the bed size, condition and drying needs first, especially if you plan to sleep on it the same day.",
       "bookingNote": "Describe the stain rather than applying another product before the visit. Tell us how long it has been there and whether the mattress cover was affected too.",
       "visit": "Remove sheets and covers, and keep the mattress uncovered while drying. An appointment needs to leave enough time before the bed is needed again.",
       "question": {
@@ -627,7 +627,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "armchair-cleaning": {
-      "introduction": "Armchair cleaning in Burlington can give attention to the arms, seat and headrest of everyday seating. Recliners are assessed for fabric and moving parts before suitable stain treatment and cleaning.",
+      "introduction": "Armchair cleaning in Burlington can give attention to the arms, seat and headrest of everyday seating. Recliners are assessed for fabric and moving parts before stain treatment and cleaning.",
       "bookingNote": "Tell us which areas feel or look dirty, and identify fixed cushions or an upholstered footrest. A matching ottoman should be added to the item list.",
       "visit": "Leave the chair uncovered after cleaning and allow airflow around it. If it is the main seat you use, plan another one during drying.",
       "question": {
@@ -656,7 +656,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
   },
   "vaughan": {
     "upholstery-cleaning": {
-      "introduction": "Upholstery cleaning in Vaughan considers each material in a furniture collection. We inspect sofas, chairs and loose pieces separately, treating suitable stains and cleaning the fabric surfaces included in your request.",
+      "introduction": "Upholstery cleaning in Vaughan considers each material in a furniture collection. We inspect sofas, chairs and loose pieces separately, treating stains and cleaning the fabric surfaces included in your request.",
       "bookingNote": "Identify pieces bought at different times or covered in different fabrics. If you have labels, keep them available; photos can help but are not required.",
       "visit": "List the floor for each item and the entrance route. If work is still being done in a room, tell us before arranging cleaning there.",
       "question": {
@@ -724,7 +724,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "List room locations and explain stairs or narrow entrances. We can discuss access before anyone tries moving a heavy recliner.",
       "question": {
         "question": "Is a leather recliner part of the fabric-chair service?",
-        "answer": "Leather requires its own cleaning and conditioning assessment. Tell us the material before booking so the correct service and work are included rather than assuming all recliners are alike."
+        "answer": "Leather requires its own cleaning and conditioning assessment. Tell us the material before booking so we can quote the right service."
       }
     },
     "stairs-hallways-cleaning": {
@@ -737,18 +737,18 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "pet-stain-odour-removal": {
-      "introduction": "Pet stain and odour treatment in Vaughan is chosen for the affected fabric or carpet. We assess the age and depth of the problem and ask about previous products before trying to improve stains and smell.",
+      "introduction": "Pet stain and odour treatment in Vaughan is chosen for the affected fabric or carpet. We assess the age and depth of the problem and ask about previous products before we treat the stains and the smell.",
       "bookingNote": "Identify each material affected, including rugs or loose cushions. Tell us whether the accident repeated and whether a previous treatment helped only briefly.",
       "visit": "Leave the spots reachable and plan a separate place for pets during drying. If furniture and carpet are both affected, allow access to both.",
       "question": {
         "question": "Can an earlier cleaning product affect pet stain treatment?",
-        "answer": "Yes. Tell us what was used and how the area changed afterwards. Previous products can affect the safe options and expected improvement, particularly on delicate fabrics or dyed rugs."
+        "answer": "Yes. Tell us what was used and how the area changed afterwards. It helps us choose a safe treatment, especially on delicate fabrics and dyed rugs."
       }
     }
   },
   "hamilton": {
     "upholstery-cleaning": {
-      "introduction": "Upholstery cleaning in Hamilton can cover furniture on different floors of your home. We assess fabrics and existing marks, treat suitable spots and clean the surfaces agreed for each piece.",
+      "introduction": "Upholstery cleaning in Hamilton can cover furniture on different floors of your home. We assess fabrics and existing marks, treat spots and clean the surfaces agreed for each piece.",
       "bookingNote": "List the furniture by room and identify anything difficult to reach. Tell us about fixed cushions, previous cleaning and the main marks you want assessed.",
       "visit": "Describe exterior steps and the route from parking to the rooms. Basement doors and shared entrances should be mentioned before the visit is confirmed.",
       "question": {
@@ -775,7 +775,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "sectional-furniture-cleaning": {
-      "introduction": "Sectional cleaning in Hamilton is planned for the furniture layout and the room it occupies. We check fabric and cushions, then treat suitable stains and clean the reachable surfaces you have requested.",
+      "introduction": "Sectional cleaning in Hamilton is planned for the furniture layout and the room it occupies. We check fabric and cushions, then treat stains and clean the reachable surfaces you have requested.",
       "bookingNote": "List seats, corner sections, chaises and any matching ottoman. Mention powered mechanisms and parts that cannot easily be reached.",
       "visit": "Tell us which floor the sectional is on and whether stairs or tight entrances are involved. Access is checked before agreeing on the appointment.",
       "question": {
@@ -788,7 +788,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "bookingNote": "Describe each leather sofa or chair and any cracks, peeling or colour loss. Mention previous conditioners or wipes rather than applying more before assessment.",
       "visit": "Give the room location and entrance details. Keep the furniture uncovered after treatment until the products have settled as advised.",
       "question": {
-        "question": "Can you assess worn leather without promising a repair?",
+        "question": "Can you clean leather that is already worn?",
         "answer": "Yes. We check the leather, clean it and condition it. Everyday dirt almost always comes off. Scratches and lost colour are damage, not dirt, so cleaning doesn't repair them."
       }
     },
@@ -802,7 +802,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "dining-chair-cleaning": {
-      "introduction": "Dining chair cleaning in Hamilton can cover upholstered seats, backs and benches at home. We inspect each material and treat suitable food or drink marks before cleaning the areas listed in the quote.",
+      "introduction": "Dining chair cleaning in Hamilton can cover upholstered seats, backs and benches at home. We inspect each material and treat food or drink marks before cleaning the areas listed in the quote.",
       "bookingNote": "Give the chair count, include benches separately and say which parts are upholstered. Identify older stains or fabrics that have been replaced.",
       "visit": "Make the seating accessible and describe stairs between the entrance and dining area. There is no need to carry the chairs to the front door.",
       "question": {
@@ -825,7 +825,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Tell us if the stairs are the only route to bedrooms or a basement. Access during the work and drying needs planning before the appointment.",
       "question": {
         "question": "Can outside steps be included in this carpet-cleaning service?",
-        "answer": "This service is for the carpeted areas agreed in your quote. Mention exterior steps as access information; do not assume hard outdoor steps are included in carpet cleaning."
+        "answer": "This service is for the carpeted areas agreed in your quote. Mention exterior steps as access information; hard outdoor steps are not part of carpet cleaning."
       }
     },
     "pet-stain-odour-removal": {
@@ -867,7 +867,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "sectional-furniture-cleaning": {
-      "introduction": "Sectional cleaning in Markham is planned around the full layout, from corner units to chaises and ottomans. We check the fabric and cushions, then clean the reachable surfaces and treat suitable stains.",
+      "introduction": "Sectional cleaning in Markham is planned around the full layout, from corner units to chaises and ottomans. We check the fabric and cushions, then clean the reachable surfaces and treat stains.",
       "bookingNote": "Describe the shape and list each section, including recliners and loose cushions. A wide photo can help if you wish to send one.",
       "visit": "Leave the sectional assembled in its usual room. Tell us if it is in a basement or reached by narrow stairs so we can plan access.",
       "question": {
@@ -881,7 +881,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Leave space around the arms and back for inspection. After treatment, keep the furniture uncovered while the products settle as advised.",
       "question": {
         "question": "Can cleaning fix faded or cracked leather?",
-        "answer": "Cleaning and conditioning can improve how leather looks and feels, but they do not repair cracks or replace lost colour. We explain what is realistic before we start."
+        "answer": "Cleaning and conditioning can improve how leather looks and feels, but they do not repair cracks or replace lost colour. We tell you what to expect before we start."
       }
     },
     "armchair-cleaning": {
@@ -894,7 +894,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "dining-chair-cleaning": {
-      "introduction": "Dining chair cleaning in Markham helps with the spills that come with family meals and gatherings. We check each seat and back, treat suitable food and drink marks, and clean the upholstered areas agreed.",
+      "introduction": "Dining chair cleaning in Markham helps with the spills that come with family meals and gatherings. We check each seat and back, treat food and drink marks, and clean the upholstered areas agreed.",
       "bookingNote": "Count the chairs and say whether the seats, backs or both are upholstered. Mention benches or kitchen stools separately.",
       "visit": "Leave the chairs around the table with a little space to work. Plan time for drying before the next family dinner or celebration.",
       "question": {

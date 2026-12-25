@@ -199,7 +199,7 @@ export default function AboutPage() {
 
           <section className={styles.road} aria-labelledby="our-road">
             <div className={styles.wrap}>
-              <h2 id="our-road">How we got to your living room</h2>
+              <h2 id="our-road">How we got here</h2>
               <ol>
                 {road.map((stop) => (
                   <li key={stop.place}>

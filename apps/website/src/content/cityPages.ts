@@ -215,7 +215,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       {
         "title": "Sofas",
         "slug": "sofa-cleaning",
-        "description": "For a family-room sofa or sectional, include the chaise, ottoman and any extra cushions you want cleaned. We assess the fabric and treat everyday soil and suitable stains on the surfaces in your quote."
+        "description": "For a family-room sofa or sectional, include the chaise, ottoman and any extra cushions you want cleaned. We assess the fabric and treat everyday soil and stains on the surfaces in your quote."
       },
       {
         "title": "Carpets",
@@ -326,7 +326,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "title": "A fabric check first.",
-        "description": "Boucle, velvet and linen-look upholstery can need different care. We inspect and test the material rather than choosing a method from its appearance alone."
+        "description": "Boucle, velvet and linen-look upholstery can need different care. We check the material first and choose the method for it."
       },
       {
         "title": "Stains almost always come out.",
@@ -348,11 +348,11 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "question": "Can you clean velvet or boucle upholstery?",
-        "answer": "Often, but the fabric and its condition need checking first. A care label can help. We test a suitable approach and explain any concerns before treating the piece."
+        "answer": "Yes. We check the fabric and its condition first. A care label can help. We choose a gentle method for your fabric and tell you what to expect before we start."
       },
       {
         "question": "Can you reach an apartment without an elevator?",
-        "answer": "Tell us the floor, number of stairs and entrance arrangements. We'll check access with you before agreeing on the appointment; don't assume every staircase or entrance will work."
+        "answer": "Tell us the floor, number of stairs and entrance arrangements. We’ll check access with you before we agree on the appointment."
       },
       {
         "question": "Should I treat the stain before you arrive?",
@@ -539,7 +539,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "question": "Can you treat a stain left by another cleaner?",
-        "answer": "We can assess it. Tell us which products or services were used and how the mark changed. Previous treatment can affect what is safe and how much improvement is possible."
+        "answer": "Almost always, yes. Tell us which products were used and how the mark changed, so we can choose the right treatment."
       },
       {
         "question": "Is the price confirmed before the appointment?",
@@ -599,7 +599,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "title": "Attention to everyday marks.",
-        "description": "Point out drink spills, dark armrests or pet accidents. We choose treatment for the fabric and explain what may remain."
+        "description": "Point out drink spills, dark armrests or pet accidents. We choose the right treatment for the fabric and tell you what to expect."
       },
       {
         "title": "A price before booking.",
@@ -625,7 +625,7 @@ export const reviewedCityPages: Record<string, CityPageCopy> = {
       },
       {
         "question": "What if a pet stain has been there for months?",
-        "answer": "Tell us where it is and what you've already tried. We can assess and treat older marks, but accidents that soaked into padding or carpet backing may leave some staining or smell."
+        "answer": "Tell us where it is and what you've already tried. Old accidents almost always come out too. If one has soaked into the padding or the backing, it needs more work, and we tell you before we start."
       },
       {
         "question": "Do I need to send photos of every room?",
