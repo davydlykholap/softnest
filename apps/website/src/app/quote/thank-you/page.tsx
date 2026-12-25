@@ -26,8 +26,7 @@ export default function QuoteThankYouPage() {
               <span className="quote-page-success__icon" aria-hidden="true">✓</span>
               <h1>Thank you, we are so glad you wrote to us.<br />We’ll be in touch soon.</h1>
               <p>
-                We received your cleaning details. A SoftNest specialist will
-                contact you to discuss the item, condition, and next steps.
+                We got your request. We’ll text you soon with your price, or with a quick question if we need one.
               </p>
               <p className="quote-page-photo-channels">
                 Photos are optional. If you would like to share any, you can use{" "}

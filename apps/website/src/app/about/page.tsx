@@ -183,7 +183,7 @@ export default function AboutPage() {
                 <p className={styles.stars}>
                   <Stars />
                   <a href={siteConfig.googleReviewsUrl} target="_blank" rel="noopener noreferrer">
-                    Every Google review so far is five stars
+                    All our Google reviews are five stars
                   </a>
                 </p>
               </div>

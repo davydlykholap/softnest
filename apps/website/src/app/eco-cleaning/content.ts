@@ -62,7 +62,7 @@ export const ecoProducts: Product[] = [
     points: [
       "Made from plant-based ingredients and readily biodegradable, according to its maker.",
       "It holds the Seal of Approval of the Carpet and Rug Institute (CRI), which tested it on mustard, ketchup, hot coffee, grape juice, permanent marker, chocolate syrup and dirty motor oil.",
-      "No added fragrance, dyes or optical brighteners, and none of the harsh additives that eco labels warn about. It does not burn and has almost no smell.",
+      "No added fragrance, dyes or optical brighteners, and none of the harsh additives that eco labels warn about. It is not flammable and has almost no smell.",
       "Its maker describes it as safe around children, pets and people sensitive to chemicals.",
       "It is mild enough for both synthetic and natural fibres, and it freshens the fabric as it cleans.",
     ],
@@ -246,11 +246,11 @@ export const salesFaqs: Faq[] = [
   },
   {
     q: "Are all your products certified?",
-    a: "Not all of them, and we will not pretend they are. Our plant-based cleaner holds the CRI Seal of Approval, our oxygen stain remover is ECOLOGO certified and our fine-fabric pre-treatment is WoolSafe approved. Every product we use is professional grade, meets Canada's WHMIS rules and has a Safety Data Sheet we can send you.",
+    a: "Not all of them, but the key ones are. Our plant-based cleaner holds the CRI Seal of Approval, our oxygen stain remover is ECOLOGO certified and our fine-fabric pre-treatment is WoolSafe approved. Every product we use is professional grade, meets Canada's WHMIS rules and has a Safety Data Sheet we can send you.",
   },
   {
     q: "What if eco-friendly products are not enough?",
-    a: "Then we tell you honestly before we use anything stronger. Old pet urine, heavy stains and yellowing sometimes need professional products. They are professional products with an official Safety Data Sheet, and we rinse them out thoroughly.",
+    a: "Then we tell you before we use anything stronger. Old pet urine, heavy stains and yellowing sometimes need it. Those products are professional too, with an official Safety Data Sheet, and we rinse them out thoroughly.",
   },
   {
     q: "Do you offer eco-friendly carpet and upholstery cleaning near me?",
@@ -277,7 +277,7 @@ export const productFaqs: Faq[] = [
   },
   {
     q: "Why not just use a household cleaner?",
-    a: "Household cleaners are made to fit every surface, so they fit none of them perfectly. They often leave a sticky residue that attracts new dirt, and strong ones can turn light fabric yellow. We carry about 30 professional products, so we can match the chemistry to your fabric and your exact problem, and then rinse it out properly.",
+    a: "Household cleaners are made to fit every surface, so they fit none of them perfectly. They often leave a sticky residue that attracts new dirt, and strong ones can turn light fabric yellow. We carry 38+ professional products, so we can match the chemistry to your fabric and your exact problem, and then rinse it out properly.",
   },
   {
     q: "Can I see the Safety Data Sheet for a product?",

@@ -98,7 +98,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Keep pets away during treatment and drying. If several rooms are affected, describe them separately so the visit allows time for each.",
       "question": {
         "question": "Why does a pet smell return after the carpet seems dry?",
-        "answer": "The source may extend into backing, underlay or other material below the surface. Treatment can help, but deeper or repeated contamination may not be fully reached by surface cleaning."
+        "answer": "Usually because part of the accident has soaked in below the surface, into the backing or underlay. We check how deep it went, treat it there and tell you what to expect before we start."
       }
     }
   },
@@ -190,7 +190,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Keep pets out of the treatment area until it is dry. If several pieces need attention, allow space to reach each one.",
       "question": {
         "question": "Can treatment remove a pet stain from a delicate rug?",
-        "answer": "The rug needs checking first. Fibre, dye and backing can limit the safe options. We discuss in-home suitability and deeper contamination before promising any stain or odour result."
+        "answer": "We check the rug first, because the fibre, dye and backing decide which treatment is safe. Then we tell you what to expect, and whether it can be cleaned in your home."
       }
     }
   },
@@ -241,7 +241,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "mattress-cleaning": {
-      "introduction": "Mattress cleaning in Etobicoke treats reachable surface areas for everyday dirt, suitable stains and light odours. We explain the likely result before cleaning, including limits on older yellowing or deep contamination.",
+      "introduction": "Mattress cleaning in Etobicoke takes care of everyday dirt, stains and light odours. Mattress stains almost always come out, old ones too, and we tell you what to expect before we start.",
       "bookingNote": "Give the bed size and say which surface needs attention. Tell us if the mattress is on a loft bed or in a room with limited space.",
       "visit": "For an apartment or condo, include entry instructions and the floor. Plan to leave the bed uncovered while it dries, with room for air to circulate.",
       "question": {
@@ -517,7 +517,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "mattress-cleaning": {
-      "introduction": "Mattress surface cleaning in Brampton can be requested for one bed or several sizes together. We inspect the areas being cleaned and treat suitable spots, with clear limits for older discolouration and deeper contamination.",
+      "introduction": "In Brampton we can clean one mattress or several beds in the same visit. We look at each mattress first, choose the right treatment for the stains and tell you what to expect before we start.",
       "bookingNote": "List each mattress size and location. Note whether the request is for the top only or other accessible surfaces, and mention any headboard separately.",
       "visit": "Remove bedding and leave a clear path to each bedroom. If several beds are being cleaned, plan enough drying time before they are needed.",
       "question": {
@@ -558,7 +558,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Identify any basement or upstairs areas involved. Keep pets away during the work and until the treated surfaces are fully dry.",
       "question": {
         "question": "Can you treat more than one pet-affected room at once?",
-        "answer": "Yes. List the rooms and approximate affected areas before booking. We need the full extent to allow time and discuss whether any contamination goes beyond surfaces that can be cleaned."
+        "answer": "Yes. Tell us which rooms and roughly where the accidents happened, so we can plan enough time. We check how deep they went and tell you what to expect before we start."
       }
     }
   },
@@ -793,7 +793,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       }
     },
     "mattress-cleaning": {
-      "introduction": "Mattress cleaning in Hamilton covers suitable surface areas on the bed you describe. We assess ordinary stains and light odours, and explain limits where discolouration or contamination may go deeper than the surface.",
+      "introduction": "Mattress cleaning in Hamilton starts with a look at your bed. We check the stains and any light odours, choose the right treatment and tell you what to expect before we start.",
       "bookingNote": "Give the mattress size, floor and sides needing attention. Tell us if the bed is in a tight room or reached through a separate entrance.",
       "visit": "Remove bedding and clear the route to the bed. Leave space for airflow afterwards, especially if the room has limited ventilation.",
       "question": {
@@ -834,7 +834,7 @@ export const reviewedCityServiceEditorial: Record<string, Record<string, LocalSe
       "visit": "Identify upstairs, basement or separate-entry rooms involved. Keep access clear and pets away until treated surfaces have fully dried.",
       "question": {
         "question": "What if I can smell an accident but cannot find the mark?",
-        "answer": "Tell us the room and where the smell seems strongest. We can assess the area, but hidden or deep contamination may be difficult to locate or reach completely with surface treatment."
+        "answer": "Tell us which room it is and where the smell is strongest. We look for the spot with a UV light, check how deep it went and tell you what to expect before we start."
       }
     }
   },

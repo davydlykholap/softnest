@@ -144,7 +144,7 @@ export default function EcoCleaningPage() {
                 <a className={styles.primary} href={siteConfig.smsHref}>Text us a photo</a>
                 <Link className={styles.outline} href="/quote/">Get a free quote</Link>
                 <small>
-                  We usually reply within minutes and tell you honestly what to expect. <Link href={productsUrl}>See the products we use →</Link>
+                  We usually reply within minutes and tell you what to expect. <Link href={productsUrl}>See the products we use →</Link>
                 </small>
               </div>
             </div>
@@ -269,7 +269,7 @@ export default function EcoCleaningPage() {
             ) : null}
             <div className={styles.inlineCta}>
               <strong>Yellowing or old stains on your sofa or carpet?</strong>
-              <span>Text us a photo and we will tell you honestly what oxygen cleaning can do.</span>
+              <span>Text us a photo and we will tell you what oxygen cleaning can do.</span>
               <a className={styles.primary} href={siteConfig.smsHref}>Text us a photo</a>
               <a className={styles.outline} href={siteConfig.whatsappHref} target="_blank" rel="noopener noreferrer">WhatsApp</a>
             </div>
@@ -423,7 +423,7 @@ export default function EcoCleaningPage() {
 
           <section className={styles.cta} aria-labelledby="cta">
             <h2 id="cta">Ready to book your eco clean?</h2>
-            <p>Send us a photo and we will tell you honestly what we can do and what it will cost. No pressure, ever.</p>
+            <p>Send us a photo and we will tell you what we can do and what it will cost. No pressure, ever.</p>
             <div className={styles.ctaLinks}>
               <a className={styles.primary} href={siteConfig.smsHref}>Text us a photo</a>
               <Link className={styles.secondary} href="/quote/">Get a free quote</Link>

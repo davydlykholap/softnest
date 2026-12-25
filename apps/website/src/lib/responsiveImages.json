@@ -703,102 +703,102 @@
       "src": "/images/responsive/images-services-upholstery-1536.webp"
     }
   ],
-  "/images/quote-furniture/armchair.webp": [
+  "/images/quote-cards/armchair.webp": [
     {
       "width": 240,
-      "src": "/images/responsive/images-quote-furniture-armchair-240.webp"
+      "src": "/images/responsive/images-quote-cards-armchair-240.webp"
     },
     {
       "width": 480,
-      "src": "/images/responsive/images-quote-furniture-armchair-480.webp"
+      "src": "/images/responsive/images-quote-cards-armchair-480.webp"
     },
     {
-      "width": 640,
-      "src": "/images/responsive/images-quote-furniture-armchair-640.webp"
+      "width": 589,
+      "src": "/images/responsive/images-quote-cards-armchair-589.webp"
     }
   ],
-  "/images/quote-furniture/dining-chairs.webp": [
+  "/images/quote-cards/dining-chairs.webp": [
     {
       "width": 240,
-      "src": "/images/responsive/images-quote-furniture-dining-chairs-240.webp"
+      "src": "/images/responsive/images-quote-cards-dining-chairs-240.webp"
     },
     {
       "width": 480,
-      "src": "/images/responsive/images-quote-furniture-dining-chairs-480.webp"
+      "src": "/images/responsive/images-quote-cards-dining-chairs-480.webp"
     },
     {
-      "width": 640,
-      "src": "/images/responsive/images-quote-furniture-dining-chairs-640.webp"
+      "width": 617,
+      "src": "/images/responsive/images-quote-cards-dining-chairs-617.webp"
     }
   ],
-  "/images/quote-furniture/mattress.webp": [
+  "/images/quote-cards/mattress.webp": [
     {
       "width": 240,
-      "src": "/images/responsive/images-quote-furniture-mattress-240.webp"
+      "src": "/images/responsive/images-quote-cards-mattress-240.webp"
     },
     {
       "width": 480,
-      "src": "/images/responsive/images-quote-furniture-mattress-480.webp"
+      "src": "/images/responsive/images-quote-cards-mattress-480.webp"
     },
     {
-      "width": 640,
-      "src": "/images/responsive/images-quote-furniture-mattress-640.webp"
+      "width": 616,
+      "src": "/images/responsive/images-quote-cards-mattress-616.webp"
     }
   ],
-  "/images/quote-furniture/other-furniture.webp": [
+  "/images/quote-cards/other-furniture.webp": [
     {
       "width": 240,
-      "src": "/images/responsive/images-quote-furniture-other-furniture-240.webp"
+      "src": "/images/responsive/images-quote-cards-other-furniture-240.webp"
     },
     {
       "width": 480,
-      "src": "/images/responsive/images-quote-furniture-other-furniture-480.webp"
+      "src": "/images/responsive/images-quote-cards-other-furniture-480.webp"
     },
     {
-      "width": 640,
-      "src": "/images/responsive/images-quote-furniture-other-furniture-640.webp"
+      "width": 592,
+      "src": "/images/responsive/images-quote-cards-other-furniture-592.webp"
     }
   ],
-  "/images/quote-furniture/rug.webp": [
+  "/images/quote-cards/rug.webp": [
     {
       "width": 240,
-      "src": "/images/responsive/images-quote-furniture-rug-240.webp"
+      "src": "/images/responsive/images-quote-cards-rug-240.webp"
     },
     {
       "width": 480,
-      "src": "/images/responsive/images-quote-furniture-rug-480.webp"
+      "src": "/images/responsive/images-quote-cards-rug-480.webp"
     },
     {
-      "width": 640,
-      "src": "/images/responsive/images-quote-furniture-rug-640.webp"
+      "width": 631,
+      "src": "/images/responsive/images-quote-cards-rug-631.webp"
     }
   ],
-  "/images/quote-furniture/sectional.webp": [
+  "/images/quote-cards/sectional.webp": [
     {
       "width": 240,
-      "src": "/images/responsive/images-quote-furniture-sectional-240.webp"
+      "src": "/images/responsive/images-quote-cards-sectional-240.webp"
     },
     {
       "width": 480,
-      "src": "/images/responsive/images-quote-furniture-sectional-480.webp"
+      "src": "/images/responsive/images-quote-cards-sectional-480.webp"
     },
     {
-      "width": 640,
-      "src": "/images/responsive/images-quote-furniture-sectional-640.webp"
+      "width": 613,
+      "src": "/images/responsive/images-quote-cards-sectional-613.webp"
     }
   ],
-  "/images/quote-furniture/sofa.webp": [
+  "/images/quote-cards/sofa.webp": [
     {
       "width": 240,
-      "src": "/images/responsive/images-quote-furniture-sofa-240.webp"
+      "src": "/images/responsive/images-quote-cards-sofa-240.webp"
     },
     {
       "width": 480,
-      "src": "/images/responsive/images-quote-furniture-sofa-480.webp"
+      "src": "/images/responsive/images-quote-cards-sofa-480.webp"
     },
     {
-      "width": 640,
-      "src": "/images/responsive/images-quote-furniture-sofa-640.webp"
+      "width": 625,
+      "src": "/images/responsive/images-quote-cards-sofa-625.webp"
     }
   ],
   "/images/locations/brampton-city-view.webp": [

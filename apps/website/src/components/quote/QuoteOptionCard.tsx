@@ -23,7 +23,7 @@ export const QuoteOptionCard = memo(function QuoteOptionCard({ disabled, option,
       onClick={() => onToggle(option.id)}
     >
       <span className="quote-page-options__visual" aria-hidden="true">
-        <Image src={option.presentation.image} alt="" width={112} height={80} sizes="112px" />
+        <Image src={option.presentation.image} alt="" width={160} height={84} sizes="(max-width: 860px) 45vw, 104px" />
       </span>
       <span className="quote-page-options__label">{option.presentation.label}</span>
       <span className="quote-page-options__check" aria-hidden="true">{selected ? "✓" : ""}</span>

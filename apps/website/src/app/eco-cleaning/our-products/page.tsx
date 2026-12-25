@@ -218,7 +218,7 @@ export default function OurProductsPage() {
               watch us <Link href="/our-work/projects/urine-odour-treatment-sofa-milton/">find urine with a UV light in Milton</Link>.
             </p>
             <div className={styles.ctaBand}>
-              <p>Pet accident? Text us a photo, and we will tell you honestly what one visit can do.</p>
+              <p>Pet accident? Text us a photo, and we will tell you what one visit can do.</p>
               <div>
                 <a className={styles.primary} href={siteConfig.smsHref}>Text us a photo</a>
                 <Link className={styles.outline} href="/quote/">Get a free quote</Link>
@@ -266,7 +266,7 @@ export default function OurProductsPage() {
 
           <section className={styles.cta} aria-labelledby="cta">
             <h2 id="cta">Not sure what your fabric needs?</h2>
-            <p>Send us a photo and we will tell you honestly which products we would use and what to expect. No pressure, ever.</p>
+            <p>Send us a photo and we will tell you which products we would use and what to expect. No pressure, ever.</p>
             <div className={styles.ctaLinks}>
               <Link className={styles.primary} href="/quote/">Get a free quote</Link>
               <a className={styles.secondary} href={siteConfig.smsHref}>Text us</a>

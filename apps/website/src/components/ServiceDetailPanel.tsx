@@ -14,7 +14,7 @@ import styles from "@/app/services/service-page.module.css";
 
 const inspectionNotes: Record<string, string> = {
   "upholstery-cleaning": "We check the fabric, backing, cushions and existing wear first. These checks guide the cleaning products, moisture level and method used on each piece.",
-  "sofa-cleaning": "We look closely at high-contact areas such as armrests, headrests, seat cushions and seams, then check removable cushions and hidden test areas before cleaning begins.",
+  "sofa-cleaning": "We look closely at high-contact areas such as armrests, headrests, seat cushions and seams, then check the removable cushions before we start.",
   "leather-upholstery-cleaning": "Leather type and finish condition matter. We check for cracking, peeling, worn colour and previous products so cleaning and conditioning are limited to surfaces that can be treated safely.",
   "sectional-furniture-cleaning": "We count the sections, removable cushions, recliners and attached pieces before work begins. This makes the agreed work clear and helps us give each reachable area the attention it needs.",
   "carpet-area-rug-cleaning": "The material, backing, edges and how carpet is fitted all affect how it should be cleaned. Delicate rugs or those with an unstable backing may need specialist care away from your home.",

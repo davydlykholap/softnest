@@ -300,8 +300,7 @@ function QuoteForm({ cities, initialService = "" }: { cities: QuoteCity[]; initi
         <span className="quote-page-success__icon" aria-hidden="true">✓</span>
         <h1>Thank you.<br />We’ll be in touch soon.</h1>
         <p>
-          We received your cleaning details. A SoftNest specialist will contact
-          you to discuss the right treatment and next steps.
+          We got your request. We’ll text you soon with your price, or with a quick question if we need one.
         </p>
         <a href={siteConfig.smsHref}>Need us sooner? Text us</a>
       </div>
@@ -442,7 +441,7 @@ function QuoteForm({ cities, initialService = "" }: { cities: QuoteCity[]; initi
           <li>Pay after the cleaning</li>
           <li>Photos are optional</li>
         </ul>
-        <p className="quote-page-stars"><span aria-hidden="true">★★★★★</span> Every Google review so far is five stars</p>
+        <p className="quote-page-stars"><span aria-hidden="true">★★★★★</span> All our Google reviews are five stars</p>
         <p>
           By submitting, you agree that SoftNest may contact you about this
           request. See our <Link href="/privacy/">Privacy Policy</Link> and{" "}
