@@ -1164,12 +1164,7 @@ body {
 /* Eco cleaning: a highlighted menu item and clickable hero benefits */
 .desktop-nav a.desktop-nav__eco {
     gap: 5px;
-    padding: 7px 12px 7px 10px;
-    border-radius: 999px;
-    background: #e3f2e8;
     color: var(--forest);
-    box-shadow: inset 0 0 0 1px rgba(7,84,59,.18);
-    transition: background .2s ease, box-shadow .2s ease;
 }
 
 .desktop-nav a.desktop-nav__eco svg {
@@ -1177,29 +1172,35 @@ body {
     height: 15px;
 }
 
-@media (hover: hover) and (pointer: fine) {
-    .desktop-nav a.desktop-nav__eco:hover {
-        background: #cfe9d8;
-        box-shadow: inset 0 0 0 1px rgba(7,84,59,.35);
-    }
-}
-
-/* Our Work gets a small soft-blue icon only, so it does not compete with the Eco pill. */
+/* Our Work, in the teal of the logo sofa, is the only coloured pill in the menu, so it stands out; Eco keeps its leaf and green text. */
 .desktop-nav a.desktop-nav__work {
     gap: 5px;
+    padding: 7px 12px 7px 10px;
+    border-radius: 999px;
+    background: #e6f3f2;
+    color: #155e60;
+    box-shadow: inset 0 0 0 1px rgba(28,122,125,.2);
+    transition: background .2s ease, box-shadow .2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .desktop-nav a.desktop-nav__work:hover {
+        background: #d3eae8;
+        box-shadow: inset 0 0 0 1px rgba(28,122,125,.4);
+    }
 }
 
 .desktop-nav a.desktop-nav__work svg {
     width: 15px;
     height: 15px;
-    color: #4a86a8;
+    color: #2b8a8c;
 }
 
 .mobile-nav__work svg {
     width: 18px;
     height: 18px;
     margin-right: 6px;
-    color: #4a86a8;
+    color: #2b8a8c;
     vertical-align: -3px;
 }
 
