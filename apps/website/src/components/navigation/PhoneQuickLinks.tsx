@@ -116,7 +116,7 @@ export function PhoneQuickLinks({ onNavigate }: { onNavigate: () => void }) {
           prefetch={false}
           key={href}
           href={href}
-          className={href === "/pricing/" ? "phone-links__gold" : undefined}
+          className={href === "/pricing/" ? "phone-links__gold" : href === "/our-work/" ? "phone-links__work" : undefined}
           aria-current={href !== current ? undefined : pathname === href ? "page" : "true"}
           onClick={onNavigate}
         >

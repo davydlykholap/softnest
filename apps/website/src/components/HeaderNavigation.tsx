@@ -270,7 +270,7 @@ export default function HeaderNavigation({
             href={item.href}
             key={item.label}
             className={[
-              item.href === "/eco-cleaning/" ? "desktop-nav__eco" : "",
+              item.href === "/eco-cleaning/" ? "desktop-nav__eco" : item.href === "/our-work/" ? "desktop-nav__work" : "",
               (current === "blog" && item.href === "/blog/") ||
               (current === "work" && item.href === "/our-work/")
                 ? "is-active"
@@ -281,6 +281,11 @@ export default function HeaderNavigation({
             {item.href === "/eco-cleaning/" ? (
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 18 2 18 2c1 5-1 11-7 12m-1 6c0-3 1-7 5-10" />
+              </svg>
+            ) : null}
+            {item.href === "/our-work/" ? (
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M10 4l1.8 5.2L17 11l-5.2 1.8L10 18l-1.8-5.2L3 11l5.2-1.8zM18.5 3v4M16.5 5h4M18.5 16v4M16.5 18h4" />
               </svg>
             ) : null}
             {item.label}

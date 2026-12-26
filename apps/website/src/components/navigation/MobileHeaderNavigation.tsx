@@ -133,7 +133,10 @@ export function MobileHeaderNavigation({ open, mobileServicesOpen, setOpen, setM
           <Link prefetch={false} href="/blog/" onClick={() => setOpen(false)}>
             Blog
           </Link>
-          <Link prefetch={false} href="/our-work/" onClick={() => setOpen(false)}>
+          <Link prefetch={false} href="/our-work/" className="mobile-nav__work" onClick={() => setOpen(false)}>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M10 4l1.8 5.2L17 11l-5.2 1.8L10 18l-1.8-5.2L3 11l5.2-1.8zM18.5 3v4M16.5 5h4M18.5 16v4M16.5 18h4" />
+            </svg>
             Our Work
           </Link>
           <Link prefetch={false} href="/eco-cleaning/" className="mobile-nav__eco" onClick={() => setOpen(false)}>

@@ -1184,6 +1184,25 @@ body {
     }
 }
 
+/* Our Work gets a small soft-blue icon only, so it does not compete with the Eco pill. */
+.desktop-nav a.desktop-nav__work {
+    gap: 5px;
+}
+
+.desktop-nav a.desktop-nav__work svg {
+    width: 15px;
+    height: 15px;
+    color: #4a86a8;
+}
+
+.mobile-nav__work svg {
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+    color: #4a86a8;
+    vertical-align: -3px;
+}
+
 .mobile-nav__eco {
     color: var(--forest) !important;
     font-weight: 750;
