@@ -45,6 +45,7 @@ const articleProjects: Record<string, string> = {
   "blood-stain-on-sofa-what-to-do-first-why-soap-and-water-is-not-enough-oakville":"blood-stain-removal-cream-sofa-oakville",
   "how-to-get-paint-and-playdough-out-of-couch-north-york":"couch-paint-playdough-stain-removal-north-york-toronto",
   "can-you-clean-a-whole-couch-with-a-spot-cleaner-milton":"couch-discolored-after-diy-cleaning-sectional-restored-milton",
+  "how-to-clean-a-used-couch-before-you-use-it-toronto":"used-couch-deep-cleaning-toronto",
 };
 
 // Articles that also show the project's other videos, one after the other, under the lead video.
