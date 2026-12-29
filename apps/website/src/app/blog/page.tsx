@@ -20,6 +20,11 @@ export const metadata: Metadata = {
   alternates: { canonical: "/blog/" },
 };
 
+// The list is newest first. An article named here is shown right after the given article instead; its real date stays.
+const listedAfter: Record<string, string> = {
+  "how-to-clean-white-couch-arms-with-green-machine-mississauga": "diy-couch-cleaning-sticky-residue",
+};
+
 function formatDate(value: string) {
   return new Intl.DateTimeFormat("en-CA", {
     day: "numeric",
@@ -34,6 +39,12 @@ export default function BlogIndexPage() {
     (left, right) =>
       new Date(right.publishedAt).getTime() - new Date(left.publishedAt).getTime(),
   );
+  for (const [slug, afterSlug] of Object.entries(listedAfter)) {
+    const from = posts.findIndex((post) => post.slug === slug);
+    if (from < 0 || !posts.some((post) => post.slug === afterSlug)) continue;
+    const [moved] = posts.splice(from, 1);
+    posts.splice(posts.findIndex((post) => post.slug === afterSlug) + 1, 0, moved);
+  }
   const listingPosts: BlogListingPost[] = posts.map((post) => ({
     id: post._id,
     slug: post.slug,

@@ -46,6 +46,7 @@ const articleProjects: Record<string, string> = {
   "how-to-get-paint-and-playdough-out-of-couch-north-york":"couch-paint-playdough-stain-removal-north-york-toronto",
   "can-you-clean-a-whole-couch-with-a-spot-cleaner-milton":"couch-discolored-after-diy-cleaning-sectional-restored-milton",
   "how-to-clean-a-used-couch-before-you-use-it-toronto":"used-couch-deep-cleaning-toronto",
+  "how-to-clean-white-couch-arms-with-green-machine-mississauga":"white-couch-stains-after-diy-cleaning-mississauga",
 };
 
 // Articles that also show the project's other videos, one after the other, under the lead video.
